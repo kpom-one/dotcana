@@ -69,8 +69,12 @@ def apply_action_at_path(path: Path) -> None:
 
     # Find the action edge that matches this ID
     action_found = False
+    action_desc = None
     for u, v, key, action_type, edge_action_id in can_edges(parent.graph):
         if edge_action_id == action_id:
+            # Get description before applying (edge will be removed)
+            from lib.core.graph import get_edge_attr
+            action_desc = get_edge_attr(parent.graph, u, v, key, "description", f"{action_type}:{u}")
             # Apply the action (mutates parent.graph)
             execute_action(parent, action_type, u, v)
             action_found = True
@@ -80,7 +84,7 @@ def apply_action_at_path(path: Path) -> None:
         raise ValueError(f"Action {action_id} not found in parent state")
 
     # Save new state at action path
-    store.save_state(parent, path, format_actions_fn=format_actions)
+    store.save_state(parent, path, format_actions_fn=format_actions, action_taken=action_desc)
 
     # If game is over, write outcome and backpropagate
     if get_node_attr(parent.graph, 'game', 'game_over', '0') == '1':

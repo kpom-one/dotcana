@@ -29,7 +29,7 @@ class StateStore(ABC):
         pass
 
     @abstractmethod
-    def save_state(self, state, path: Path | str, format_actions_fn=None):
+    def save_state(self, state, path: Path | str, format_actions_fn=None, action_taken: str | None = None):
         """
         Save game state to storage.
 
@@ -37,6 +37,7 @@ class StateStore(ABC):
             state: State object with graph, deck1_ids, deck2_ids attributes
             path: Identifier for where to save (file path or key)
             format_actions_fn: Optional function to format actions for navigation
+            action_taken: Description of action that led to this state (for diff header)
         """
         pass
 

@@ -9,7 +9,7 @@ from pathlib import Path
 from lib.core.store import StateStore
 from lib.core.memory_store import MemoryStore
 from lib.core.file_store import FileStore
-from lib.core.graph import can_edges, get_node_attr
+from lib.core.graph import can_edges, get_node_attr, get_edge_attr
 from lib.core.outcome import backpropagate, find_seed_path
 from lib.lorcana.state import LorcanaState
 from lib.lorcana.execute import execute_action
@@ -38,7 +38,7 @@ class GameSession:
         self.current_key = self.root_key
 
         # Save initial state
-        self.store.save_state(initial_state, self.root_key, format_actions_fn=format_actions)
+        self.store.save_state(initial_state, self.root_key, format_actions_fn=format_actions, action_taken="initial")
 
     @classmethod
     def from_file(cls, path: Path | str, store: StateStore = None):
@@ -89,12 +89,15 @@ class GameSession:
         # Find matching action
         for u, v, key, action_type, edge_action_id in can_edges(state.graph):
             if edge_action_id == action_id:
+                # Get description before executing (edge will be removed)
+                action_desc = get_edge_attr(state.graph, u, v, key, "description", f"{action_type}:{u}")
+
                 # Execute action (mutates state)
                 execute_action(state, action_type, u, v)
 
                 # Save to new key
                 new_key = f"{self.current_key}/{action_id}"
-                self.store.save_state(state, new_key, format_actions_fn=format_actions)
+                self.store.save_state(state, new_key, format_actions_fn=format_actions, action_taken=action_desc)
 
                 # Update current position
                 self.current_key = new_key

@@ -53,7 +53,7 @@ class MemoryStore(StateStore):
         # Deck lists are copied in state constructor
         return state_class(deepcopy(graph), list(deck1_ids), list(deck2_ids))
 
-    def save_state(self, state, path: Path | str, format_actions_fn=None):
+    def save_state(self, state, path: Path | str, format_actions_fn=None, action_taken: str | None = None):
         """
         Save game state to memory.
 
@@ -61,6 +61,7 @@ class MemoryStore(StateStore):
             state: State object with graph, deck1_ids, deck2_ids attributes
             path: Key for where to save
             format_actions_fn: Optional function to format actions for navigation
+            action_taken: Ignored (no diff for memory store)
         """
         path = str(path)  # Normalize to string key
 
