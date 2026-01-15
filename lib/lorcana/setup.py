@@ -207,6 +207,6 @@ def shuffle_and_draw(matchdir: str | Path, seed: str) -> str:
     compute_all(state.graph)
 
     # Save to seed path
-    store.save_state(state, matchdir / seed, format_actions_fn=format_actions)
+    store.save_state(state, matchdir / seed, format_actions_fn=format_actions, action_taken="initial")
 
     return seed

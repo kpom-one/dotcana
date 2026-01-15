@@ -29,7 +29,7 @@ class StateStore(ABC):
         pass
 
     @abstractmethod
-    def save_state(self, state, path: Path | str, format_actions_fn=None):
+    def save_state(self, state, path: Path | str, format_actions_fn=None, action_taken: str | None = None):
         """
         Save game state to storage.
 
@@ -37,6 +37,7 @@ class StateStore(ABC):
             state: State object with graph, deck1_ids, deck2_ids attributes
             path: Identifier for where to save (file path or key)
             format_actions_fn: Optional function to format actions for navigation
+            action_taken: Description of action that led to this state (for diff header)
         """
         pass
 
@@ -78,14 +79,14 @@ class StateStore(ABC):
         """
         pass
 
-    def get_outcomes(self, path: Path | str) -> list[str]:
+    def get_outcomes(self, path: Path | str) -> dict:
         """
-        Get outcome suffixes at this state.
+        Get outcomes data at this state.
 
         Args:
             path: Identifier for the state
 
         Returns:
-            List of action-path suffixes (e.g., ["0.1.2", "3.4"])
+            Dict with 'outcomes' (per-action stats), 'p1_wins', 'p2_wins' (path lists)
         """
-        return []
+        return {"outcomes": {}, "p1_wins": [], "p2_wins": []}

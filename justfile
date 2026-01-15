@@ -72,7 +72,7 @@ demo:
     set -euo pipefail
 
     just clear
-    just match data/decks/bs01.txt data/decks/rp01.txt
+    just match data/decks/debug-gp.txt data/decks/debug-ys.txt
     just shuffle b013 "b123456.0123456.ab"
     just play output/b013/b123456.0123456.ab/0/1/0/1/1/0/7 
 
@@ -85,8 +85,8 @@ generate-games num_seeds="1" games_per_seed="1":
     #!/usr/bin/env bash
     set -euo pipefail
 
-    # Create matchup (uses fixed decks for now)
-    hash=$({{python}} bin/rules-engine.py init "data/decks/bs01.txt" "data/decks/rp01.txt")
+    # Create matchup (uses debug decks by default)
+    hash=$({{python}} bin/rules-engine.py init "data/decks/debug-gp.txt" "data/decks/debug-ys.txt")
     echo "Matchup: ${hash}"
 
     # Generate random seeds and play games
@@ -104,3 +104,8 @@ generate-games num_seeds="1" games_per_seed="1":
     echo ""
     echo "Done. Generated {{num_seeds}} seeds with {{games_per_seed}} games each."
     du -sh output/
+
+# Build per-card trajectory files from diff.txt files
+# Usage: just trajectories b013
+trajectories hash:
+    {{python}} bin/build-trajectories.py "output/{{hash}}"

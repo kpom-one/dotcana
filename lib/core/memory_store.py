@@ -53,7 +53,7 @@ class MemoryStore(StateStore):
         # Deck lists are copied in state constructor
         return state_class(deepcopy(graph), list(deck1_ids), list(deck2_ids))
 
-    def save_state(self, state, path: Path | str, format_actions_fn=None):
+    def save_state(self, state, path: Path | str, format_actions_fn=None, action_taken: str | None = None):
         """
         Save game state to memory.
 
@@ -61,6 +61,7 @@ class MemoryStore(StateStore):
             state: State object with graph, deck1_ids, deck2_ids attributes
             path: Key for where to save
             format_actions_fn: Optional function to format actions for navigation
+            action_taken: Ignored (no diff for memory store)
         """
         path = str(path)  # Normalize to string key
 
@@ -114,12 +115,24 @@ class MemoryStore(StateStore):
             # Winning state - store the actual outcome
             self._outcomes[path] = data
         else:
-            # Parent state - store reference suffix
+            # Parent state - update aggregated stats
             if path not in self._outcome_refs:
-                self._outcome_refs[path] = []
-            if suffix not in self._outcome_refs[path]:
-                self._outcome_refs[path].append(suffix)
+                self._outcome_refs[path] = {"outcomes": {}, "p1_wins": [], "p2_wins": []}
 
-    def get_outcomes(self, path: Path | str) -> list[str]:
-        """Get outcome suffixes at this state."""
-        return self._outcome_refs.get(str(path), [])
+            # Get first action in suffix
+            first_action = suffix[0] if suffix else ""
+            winner = data.get("winner", "")
+
+            if first_action not in self._outcome_refs[path]["outcomes"]:
+                self._outcome_refs[path]["outcomes"][first_action] = {"p1_wins": 0, "p2_wins": 0}
+
+            if winner == "p1":
+                self._outcome_refs[path]["outcomes"][first_action]["p1_wins"] += 1
+                self._outcome_refs[path]["p1_wins"].append(suffix)
+            elif winner == "p2":
+                self._outcome_refs[path]["outcomes"][first_action]["p2_wins"] += 1
+                self._outcome_refs[path]["p2_wins"].append(suffix)
+
+    def get_outcomes(self, path: Path | str) -> dict:
+        """Get outcomes data at this state."""
+        return self._outcome_refs.get(str(path), {"outcomes": {}, "p1_wins": [], "p2_wins": []})

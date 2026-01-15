@@ -4,8 +4,8 @@ Ink card mechanic.
 Compute when cards can be inked, and execute the ink action.
 """
 import networkx as nx
-from lib.core.graph import edges_by_label, get_node_attr
-from lib.lorcana.helpers import ActionEdge, get_game_context, get_card_data
+from lib.core.graph import get_node_attr
+from lib.lorcana.helpers import ActionEdge, get_game_context, get_card_data, cards_in_zone, ZONE_HAND, ZONE_INK
 
 
 def compute_can_ink(G: nx.MultiDiGraph) -> list[ActionEdge]:
@@ -22,8 +22,8 @@ def compute_can_ink(G: nx.MultiDiGraph) -> list[ActionEdge]:
     if ink_drops <= 0:
         return result
 
-    # Find cards IN hand
-    cards_in_hand = [u for u, v, _ in edges_by_label(G, "IN") if v == ctx['hand_zone']]
+    # Find cards in hand
+    cards_in_hand = cards_in_zone(G, ctx['player'], ZONE_HAND)
 
     # Check each card for inkwell property
     for card_node in cards_in_hand:
@@ -31,7 +31,7 @@ def compute_can_ink(G: nx.MultiDiGraph) -> list[ActionEdge]:
         if card_data.get('inkwell', False):
             result.append(ActionEdge(
                 src=card_node,
-                dst=ctx['ink_zone'],
+                dst=ctx['player'],
                 action_type="CAN_INK",
                 description=f"ink:{card_node}"
             ))
@@ -39,10 +39,10 @@ def compute_can_ink(G: nx.MultiDiGraph) -> list[ActionEdge]:
     return result
 
 
-def execute_ink(state, from_node: str, to_node: str) -> None:
+def execute_ink(state, from_node: str) -> None:
     """Execute ink action: move card to inkwell, update ink tracking."""
     # Move card from hand to inkwell
-    state.move_card(from_node, to_node)
+    state.move_card(from_node, ZONE_INK)
 
     # Get game context
     ctx = get_game_context(state.graph)

@@ -4,17 +4,22 @@ File-based state storage using DOT files.
 Persists game states to filesystem as .dot files and .dek files.
 """
 import copy
+import json
 import os
 from pathlib import Path
 from lib.core.store import StateStore
-from lib.core.graph import load_dot, save_dot
+from lib.core.graph import load_dot, save_dot, get_node_attr
+from lib.lorcana.helpers import get_game_context
 from lib.core.navigation import write_actions_file, read_actions_file
+from lib.core.diff import diff_graphs
 
 # File names
 _DEK1_FILE = "deck1.dek"
 _DEK2_FILE = "deck2.dek"
 _GAME_FILE = "game.dot"
+_DIFF_FILE = "diff.txt"
 _OUTCOME_FILE = "outcome.txt"
+_OUTCOMES_JSON = "outcomes.json"
 
 
 class FileStore(StateStore):
@@ -58,10 +63,10 @@ class FileStore(StateStore):
         deck2_ids = self._load_deck(path, player=2)
 
         state = state_class(graph, deck1_ids, deck2_ids)
-        self._cache[cache_key] = state
+        self._cache[cache_key] = copy.deepcopy(state)  # Cache a copy to preserve for diffs
         return state
 
-    def save_state(self, state, path: Path | str, format_actions_fn=None):
+    def save_state(self, state, path: Path | str, format_actions_fn=None, action_taken: str | None = None):
         """
         Save game state to filesystem.
 
@@ -69,6 +74,7 @@ class FileStore(StateStore):
             state: State object with graph, deck1_ids, deck2_ids attributes
             path: Directory to save to
             format_actions_fn: Optional function to format actions for actions.txt
+            action_taken: Description of action that led to this state (for diff header)
         """
         path = Path(path)
         path.mkdir(parents=True, exist_ok=True)
@@ -85,6 +91,9 @@ class FileStore(StateStore):
         if format_actions_fn:
             actions = format_actions_fn(state.graph)
             write_actions_file(path, actions)
+
+        # Write diff file
+        self._write_diff(state.graph, path, action_taken)
 
     def state_exists(self, path: Path | str) -> bool:
         """
@@ -116,7 +125,7 @@ class FileStore(StateStore):
         Save outcome data at a path.
 
         At winning state (suffix=None): writes outcome.txt
-        At parent states: creates symlink outcome.txt.<suffix> -> <suffix>/outcome.txt
+        At parent states: updates outcomes.json with aggregated stats
         """
         path = Path(path)
 
@@ -127,28 +136,45 @@ class FileStore(StateStore):
                 for key, value in data.items():
                     f.write(f"{key}: {value}\n")
         else:
-            # Parent state - create symlink
-            symlink_name = f"{_OUTCOME_FILE}.{suffix}"
-            symlink_path = path / symlink_name
+            # Parent state - update outcomes.json
+            outcomes_file = path / _OUTCOMES_JSON
 
-            # Target: 0/1/2/outcome.txt
-            relative_target = Path(*suffix.split('.')) / _OUTCOME_FILE
+            # Load existing or create new
+            if outcomes_file.exists():
+                with open(outcomes_file) as f:
+                    outcomes = json.load(f)
+            else:
+                outcomes = {"outcomes": {}, "p1_wins": [], "p2_wins": []}
 
-            if symlink_path.exists() or symlink_path.is_symlink():
-                symlink_path.unlink()
-            os.symlink(relative_target, symlink_path)
+            # Get first action in suffix (the immediate child)
+            first_action = suffix[0] if suffix else ""
+            winner = data.get("winner", "")
 
-    def get_outcomes(self, path: Path | str) -> list[str]:
-        """Get outcome suffixes at this state."""
+            # Update per-action stats
+            if first_action not in outcomes["outcomes"]:
+                outcomes["outcomes"][first_action] = {"p1_wins": 0, "p2_wins": 0}
+
+            if winner == "p1":
+                outcomes["outcomes"][first_action]["p1_wins"] += 1
+                outcomes["p1_wins"].append(suffix)
+            elif winner == "p2":
+                outcomes["outcomes"][first_action]["p2_wins"] += 1
+                outcomes["p2_wins"].append(suffix)
+
+            # Write back
+            with open(outcomes_file, 'w') as f:
+                json.dump(outcomes, f, indent=2)
+
+    def get_outcomes(self, path: Path | str) -> dict:
+        """Get outcomes data at this state."""
         path = Path(path)
-        outcomes = []
+        outcomes_file = path / _OUTCOMES_JSON
 
-        for f in path.iterdir():
-            if f.name.startswith(f"{_OUTCOME_FILE}."):
-                suffix = f.name[len(_OUTCOME_FILE) + 1:]
-                outcomes.append(suffix)
+        if outcomes_file.exists():
+            with open(outcomes_file) as f:
+                return json.load(f)
 
-        return outcomes
+        return {"outcomes": {}, "p1_wins": [], "p2_wins": []}
 
     # ========== Internal Helpers ==========
 
@@ -187,3 +213,47 @@ class FileStore(StateStore):
         with open(path, 'w') as f:
             for card_id in deck_ids:
                 f.write(f"{card_id}\n")
+
+    def _write_diff(self, graph, path: Path, action_taken: str | None) -> None:
+        """
+        Write diff.txt showing changes from parent state.
+
+        Args:
+            graph: Current state graph
+            path: Directory being saved to
+            action_taken: Description of action (for header)
+        """
+        # Try cache first (parent was likely just loaded)
+        parent_key = str(path.parent)
+        if parent_key in self._cache:
+            parent_graph = self._cache[parent_key].graph
+        else:
+            parent_game = path.parent / _GAME_FILE
+            if not parent_game.exists():
+                return  # No parent to diff against
+            parent_graph = load_dot(parent_game)
+        diff_lines = diff_graphs(parent_graph, graph)
+
+        # Build header
+        turn = get_node_attr(graph, 'game', 'turn', '?')
+        p1_lore = get_node_attr(graph, 'p1', 'lore', '0')
+        p2_lore = get_node_attr(graph, 'p2', 'lore', '0')
+
+        # Find current player
+        ctx = get_game_context(graph)
+        current_player = ctx['player'] if ctx else '?'
+
+        header = [
+            f"# turn: {turn}",
+            f"# current_player: {current_player}",
+            f"# lore: p1={p1_lore}, p2={p2_lore}",
+            f"# action: {action_taken or 'initial'}",
+        ]
+
+        with open(path / _DIFF_FILE, 'w') as f:
+            for line in header:
+                f.write(f"{line}\n")
+            if diff_lines:
+                f.write("\n")
+                for line in diff_lines:
+                    f.write(f"{line}\n")

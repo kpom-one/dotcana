@@ -10,6 +10,20 @@ from lib.lorcana.mechanics.play import compute_can_play
 from lib.lorcana.mechanics.quest import compute_can_quest
 from lib.lorcana.mechanics.challenge import compute_can_challenge
 
+# Base-36 alphabet for compact action IDs (0-9, a-z)
+_BASE36_CHARS = "0123456789abcdefghijklmnopqrstuvwxyz"
+
+
+def _to_base36(n: int) -> str:
+    """Convert integer to base-36 string."""
+    if n == 0:
+        return "0"
+    result = []
+    while n:
+        result.append(_BASE36_CHARS[n % 36])
+        n //= 36
+    return "".join(reversed(result))
+
 
 def _clear_can_edges(G: nx.MultiDiGraph) -> None:
     """Remove all existing action edges from the graph."""
@@ -49,6 +63,6 @@ def compute_all(G: nx.MultiDiGraph) -> None:
     # ActionEdge is a NamedTuple so we can use tuple indexing or named attributes
     sorted_edges = sorted(edges_to_add, key=lambda e: (e.action_type, e.src, e.dst))
 
-    # Add edges with sequential action_ids
+    # Add edges with sequential action_ids (base-36 for compactness)
     for idx, edge in enumerate(sorted_edges):
-        _add_can_edge(G, edge.src, edge.dst, edge.action_type, action_id=str(idx), description=edge.description)
+        _add_can_edge(G, edge.src, edge.dst, edge.action_type, action_id=_to_base36(idx), description=edge.description)

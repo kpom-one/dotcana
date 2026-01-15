@@ -7,7 +7,7 @@ Persistence handled separately in lib/core/persistence.py
 import networkx as nx
 from lib.core.graph import get_node_attr
 from lib.lorcana.cards import get_card_db
-from lib.lorcana.helpers import get_player_zone
+from lib.lorcana.helpers import ZONE_HAND
 
 
 class LorcanaState:
@@ -43,12 +43,10 @@ class LorcanaState:
         Mutates: graph (adds card nodes), deck_ids (removes drawn cards)
         """
         deck_ids = self.deck1_ids if player == 1 else self.deck2_ids
-        hand_zone = get_player_zone(f"p{player}", 'hand')
 
         # Draw cards
         for card_id in deck_ids[:count]:
-            node_id = self._create_card_node(card_id, player)
-            self.graph.add_edge(node_id, hand_zone, label="IN")
+            self._create_card_node(card_id, player, zone=ZONE_HAND)
 
         # Update deck state
         remaining = deck_ids[count:]
@@ -80,23 +78,15 @@ class LorcanaState:
             self.graph.nodes['game']['winner'] = player
             self.graph.nodes['game']['game_over'] = '1'
 
-    def move_card(self, card_node: str, to_zone: str):
+    def move_card(self, card_node: str, zone: str):
         """
         Move card to different zone.
 
-        Removes old IN edge, adds new IN edge.
+        Args:
+            card_node: Card node ID
+            zone: Zone kind (ZONE_HAND, ZONE_PLAY, etc.)
         """
-        # Remove existing IN edges
-        to_remove = []
-        for u, v, key, data in self.graph.edges(card_node, keys=True, data=True):
-            if data.get('label') == 'IN':
-                to_remove.append((u, v, key))
-
-        for edge in to_remove:
-            self.graph.remove_edge(*edge)
-
-        # Add new IN edge
-        self.graph.add_edge(card_node, to_zone, label="IN")
+        self.graph.nodes[card_node]['zone'] = zone
 
     def damage_card(self, card_node: str, amount: int):
         """Deal damage to card."""
@@ -105,13 +95,14 @@ class LorcanaState:
 
     # ========== Internal Helpers ==========
 
-    def _create_card_node(self, card_id: str, player: int) -> str:
+    def _create_card_node(self, card_id: str, player: int, zone: str) -> str:
         """
         Create card node in graph.
 
         Args:
             card_id: Normalized ID like "tinker_bell_giant_fairy.a"
             player: Player number (1 or 2)
+            zone: Zone kind (ZONE_HAND, ZONE_PLAY, etc.)
 
         Returns:
             Node ID: "p1.tinker_bell_giant_fairy.a"
@@ -135,7 +126,8 @@ class LorcanaState:
             card_id=card_data["id"],
             exerted="0",
             damage="0",
-            label=base_name
+            label=base_name,
+            zone=zone
         )
 
         return node_id
