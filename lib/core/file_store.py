@@ -4,6 +4,7 @@ File-based state storage using DOT files.
 Persists game states to filesystem as .dot files and .dek files.
 """
 import copy
+import json
 import os
 from pathlib import Path
 from lib.core.store import StateStore
@@ -17,6 +18,7 @@ _DEK2_FILE = "deck2.dek"
 _GAME_FILE = "game.dot"
 _DIFF_FILE = "diff.txt"
 _OUTCOME_FILE = "outcome.txt"
+_OUTCOMES_JSON = "outcomes.json"
 
 
 class FileStore(StateStore):
@@ -122,7 +124,7 @@ class FileStore(StateStore):
         Save outcome data at a path.
 
         At winning state (suffix=None): writes outcome.txt
-        At parent states: creates symlink outcome.txt.<suffix> -> <suffix>/outcome.txt
+        At parent states: updates outcomes.json with aggregated stats
         """
         path = Path(path)
 
@@ -133,28 +135,45 @@ class FileStore(StateStore):
                 for key, value in data.items():
                     f.write(f"{key}: {value}\n")
         else:
-            # Parent state - create symlink
-            symlink_name = f"{_OUTCOME_FILE}.{suffix}"
-            symlink_path = path / symlink_name
+            # Parent state - update outcomes.json
+            outcomes_file = path / _OUTCOMES_JSON
 
-            # Target: 0/1/2/outcome.txt
-            relative_target = Path(*suffix.split('.')) / _OUTCOME_FILE
+            # Load existing or create new
+            if outcomes_file.exists():
+                with open(outcomes_file) as f:
+                    outcomes = json.load(f)
+            else:
+                outcomes = {"outcomes": {}, "p1_wins": [], "p2_wins": []}
 
-            if symlink_path.exists() or symlink_path.is_symlink():
-                symlink_path.unlink()
-            os.symlink(relative_target, symlink_path)
+            # Get first action in suffix (the immediate child)
+            first_action = suffix[0] if suffix else ""
+            winner = data.get("winner", "")
 
-    def get_outcomes(self, path: Path | str) -> list[str]:
-        """Get outcome suffixes at this state."""
+            # Update per-action stats
+            if first_action not in outcomes["outcomes"]:
+                outcomes["outcomes"][first_action] = {"p1_wins": 0, "p2_wins": 0}
+
+            if winner == "p1":
+                outcomes["outcomes"][first_action]["p1_wins"] += 1
+                outcomes["p1_wins"].append(suffix)
+            elif winner == "p2":
+                outcomes["outcomes"][first_action]["p2_wins"] += 1
+                outcomes["p2_wins"].append(suffix)
+
+            # Write back
+            with open(outcomes_file, 'w') as f:
+                json.dump(outcomes, f, indent=2)
+
+    def get_outcomes(self, path: Path | str) -> dict:
+        """Get outcomes data at this state."""
         path = Path(path)
-        outcomes = []
+        outcomes_file = path / _OUTCOMES_JSON
 
-        for f in path.iterdir():
-            if f.name.startswith(f"{_OUTCOME_FILE}."):
-                suffix = f.name[len(_OUTCOME_FILE) + 1:]
-                outcomes.append(suffix)
+        if outcomes_file.exists():
+            with open(outcomes_file) as f:
+                return json.load(f)
 
-        return outcomes
+        return {"outcomes": {}, "p1_wins": [], "p2_wins": []}
 
     # ========== Internal Helpers ==========
 

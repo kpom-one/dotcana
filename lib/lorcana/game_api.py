@@ -148,6 +148,10 @@ class GameSession:
         """Reset to initial state."""
         self.current_key = self.root_key
 
+    def goto(self, key: str):
+        """Jump to a previously computed state."""
+        self.current_key = key
+
     def play_random_action(self, prefer_non_end: bool = True) -> bool:
         """
         Play a random action from current state.

@@ -115,12 +115,24 @@ class MemoryStore(StateStore):
             # Winning state - store the actual outcome
             self._outcomes[path] = data
         else:
-            # Parent state - store reference suffix
+            # Parent state - update aggregated stats
             if path not in self._outcome_refs:
-                self._outcome_refs[path] = []
-            if suffix not in self._outcome_refs[path]:
-                self._outcome_refs[path].append(suffix)
+                self._outcome_refs[path] = {"outcomes": {}, "p1_wins": [], "p2_wins": []}
 
-    def get_outcomes(self, path: Path | str) -> list[str]:
-        """Get outcome suffixes at this state."""
-        return self._outcome_refs.get(str(path), [])
+            # Get first action in suffix
+            first_action = suffix[0] if suffix else ""
+            winner = data.get("winner", "")
+
+            if first_action not in self._outcome_refs[path]["outcomes"]:
+                self._outcome_refs[path]["outcomes"][first_action] = {"p1_wins": 0, "p2_wins": 0}
+
+            if winner == "p1":
+                self._outcome_refs[path]["outcomes"][first_action]["p1_wins"] += 1
+                self._outcome_refs[path]["p1_wins"].append(suffix)
+            elif winner == "p2":
+                self._outcome_refs[path]["outcomes"][first_action]["p2_wins"] += 1
+                self._outcome_refs[path]["p2_wins"].append(suffix)
+
+    def get_outcomes(self, path: Path | str) -> dict:
+        """Get outcomes data at this state."""
+        return self._outcome_refs.get(str(path), {"outcomes": {}, "p1_wins": [], "p2_wins": []})

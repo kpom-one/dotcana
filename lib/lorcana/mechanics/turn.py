@@ -6,7 +6,7 @@ Steps: ready -> set -> draw -> main -> end
 """
 import networkx as nx
 from lib.core.graph import edges_by_label, get_node_attr
-from lib.lorcana.helpers import ActionEdge, get_game_context, get_player_zone, get_player_step
+from lib.lorcana.helpers import ActionEdge, get_game_context, get_player_step, cards_in_zone, ZONE_PLAY
 
 
 def compute_can_pass(G: nx.MultiDiGraph) -> list[ActionEdge]:
@@ -91,10 +91,7 @@ def _end_step(state, player: str) -> None:
 
 def _ready_step(state, player: str) -> None:
     """Ready step: Ready all cards in play for the new active player."""
-    play_zone = get_player_zone(player, 'play')
-    cards_in_play = [u for u, v, _ in edges_by_label(state.graph, "IN") if v == play_zone]
-
-    for card_node in cards_in_play:
+    for card_node in cards_in_zone(state.graph, player, ZONE_PLAY):
         state.graph.nodes[card_node]['exerted'] = '0'
 
 

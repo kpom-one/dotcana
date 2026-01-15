@@ -78,7 +78,8 @@ def _edge_map(G: nx.MultiDiGraph) -> dict[tuple[str, str, str], dict]:
     """Map (src, dst, label) -> edge data dict."""
     edges = {}
     for u, v, key, data in G.edges(keys=True, data=True):
-        label = _clean(data.get("label", key))
+        # Prefer action_type for action edges, then label, then key
+        label = _clean(data.get("action_type") or data.get("label") or key)
         edges[(u, v, label)] = data
     return edges
 

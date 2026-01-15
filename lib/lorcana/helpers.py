@@ -8,6 +8,14 @@ from lib.core.graph import edges_by_label, get_node_attr
 from lib.lorcana.cards import get_card_db
 
 
+# Zone constants
+ZONE_HAND = "hand"
+ZONE_PLAY = "play"
+ZONE_INK = "ink"
+ZONE_DISCARD = "discard"
+ZONE_DECK = "deck"
+
+
 class ActionEdge(NamedTuple):
     """
     Represents a potential action in the game.
@@ -15,23 +23,9 @@ class ActionEdge(NamedTuple):
     Used by compute_can_* functions to return available actions.
     """
     src: str          # Source node (e.g., card performing action)
-    dst: str          # Destination node (e.g., target or zone)
+    dst: str          # Target node (e.g., player, or defender for challenge)
     action_type: str  # Type of action (CAN_CHALLENGE, CAN_QUEST, etc.)
     description: str  # Human-readable description for UI
-
-
-def get_player_zone(player: str, zone_kind: str) -> str:
-    """
-    Get zone node ID for a player.
-
-    Args:
-        player: Player ID ("p1" or "p2")
-        zone_kind: Zone type ("hand", "play", "discard", "ink", "deck")
-
-    Returns:
-        Zone node ID (e.g., "z.p1.discard")
-    """
-    return f"z.{player}.{zone_kind}"
 
 
 def get_player_step(player: str, step: str) -> str:
@@ -52,7 +46,7 @@ def get_game_context(G):
     """
     Get common game state information.
 
-    Returns dict with current player, opponent, turn, and zones.
+    Returns dict with current player, opponent, and turn.
     Returns None if no current player (shouldn't happen in valid game state).
 
     Returns:
@@ -60,11 +54,6 @@ def get_game_context(G):
             - player: Current player ID ("p1" or "p2")
             - opponent: Opponent player ID
             - current_turn: Turn number (int)
-            - play_zone: Current player's play zone
-            - opponent_play_zone: Opponent's play zone
-            - hand_zone: Current player's hand zone
-            - ink_zone: Current player's ink zone
-            - discard_zone: Current player's discard zone
     """
     edges = edges_by_label(G, "CURRENT_TURN")
     if not edges:
@@ -78,11 +67,6 @@ def get_game_context(G):
         'player': player,
         'opponent': opponent,
         'current_turn': current_turn,
-        'play_zone': get_player_zone(player, 'play'),
-        'opponent_play_zone': get_player_zone(opponent, 'play'),
-        'hand_zone': get_player_zone(player, 'hand'),
-        'ink_zone': get_player_zone(player, 'ink'),
-        'discard_zone': get_player_zone(player, 'discard'),
     }
 
 
@@ -103,3 +87,20 @@ def get_card_data(G, card_node: str):
     card_db = get_card_db()
     card_name = get_node_attr(G, card_node, 'label')
     return card_db[card_name]  # Fail fast if missing
+
+
+def cards_in_zone(G, player: str, zone: str) -> list[str]:
+    """
+    Get all cards in a player's zone.
+
+    Args:
+        G: Game graph
+        player: Player ID ("p1" or "p2")
+        zone: Zone kind (ZONE_HAND, ZONE_PLAY, etc.)
+
+    Returns:
+        List of card node IDs in that zone
+    """
+    return [n for n in G.nodes()
+            if n.startswith(f'{player}.')
+            and get_node_attr(G, n, 'zone') == zone]

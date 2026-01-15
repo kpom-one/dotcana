@@ -3,9 +3,9 @@ State-based effects.
 
 Checks and resolves state-based effects after each action.
 """
-from lib.core.graph import edges_by_label, get_node_attr
+from lib.core.graph import get_node_attr
 from lib.lorcana.cards import get_willpower
-from lib.lorcana.helpers import get_card_data, get_player_zone
+from lib.lorcana.helpers import get_card_data, cards_in_zone, ZONE_PLAY, ZONE_DISCARD
 
 
 def check_state_based_effects(state) -> None:
@@ -20,19 +20,11 @@ def check_state_based_effects(state) -> None:
 
 def check_and_banish_damaged_characters(state) -> None:
     """Check all characters in play and banish those with lethal damage."""
-    # Find all play zones
-    play_zones = [
-        node for node in state.graph.nodes()
-        if get_node_attr(state.graph, node, 'kind', '') == 'play'
-    ]
-
     cards_to_banish = []
 
-    for play_zone in play_zones:
-        # Find cards IN this play zone
-        cards_in_play = [u for u, v, _ in edges_by_label(state.graph, "IN") if v == play_zone]
-
-        for card_node in cards_in_play:
+    # Check both players' play zones
+    for player in ['p1', 'p2']:
+        for card_node in cards_in_zone(state.graph, player, ZONE_PLAY):
             card_data = get_card_data(state.graph, card_node)
 
             # Only check characters
@@ -52,12 +44,4 @@ def check_and_banish_damaged_characters(state) -> None:
 
     # Banish all marked cards
     for card_node in cards_to_banish:
-        # Find which zone this card is in (via IN edge)
-        in_edges = [v for u, v, _ in edges_by_label(state.graph, "IN") if u == card_node]
-        if in_edges:
-            current_zone = in_edges[0]
-            # Extract player from zone name (e.g., "z.p1.play" -> "p1")
-            player = current_zone.split('.')[1]
-            discard_zone = get_player_zone(player, 'discard')
-
-            state.move_card(card_node, discard_zone)
+        state.move_card(card_node, ZONE_DISCARD)

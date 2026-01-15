@@ -26,7 +26,7 @@ def backpropagate(winning_path: str, stop_at: str, on_level) -> None:
             break
 
         action_path.insert(0, action)
-        suffix = ".".join(action_path)
+        suffix = "".join(action_path)
 
         on_level(parent, suffix)
 

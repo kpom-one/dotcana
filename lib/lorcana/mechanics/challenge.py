@@ -4,9 +4,9 @@ Challenge mechanic.
 Compute when characters can challenge, and execute the challenge action.
 """
 import networkx as nx
-from lib.core.graph import edges_by_label, get_node_attr
+from lib.core.graph import get_node_attr
 from lib.lorcana.cards import get_strength
-from lib.lorcana.helpers import ActionEdge, get_game_context, get_card_data
+from lib.lorcana.helpers import ActionEdge, get_game_context, get_card_data, cards_in_zone, ZONE_PLAY
 
 
 def compute_can_challenge(G: nx.MultiDiGraph) -> list[ActionEdge]:
@@ -19,10 +19,10 @@ def compute_can_challenge(G: nx.MultiDiGraph) -> list[ActionEdge]:
         return result
 
     # Find characters in current player's play zone (potential challengers)
-    cards_in_play = [u for u, v, _ in edges_by_label(G, "IN") if v == ctx['play_zone']]
+    cards_in_play = cards_in_zone(G, ctx['player'], ZONE_PLAY)
 
     # Find exerted characters in opponent's play zone (potential targets)
-    opponent_cards = [u for u, v, _ in edges_by_label(G, "IN") if v == ctx['opponent_play_zone']]
+    opponent_cards = cards_in_zone(G, ctx['opponent'], ZONE_PLAY)
 
     # Check each potential challenger
     for challenger in cards_in_play:

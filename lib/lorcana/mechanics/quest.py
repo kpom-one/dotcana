@@ -4,8 +4,8 @@ Quest mechanic.
 Compute when characters can quest, and execute the quest action.
 """
 import networkx as nx
-from lib.core.graph import edges_by_label, get_node_attr
-from lib.lorcana.helpers import ActionEdge, get_game_context, get_card_data
+from lib.core.graph import get_node_attr
+from lib.lorcana.helpers import ActionEdge, get_game_context, get_card_data, cards_in_zone, ZONE_PLAY
 
 
 def compute_can_quest(G: nx.MultiDiGraph) -> list[ActionEdge]:
@@ -17,8 +17,8 @@ def compute_can_quest(G: nx.MultiDiGraph) -> list[ActionEdge]:
     if not ctx:
         return result
 
-    # Find cards IN play
-    cards_in_play = [u for u, v, _ in edges_by_label(G, "IN") if v == ctx['play_zone']]
+    # Find cards in play
+    cards_in_play = cards_in_zone(G, ctx['player'], ZONE_PLAY)
 
     # Check each card for quest eligibility
     for card_node in cards_in_play:

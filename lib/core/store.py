@@ -79,14 +79,14 @@ class StateStore(ABC):
         """
         pass
 
-    def get_outcomes(self, path: Path | str) -> list[str]:
+    def get_outcomes(self, path: Path | str) -> dict:
         """
-        Get outcome suffixes at this state.
+        Get outcomes data at this state.
 
         Args:
             path: Identifier for the state
 
         Returns:
-            List of action-path suffixes (e.g., ["0.1.2", "3.4"])
+            Dict with 'outcomes' (per-action stats), 'p1_wins', 'p2_wins' (path lists)
         """
-        return []
+        return {"outcomes": {}, "p1_wins": [], "p2_wins": []}
