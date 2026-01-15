@@ -1,0 +1,7 @@
+0: challenge:p2.mulan_free_spirit.c->p1.heathcliff_stoic_butler.d
+1: challenge:p2.prince_naveen_penniless_royal.a->p1.heathcliff_stoic_butler.d
+2: ink:p2.stitch_carefree_surfer.c
+3: end
+4: play:p2.stitch_carefree_surfer.c
+5: quest:p2.mulan_free_spirit.c
+6: quest:p2.prince_naveen_penniless_royal.a

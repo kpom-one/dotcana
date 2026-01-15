@@ -1,0 +1,4 @@
+0: ink:p2.chien_po_imperial_soldier.a
+1: ink:p2.genie_satisfied_dragon.b
+2: ink:p2.genie_satisfied_dragon.d
+3: end

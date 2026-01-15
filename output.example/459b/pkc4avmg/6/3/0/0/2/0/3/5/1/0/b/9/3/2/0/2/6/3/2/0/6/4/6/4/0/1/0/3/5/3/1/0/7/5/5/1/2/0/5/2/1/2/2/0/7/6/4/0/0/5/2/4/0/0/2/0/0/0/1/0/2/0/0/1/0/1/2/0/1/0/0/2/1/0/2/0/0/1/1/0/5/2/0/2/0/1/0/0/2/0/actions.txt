@@ -1,0 +1,5 @@
+0: challenge:p2.mulan_free_spirit.b->p1.heathcliff_stoic_butler.c
+1: ink:p2.jafar_royal_vizier.b
+2: end
+3: play:p2.jafar_royal_vizier.b
+4: quest:p2.mulan_free_spirit.b

@@ -1,0 +1,17 @@
+0: challenge:p1.chip_the_teacup_gentle_soul.c->p2.dumptruck_karnage's_second_mate.b
+1: challenge:p1.chip_the_teacup_gentle_soul.c->p2.mr._arrow_legacy's_first_mate.d
+2: challenge:p1.chip_the_teacup_gentle_soul.c->p2.robin_hood_beloved_outlaw.b
+3: challenge:p1.maleficent_sorceress.d->p2.dumptruck_karnage's_second_mate.b
+4: challenge:p1.maleficent_sorceress.d->p2.mr._arrow_legacy's_first_mate.d
+5: challenge:p1.maleficent_sorceress.d->p2.robin_hood_beloved_outlaw.b
+6: challenge:p1.the_white_rose_jewel_of_the_garden.b->p2.dumptruck_karnage's_second_mate.b
+7: challenge:p1.the_white_rose_jewel_of_the_garden.b->p2.mr._arrow_legacy's_first_mate.d
+8: challenge:p1.the_white_rose_jewel_of_the_garden.b->p2.robin_hood_beloved_outlaw.b
+9: ink:p1.fred_mascot_by_day.a
+a: ink:p1.kuzco_wanted_llama.a
+b: end
+c: play:p1.fred_mascot_by_day.a
+d: play:p1.kuzco_wanted_llama.a
+e: quest:p1.chip_the_teacup_gentle_soul.c
+f: quest:p1.maleficent_sorceress.d
+g: quest:p1.the_white_rose_jewel_of_the_garden.b

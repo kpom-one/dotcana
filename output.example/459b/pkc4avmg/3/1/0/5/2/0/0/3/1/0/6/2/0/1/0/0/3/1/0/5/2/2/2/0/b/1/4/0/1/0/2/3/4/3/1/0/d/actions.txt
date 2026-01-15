@@ -1,0 +1,11 @@
+0: challenge:p1.fred_mascot_by_day.c->p2.jafar_royal_vizier.c
+1: challenge:p1.fred_mascot_by_day.c->p2.robin_hood_beloved_outlaw.d
+2: challenge:p1.the_white_rose_jewel_of_the_garden.a->p2.jafar_royal_vizier.c
+3: challenge:p1.the_white_rose_jewel_of_the_garden.a->p2.robin_hood_beloved_outlaw.d
+4: ink:p1.fred_mascot_by_day.a
+5: ink:p1.heathcliff_stoic_butler.d
+6: end
+7: play:p1.fred_mascot_by_day.a
+8: play:p1.heathcliff_stoic_butler.d
+9: quest:p1.fred_mascot_by_day.c
+a: quest:p1.the_white_rose_jewel_of_the_garden.a

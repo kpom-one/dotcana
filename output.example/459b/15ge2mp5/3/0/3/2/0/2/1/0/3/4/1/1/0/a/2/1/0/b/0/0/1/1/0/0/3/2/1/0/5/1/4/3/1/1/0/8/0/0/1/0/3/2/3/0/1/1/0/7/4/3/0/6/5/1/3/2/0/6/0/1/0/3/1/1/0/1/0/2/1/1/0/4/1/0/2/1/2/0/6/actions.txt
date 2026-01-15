@@ -1,0 +1,5 @@
+0: challenge:p1.cogsworth_illuminary_watchman.a->p2.arges_the_cyclops.d
+1: ink:p1.tinker_bell_fast_flier.b
+2: end
+3: play:p1.tinker_bell_fast_flier.b
+4: quest:p1.cogsworth_illuminary_watchman.a

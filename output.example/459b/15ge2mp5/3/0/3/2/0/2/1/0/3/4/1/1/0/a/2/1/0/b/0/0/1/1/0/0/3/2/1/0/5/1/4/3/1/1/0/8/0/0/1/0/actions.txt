@@ -1,0 +1,8 @@
+0: ink:p2.chien_po_imperial_soldier.d
+1: ink:p2.mulan_free_spirit.d
+2: end
+3: play:p2.mulan_free_spirit.d
+4: quest:p2.jafar_royal_vizier.d
+5: quest:p2.prince_eric_dashing_and_brave.b
+6: quest:p2.simba_protective_cub.d
+7: quest:p2.stitch_new_dog.a

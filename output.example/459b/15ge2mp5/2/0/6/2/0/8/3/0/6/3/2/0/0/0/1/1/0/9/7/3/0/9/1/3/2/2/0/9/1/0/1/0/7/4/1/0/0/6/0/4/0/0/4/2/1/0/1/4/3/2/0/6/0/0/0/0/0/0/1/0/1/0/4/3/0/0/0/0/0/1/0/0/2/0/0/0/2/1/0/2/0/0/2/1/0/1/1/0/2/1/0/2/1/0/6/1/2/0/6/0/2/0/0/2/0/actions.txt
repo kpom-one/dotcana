@@ -1,0 +1,5 @@
+0: challenge:p2.mickey_mouse_standard_bearer.c->p1.tor_florist.c
+1: ink:p2.simba_protective_cub.c
+2: end
+3: play:p2.simba_protective_cub.c
+4: quest:p2.mickey_mouse_standard_bearer.c

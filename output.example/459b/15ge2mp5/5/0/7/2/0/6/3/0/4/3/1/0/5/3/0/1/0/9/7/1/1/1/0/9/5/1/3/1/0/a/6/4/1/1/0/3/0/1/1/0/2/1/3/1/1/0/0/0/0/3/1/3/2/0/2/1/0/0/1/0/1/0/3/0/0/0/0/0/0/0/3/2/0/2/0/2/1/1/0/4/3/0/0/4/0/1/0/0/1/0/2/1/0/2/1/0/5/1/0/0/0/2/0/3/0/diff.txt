@@ -1,0 +1,11 @@
+# turn: 28
+# current_player: p1
+# lore: p1=10, p2=16
+# action: ink:p1.aladdin_prince_ali.c
+
+set node p1 ink_available=10 ink_drops=0 ink_total=10
+set node p1.aladdin_prince_ali.c zone=ink
+remove edge p1.aladdin_prince_ali.c -> p1 CAN_INK
+remove edge p1.aladdin_prince_ali.c -> p1 CAN_PLAY
+set edge p1 -> game CAN_PASS action_id=0
+set edge p1.winnie_the_pooh_hunny_wizard.a -> p1 CAN_QUEST action_id=1

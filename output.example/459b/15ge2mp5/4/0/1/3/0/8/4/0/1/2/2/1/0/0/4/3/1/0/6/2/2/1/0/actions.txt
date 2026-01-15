@@ -1,0 +1,13 @@
+0: challenge:p1.fred_mascot_by_day.d->p2.robin_hood_beloved_outlaw.c
+1: challenge:p1.fred_mascot_by_day.d->p2.robin_hood_beloved_outlaw.d
+2: challenge:p1.kuzco_wanted_llama.c->p2.robin_hood_beloved_outlaw.c
+3: challenge:p1.kuzco_wanted_llama.c->p2.robin_hood_beloved_outlaw.d
+4: ink:p1.cauldron_born_mindless_horde.b
+5: ink:p1.chip_the_teacup_gentle_soul.d
+6: ink:p1.kuzco_wanted_llama.a
+7: ink:p1.tor_florist.a
+8: end
+9: play:p1.chip_the_teacup_gentle_soul.d
+a: play:p1.kuzco_wanted_llama.a
+b: quest:p1.fred_mascot_by_day.d
+c: quest:p1.kuzco_wanted_llama.c

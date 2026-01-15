@@ -1,0 +1,8 @@
+0: challenge:p1.luisa_madrigal_magically_strong_one.d->p2.dumptruck_karnage's_second_mate.d
+1: challenge:p1.luisa_madrigal_magically_strong_one.d->p2.jafar_royal_vizier.d
+2: challenge:p1.luisa_madrigal_magically_strong_one.d->p2.mickey_mouse_standard_bearer.a
+3: challenge:p1.luisa_madrigal_magically_strong_one.d->p2.prince_naveen_penniless_royal.a
+4: ink:p1.heathcliff_stoic_butler.d
+5: end
+6: play:p1.heathcliff_stoic_butler.d
+7: quest:p1.luisa_madrigal_magically_strong_one.d

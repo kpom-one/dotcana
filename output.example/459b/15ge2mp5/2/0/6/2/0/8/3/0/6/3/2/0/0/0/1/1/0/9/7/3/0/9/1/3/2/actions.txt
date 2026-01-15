@@ -1,0 +1,3 @@
+0: challenge:p1.fred_mascot_by_day.d->p2.robin_hood_beloved_outlaw.c
+1: end
+2: quest:p1.fred_mascot_by_day.d

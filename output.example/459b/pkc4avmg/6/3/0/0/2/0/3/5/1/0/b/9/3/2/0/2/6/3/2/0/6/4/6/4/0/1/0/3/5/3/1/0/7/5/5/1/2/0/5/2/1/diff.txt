@@ -1,0 +1,13 @@
+# turn: 8
+# current_player: p1
+# lore: p1=3, p2=6
+# action: ink:p1.fred_mascot_by_day.a
+
+set node p1 ink_available=5 ink_drops=0 ink_total=5
+set node p1.fred_mascot_by_day.a zone=ink
+remove edge p1.fred_mascot_by_day.a -> p1 CAN_INK
+remove edge p1.fred_mascot_by_day.a -> p1 CAN_PLAY
+remove edge p1.kuzco_wanted_llama.a -> p1 CAN_INK
+set edge p1 -> game CAN_PASS action_id=1
+set edge p1.chip_the_teacup_gentle_soul.c -> p1 CAN_QUEST action_id=3
+set edge p1.kuzco_wanted_llama.a -> p1 CAN_PLAY action_id=2

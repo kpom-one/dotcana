@@ -1,0 +1,11 @@
+# turn: 3
+# current_player: p2
+# lore: p1=1, p2=0
+# action: challenge:p2.robin_hood_beloved_outlaw.b->p1.chip_the_teacup_gentle_soul.a
+
+set node p1.chip_the_teacup_gentle_soul.a damage=2 zone=discard
+set node p2.robin_hood_beloved_outlaw.b damage=2 exerted=1 zone=discard
+remove edge p2.robin_hood_beloved_outlaw.b -> p1.chip_the_teacup_gentle_soul.a CAN_CHALLENGE
+remove edge p2.robin_hood_beloved_outlaw.b -> p2 CAN_QUEST
+set edge p2 -> game CAN_PASS action_id=0
+set edge p2.robin_hood_beloved_outlaw.d -> p2 CAN_PLAY action_id=1

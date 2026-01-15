@@ -1,0 +1,7 @@
+0: challenge:p1.chip_the_teacup_gentle_soul.d->p2.aladdin_cornered_swordsman.c
+1: challenge:p1.chip_the_teacup_gentle_soul.d->p2.robin_hood_beloved_outlaw.c
+2: ink:p1.cauldron_born_mindless_horde.b
+3: ink:p1.tor_florist.a
+4: ink:p1.tor_florist.b
+5: end
+6: quest:p1.chip_the_teacup_gentle_soul.d

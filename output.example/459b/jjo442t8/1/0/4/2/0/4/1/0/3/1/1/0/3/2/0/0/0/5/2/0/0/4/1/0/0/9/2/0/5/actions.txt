@@ -1,0 +1,5 @@
+0: challenge:p1.pinocchio_star_attraction.b->p2.mulan_free_spirit.a
+1: ink:p1.maleficent_sorceress.b
+2: ink:p1.tinker_bell_fast_flier.d
+3: end
+4: quest:p1.pinocchio_star_attraction.b

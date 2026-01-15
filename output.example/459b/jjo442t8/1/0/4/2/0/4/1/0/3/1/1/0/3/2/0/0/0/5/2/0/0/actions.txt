@@ -1,0 +1,6 @@
+0: ink:p1.maleficent_sorceress.b
+1: ink:p1.tinker_bell_fast_flier.b
+2: end
+3: play:p1.maleficent_sorceress.b
+4: play:p1.pinocchio_star_attraction.b
+5: play:p1.tinker_bell_fast_flier.b

@@ -1,0 +1,11 @@
+# turn: 32
+# current_player: p1
+# lore: p1=15, p2=17
+# action: challenge:p1.pinocchio_star_attraction.a->p2.prince_naveen_penniless_royal.c
+
+set node p1.pinocchio_star_attraction.a damage=4 exerted=1 zone=discard
+set node p2.prince_naveen_penniless_royal.c damage=1
+remove edge p1.pinocchio_star_attraction.a -> p1 CAN_QUEST
+remove edge p1.pinocchio_star_attraction.a -> p2.prince_naveen_penniless_royal.c CAN_CHALLENGE
+remove edge p1.pinocchio_star_attraction.a -> p2.simba_protective_cub.b CAN_CHALLENGE
+set edge p1 -> game CAN_PASS action_id=0

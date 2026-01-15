@@ -1,0 +1,7 @@
+0: challenge:p1.fred_mascot_by_day.b->p2.jafar_royal_vizier.c
+1: ink:p1.maleficent_sorceress.c
+2: ink:p1.winnie_the_pooh_hunny_wizard.a
+3: end
+4: play:p1.maleficent_sorceress.c
+5: play:p1.pinocchio_star_attraction.b
+6: quest:p1.fred_mascot_by_day.b

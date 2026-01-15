@@ -1,0 +1,15 @@
+# turn: 30
+# current_player: p1
+# lore: p1=14, p2=19
+# action: challenge:p1.winnie_the_pooh_hunny_wizard.a->p2.simba_protective_cub.a
+
+set node p1.winnie_the_pooh_hunny_wizard.a damage=2 exerted=1
+set node p2.simba_protective_cub.a damage=6 zone=discard
+remove edge p1.winnie_the_pooh_hunny_wizard.a -> p1 CAN_QUEST
+remove edge p1.winnie_the_pooh_hunny_wizard.a -> p2.aladdin_cornered_swordsman.b CAN_CHALLENGE
+remove edge p1.winnie_the_pooh_hunny_wizard.a -> p2.mulan_free_spirit.a CAN_CHALLENGE
+remove edge p1.winnie_the_pooh_hunny_wizard.a -> p2.prince_naveen_penniless_royal.c CAN_CHALLENGE
+remove edge p1.winnie_the_pooh_hunny_wizard.a -> p2.simba_protective_cub.a CAN_CHALLENGE
+set edge p1 -> game CAN_PASS action_id=1
+set edge p1.winnie_the_pooh_hunny_wizard.d -> p1 CAN_INK action_id=0
+set edge p1.winnie_the_pooh_hunny_wizard.d -> p1 CAN_PLAY action_id=2

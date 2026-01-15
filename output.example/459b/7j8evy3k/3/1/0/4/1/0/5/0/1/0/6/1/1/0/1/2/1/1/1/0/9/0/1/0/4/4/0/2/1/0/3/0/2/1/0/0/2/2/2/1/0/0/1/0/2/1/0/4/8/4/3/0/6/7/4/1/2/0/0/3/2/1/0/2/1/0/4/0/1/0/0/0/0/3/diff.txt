@@ -1,0 +1,12 @@
+# turn: 16
+# current_player: p1
+# lore: p1=21, p2=1
+# action: quest:p1.winnie_the_pooh_hunny_wizard.c
+
+set node game game_over=1 winner=p1
+set node p1 lore=21
+set node p1.winnie_the_pooh_hunny_wizard.c exerted=1
+remove edge p1 -> game CAN_PASS
+remove edge p1.lena_sabrewing_rebellious_teenager.a -> p1 CAN_QUEST
+remove edge p1.luisa_madrigal_magically_strong_one.b -> p1 CAN_QUEST
+remove edge p1.winnie_the_pooh_hunny_wizard.c -> p1 CAN_QUEST

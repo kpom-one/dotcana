@@ -1,0 +1,5 @@
+0: challenge:p2.prince_eric_dashing_and_brave.d->p1.tor_florist.a
+1: ink:p2.chien_po_imperial_soldier.b
+2: end
+3: play:p2.chien_po_imperial_soldier.b
+4: quest:p2.prince_eric_dashing_and_brave.d

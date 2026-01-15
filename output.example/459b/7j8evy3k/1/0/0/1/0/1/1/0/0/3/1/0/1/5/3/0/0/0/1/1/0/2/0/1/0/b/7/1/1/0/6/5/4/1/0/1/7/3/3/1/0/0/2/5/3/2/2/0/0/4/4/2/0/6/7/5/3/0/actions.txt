@@ -1,0 +1,14 @@
+0: challenge:p2.mr._arrow_legacy's_first_mate.a->p1.luisa_madrigal_magically_strong_one.c
+1: challenge:p2.mr._arrow_legacy's_first_mate.a->p1.pinocchio_star_attraction.d
+2: challenge:p2.mr._arrow_legacy's_first_mate.a->p1.the_white_rose_jewel_of_the_garden.a
+3: challenge:p2.mulan_free_spirit.c->p1.luisa_madrigal_magically_strong_one.c
+4: challenge:p2.mulan_free_spirit.c->p1.pinocchio_star_attraction.d
+5: challenge:p2.mulan_free_spirit.c->p1.the_white_rose_jewel_of_the_garden.a
+6: challenge:p2.mulan_free_spirit.d->p1.luisa_madrigal_magically_strong_one.c
+7: challenge:p2.mulan_free_spirit.d->p1.pinocchio_star_attraction.d
+8: challenge:p2.mulan_free_spirit.d->p1.the_white_rose_jewel_of_the_garden.a
+9: ink:p2.stitch_carefree_surfer.a
+a: end
+b: quest:p2.mr._arrow_legacy's_first_mate.a
+c: quest:p2.mulan_free_spirit.c
+d: quest:p2.mulan_free_spirit.d

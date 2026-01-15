@@ -1,0 +1,6 @@
+0: challenge:p1.cogsworth_illuminary_watchman.a->p2.robin_hood_beloved_outlaw.d
+1: challenge:p1.fred_mascot_by_day.c->p2.robin_hood_beloved_outlaw.d
+2: end
+3: play:p1.aladdin_prince_ali.a
+4: quest:p1.cogsworth_illuminary_watchman.a
+5: quest:p1.fred_mascot_by_day.c

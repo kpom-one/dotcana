@@ -1,0 +1,5 @@
+0: challenge:p1.cogsworth_illuminary_watchman.a->p2.prince_naveen_penniless_royal.d
+1: challenge:p1.tinker_bell_fast_flier.c->p2.prince_naveen_penniless_royal.d
+2: end
+3: quest:p1.cogsworth_illuminary_watchman.a
+4: quest:p1.tinker_bell_fast_flier.c

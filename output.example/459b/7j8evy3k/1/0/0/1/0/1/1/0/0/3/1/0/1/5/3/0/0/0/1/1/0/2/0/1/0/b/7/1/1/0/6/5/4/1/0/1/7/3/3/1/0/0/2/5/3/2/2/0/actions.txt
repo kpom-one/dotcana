@@ -1,0 +1,12 @@
+0: challenge:p2.genie_satisfied_dragon.d->p1.heathcliff_stoic_butler.d
+1: challenge:p2.genie_satisfied_dragon.d->p1.luisa_madrigal_magically_strong_one.c
+2: challenge:p2.mr._arrow_legacy's_first_mate.a->p1.heathcliff_stoic_butler.d
+3: challenge:p2.mr._arrow_legacy's_first_mate.a->p1.luisa_madrigal_magically_strong_one.c
+4: challenge:p2.mulan_free_spirit.c->p1.heathcliff_stoic_butler.d
+5: challenge:p2.mulan_free_spirit.c->p1.luisa_madrigal_magically_strong_one.c
+6: ink:p2.mulan_free_spirit.d
+7: end
+8: play:p2.mulan_free_spirit.d
+9: quest:p2.genie_satisfied_dragon.d
+a: quest:p2.mr._arrow_legacy's_first_mate.a
+b: quest:p2.mulan_free_spirit.c

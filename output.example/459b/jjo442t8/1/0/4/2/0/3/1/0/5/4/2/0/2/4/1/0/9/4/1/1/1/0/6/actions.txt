@@ -1,0 +1,5 @@
+0: ink:p1.maleficent_sorceress.c
+1: ink:p1.winnie_the_pooh_hunny_wizard.a
+2: end
+3: play:p1.maleficent_sorceress.c
+4: play:p1.pinocchio_star_attraction.b

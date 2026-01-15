@@ -1,0 +1,14 @@
+# turn: 20
+# current_player: p1
+# lore: p1=7, p2=9
+# action: challenge:p1.luisa_madrigal_magically_strong_one.d->p2.stitch_new_dog.c
+
+set node p1.luisa_madrigal_magically_strong_one.d damage=2 exerted=1
+set node p2.stitch_new_dog.c damage=4 zone=discard
+remove edge p1.chip_the_teacup_gentle_soul.d -> p2.stitch_new_dog.c CAN_CHALLENGE
+remove edge p1.luisa_madrigal_magically_strong_one.d -> p1 CAN_QUEST
+remove edge p1.luisa_madrigal_magically_strong_one.d -> p2.stitch_new_dog.c CAN_CHALLENGE
+set edge p1 -> game CAN_PASS action_id=1
+set edge p1.chip_the_teacup_gentle_soul.d -> p1 CAN_QUEST action_id=3
+set edge p1.fred_mascot_by_day.c -> p1 CAN_INK action_id=0
+set edge p1.fred_mascot_by_day.c -> p1 CAN_PLAY action_id=2

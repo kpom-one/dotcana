@@ -1,0 +1,7 @@
+0: challenge:p1.lena_sabrewing_rebellious_teenager.a->p2.robin_hood_beloved_outlaw.b
+1: challenge:p1.luisa_madrigal_magically_strong_one.d->p2.robin_hood_beloved_outlaw.b
+2: ink:p1.fred_mascot_by_day.c
+3: end
+4: play:p1.fred_mascot_by_day.c
+5: quest:p1.lena_sabrewing_rebellious_teenager.a
+6: quest:p1.luisa_madrigal_magically_strong_one.d

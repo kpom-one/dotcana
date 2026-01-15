@@ -1,0 +1,15 @@
+0: challenge:p2.arges_the_cyclops.c->p1.cogsworth_illuminary_watchman.b
+1: challenge:p2.stitch_new_dog.d->p1.cogsworth_illuminary_watchman.b
+2: ink:p2.arges_the_cyclops.b
+3: ink:p2.mulan_free_spirit.c
+4: ink:p2.robin_hood_beloved_outlaw.d
+5: ink:p2.simba_protective_cub.c
+6: ink:p2.simba_protective_cub.d
+7: ink:p2.stitch_carefree_surfer.b
+8: end
+9: play:p2.arges_the_cyclops.b
+a: play:p2.robin_hood_beloved_outlaw.d
+b: play:p2.simba_protective_cub.c
+c: play:p2.simba_protective_cub.d
+d: quest:p2.arges_the_cyclops.c
+e: quest:p2.stitch_new_dog.d

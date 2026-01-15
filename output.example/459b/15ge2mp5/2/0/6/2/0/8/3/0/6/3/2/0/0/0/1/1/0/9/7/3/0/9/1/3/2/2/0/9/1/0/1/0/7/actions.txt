@@ -1,0 +1,6 @@
+0: challenge:p1.chip_the_teacup_gentle_soul.d->p2.aladdin_cornered_swordsman.c
+1: ink:p1.maleficent_sorceress.a
+2: ink:p1.tor_florist.b
+3: end
+4: play:p1.maleficent_sorceress.a
+5: quest:p1.chip_the_teacup_gentle_soul.d

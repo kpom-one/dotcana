@@ -1,0 +1,7 @@
+0: challenge:p2.robin_hood_beloved_outlaw.d->p1.cogsworth_illuminary_watchman.a
+1: end
+2: play:p2.dumptruck_karnage's_second_mate.b
+3: play:p2.jafar_royal_vizier.c
+4: play:p2.mickey_mouse_standard_bearer.c
+5: play:p2.robin_hood_beloved_outlaw.b
+6: quest:p2.robin_hood_beloved_outlaw.d

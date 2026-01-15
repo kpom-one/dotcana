@@ -1,0 +1,5 @@
+0: challenge:p1.winnie_the_pooh_hunny_wizard.b->p2.aladdin_cornered_swordsman.b
+1: ink:p1.winnie_the_pooh_hunny_wizard.d
+2: end
+3: play:p1.winnie_the_pooh_hunny_wizard.d
+4: quest:p1.winnie_the_pooh_hunny_wizard.b

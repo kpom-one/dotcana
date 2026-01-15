@@ -1,0 +1,8 @@
+0: challenge:p2.arges_the_cyclops.c->p1.the_white_rose_jewel_of_the_garden.b
+1: challenge:p2.simba_protective_cub.d->p1.the_white_rose_jewel_of_the_garden.b
+2: end
+3: play:p2.mulan_free_spirit.c
+4: play:p2.prince_eric_dashing_and_brave.a
+5: play:p2.prince_naveen_penniless_royal.a
+6: quest:p2.arges_the_cyclops.c
+7: quest:p2.simba_protective_cub.d

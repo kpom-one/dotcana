@@ -1,0 +1,9 @@
+0: challenge:p1.the_white_rose_jewel_of_the_garden.a->p2.genie_satisfied_dragon.b
+1: challenge:p1.tinker_bell_fast_flier.c->p2.genie_satisfied_dragon.b
+2: ink:p1.fred_mascot_by_day.b
+3: ink:p1.heathcliff_stoic_butler.d
+4: end
+5: play:p1.fred_mascot_by_day.b
+6: play:p1.heathcliff_stoic_butler.d
+7: quest:p1.the_white_rose_jewel_of_the_garden.a
+8: quest:p1.tinker_bell_fast_flier.c

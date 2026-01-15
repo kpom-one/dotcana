@@ -1,0 +1,9 @@
+0: ink:p2.arges_the_cyclops.b
+1: ink:p2.arges_the_cyclops.c
+2: ink:p2.mulan_free_spirit.c
+3: ink:p2.prince_eric_dashing_and_brave.a
+4: ink:p2.prince_naveen_penniless_royal.a
+5: ink:p2.simba_protective_cub.c
+6: ink:p2.simba_protective_cub.d
+7: ink:p2.stitch_new_dog.d
+8: end

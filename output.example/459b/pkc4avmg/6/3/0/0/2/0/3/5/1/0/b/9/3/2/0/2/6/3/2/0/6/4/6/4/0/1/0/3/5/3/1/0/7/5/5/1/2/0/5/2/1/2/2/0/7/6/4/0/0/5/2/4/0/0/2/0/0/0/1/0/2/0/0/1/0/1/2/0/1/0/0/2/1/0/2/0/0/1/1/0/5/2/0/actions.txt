@@ -1,0 +1,7 @@
+0: challenge:p2.mickey_mouse_standard_bearer.b->p1.fred_mascot_by_day.d
+1: challenge:p2.mulan_free_spirit.b->p1.fred_mascot_by_day.d
+2: ink:p2.prince_naveen_penniless_royal.c
+3: end
+4: play:p2.prince_naveen_penniless_royal.c
+5: quest:p2.mickey_mouse_standard_bearer.b
+6: quest:p2.mulan_free_spirit.b

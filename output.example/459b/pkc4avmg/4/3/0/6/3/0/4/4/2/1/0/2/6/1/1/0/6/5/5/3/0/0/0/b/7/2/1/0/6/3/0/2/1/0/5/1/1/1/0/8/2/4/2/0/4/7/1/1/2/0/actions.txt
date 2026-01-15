@@ -1,0 +1,5 @@
+0: challenge:p1.aladdin_prince_ali.a->p2.mr._arrow_legacy's_first_mate.d
+1: ink:p1.aladdin_prince_ali.c
+2: end
+3: play:p1.aladdin_prince_ali.c
+4: quest:p1.aladdin_prince_ali.a

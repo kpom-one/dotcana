@@ -1,0 +1,7 @@
+0: challenge:p2.mulan_free_spirit.d->p1.tor_florist.b
+1: ink:p2.arges_the_cyclops.d
+2: ink:p2.mulan_free_spirit.b
+3: end
+4: play:p2.arges_the_cyclops.d
+5: play:p2.mulan_free_spirit.b
+6: quest:p2.mulan_free_spirit.d

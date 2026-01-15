@@ -1,0 +1,6 @@
+0: challenge:p1.luisa_madrigal_magically_strong_one.b->p2.mickey_mouse_standard_bearer.d
+1: challenge:p1.luisa_madrigal_magically_strong_one.b->p2.stitch_carefree_surfer.c
+2: ink:p1.winnie_the_pooh_hunny_wizard.b
+3: end
+4: play:p1.winnie_the_pooh_hunny_wizard.b
+5: quest:p1.luisa_madrigal_magically_strong_one.b

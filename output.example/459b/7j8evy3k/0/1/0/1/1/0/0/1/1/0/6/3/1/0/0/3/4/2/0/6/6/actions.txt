@@ -1,0 +1,4 @@
+0: challenge:p2.mickey_mouse_standard_bearer.a->p1.cogsworth_illuminary_watchman.a
+1: challenge:p2.mickey_mouse_standard_bearer.a->p1.pinocchio_star_attraction.d
+2: end
+3: quest:p2.mickey_mouse_standard_bearer.a

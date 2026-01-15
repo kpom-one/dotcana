@@ -1,0 +1,5 @@
+0: challenge:p1.winnie_the_pooh_hunny_wizard.a->p2.dumptruck_karnage's_second_mate.a
+1: ink:p1.tor_florist.d
+2: end
+3: play:p1.tor_florist.d
+4: quest:p1.winnie_the_pooh_hunny_wizard.a

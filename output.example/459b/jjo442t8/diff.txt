@@ -1,0 +1,25 @@
+# turn: 0
+# current_player: p1
+# lore: p1=0, p2=0
+# action: initial
+
+add node p1.aladdin_prince_ali.c card_id=69 damage=0 exerted=0 label=aladdin_prince_ali type=Card zone=hand
+add node p1.cauldron_born_mindless_horde.c card_id=2228 damage=0 exerted=0 label=cauldron_born_mindless_horde type=Card zone=hand
+add node p1.luisa_madrigal_magically_strong_one.a card_id=738 damage=0 exerted=0 label=luisa_madrigal_magically_strong_one type=Card zone=hand
+add node p1.luisa_madrigal_magically_strong_one.d card_id=738 damage=0 exerted=0 label=luisa_madrigal_magically_strong_one type=Card zone=hand
+add node p1.maleficent_sorceress.c card_id=49 damage=0 exerted=0 label=maleficent_sorceress type=Card zone=hand
+add node p1.tinker_bell_fast_flier.b card_id=1242 damage=0 exerted=0 label=tinker_bell_fast_flier type=Card zone=hand
+add node p1.winnie_the_pooh_hunny_wizard.a card_id=275 damage=0 exerted=0 label=winnie_the_pooh_hunny_wizard type=Card zone=hand
+add node p2.chien_po_imperial_soldier.b card_id=869 damage=0 exerted=0 label=chien_po_imperial_soldier type=Card zone=hand
+add node p2.dumptruck_karnage's_second_mate.d card_id=1849 damage=0 exerted=0 label=dumptruck_karnage's_second_mate type=Card zone=hand
+add node p2.jafar_royal_vizier.c card_id=400 damage=0 exerted=0 label=jafar_royal_vizier type=Card zone=hand
+add node p2.jafar_royal_vizier.d card_id=400 damage=0 exerted=0 label=jafar_royal_vizier type=Card zone=hand
+add node p2.robin_hood_beloved_outlaw.b card_id=625 damage=0 exerted=0 label=robin_hood_beloved_outlaw type=Card zone=hand
+add node p2.robin_hood_beloved_outlaw.d card_id=625 damage=0 exerted=0 label=robin_hood_beloved_outlaw type=Card zone=hand
+add node p2.simba_protective_cub.a card_id=20 damage=0 exerted=0 label=simba_protective_cub type=Card zone=hand
+add edge p1.aladdin_prince_ali.c -> p1 CAN_INK action_id=0 action_type=CAN_INK description=ink:p1.aladdin_prince_ali.c
+add edge p1.cauldron_born_mindless_horde.c -> p1 CAN_INK action_id=1 action_type=CAN_INK description=ink:p1.cauldron_born_mindless_horde.c
+add edge p1.maleficent_sorceress.c -> p1 CAN_INK action_id=2 action_type=CAN_INK description=ink:p1.maleficent_sorceress.c
+add edge p1.tinker_bell_fast_flier.b -> p1 CAN_INK action_id=3 action_type=CAN_INK description=ink:p1.tinker_bell_fast_flier.b
+add edge p1.winnie_the_pooh_hunny_wizard.a -> p1 CAN_INK action_id=4 action_type=CAN_INK description=ink:p1.winnie_the_pooh_hunny_wizard.a
+set edge p1 -> game CAN_PASS action_id=5

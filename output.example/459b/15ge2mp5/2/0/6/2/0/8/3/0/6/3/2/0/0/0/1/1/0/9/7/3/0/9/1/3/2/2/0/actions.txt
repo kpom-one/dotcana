@@ -1,0 +1,14 @@
+0: challenge:p2.aladdin_cornered_swordsman.c->p1.fred_mascot_by_day.d
+1: challenge:p2.robin_hood_beloved_outlaw.c->p1.fred_mascot_by_day.d
+2: ink:p2.chien_po_imperial_soldier.d
+3: ink:p2.jafar_royal_vizier.d
+4: ink:p2.mulan_free_spirit.b
+5: ink:p2.prince_eric_dashing_and_brave.b
+6: ink:p2.prince_naveen_penniless_royal.c
+7: end
+8: play:p2.jafar_royal_vizier.d
+9: play:p2.mulan_free_spirit.b
+a: play:p2.prince_eric_dashing_and_brave.b
+b: play:p2.prince_naveen_penniless_royal.c
+c: quest:p2.aladdin_cornered_swordsman.c
+d: quest:p2.robin_hood_beloved_outlaw.c

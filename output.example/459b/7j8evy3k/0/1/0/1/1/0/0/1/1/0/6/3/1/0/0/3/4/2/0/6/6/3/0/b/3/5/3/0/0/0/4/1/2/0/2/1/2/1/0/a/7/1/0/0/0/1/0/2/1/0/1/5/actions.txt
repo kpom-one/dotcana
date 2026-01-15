@@ -1,0 +1,4 @@
+0: challenge:p2.aladdin_cornered_swordsman.b->p1.heathcliff_stoic_butler.d
+1: ink:p2.mulan_free_spirit.c
+2: end
+3: quest:p2.aladdin_cornered_swordsman.b

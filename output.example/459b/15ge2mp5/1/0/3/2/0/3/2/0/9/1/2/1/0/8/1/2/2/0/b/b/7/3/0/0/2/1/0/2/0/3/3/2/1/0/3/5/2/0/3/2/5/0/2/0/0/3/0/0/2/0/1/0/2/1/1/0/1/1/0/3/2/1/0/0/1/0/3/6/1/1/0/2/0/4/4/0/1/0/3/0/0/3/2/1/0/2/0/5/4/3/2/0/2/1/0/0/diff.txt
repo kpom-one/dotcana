@@ -1,0 +1,13 @@
+# turn: 24
+# current_player: p1
+# lore: p1=16, p2=9
+# action: ink:p1.tor_florist.c
+
+set node p1 ink_available=9 ink_drops=0 ink_total=9
+set node p1.tor_florist.c zone=ink
+remove edge p1.tor_florist.c -> p1 CAN_INK
+remove edge p1.tor_florist.c -> p1 CAN_PLAY
+set edge p1 -> game CAN_PASS action_id=0
+set edge p1.cogsworth_illuminary_watchman.c -> p1 CAN_QUEST action_id=1
+set edge p1.luisa_madrigal_magically_strong_one.a -> p1 CAN_QUEST action_id=2
+set edge p1.winnie_the_pooh_hunny_wizard.a -> p1 CAN_QUEST action_id=3

@@ -1,0 +1,8 @@
+# turn: 6
+# current_player: p1
+# lore: p1=7, p2=1
+# action: quest:p1.chip_the_teacup_gentle_soul.d
+
+set node p1 lore=7
+set node p1.chip_the_teacup_gentle_soul.d exerted=1
+remove edge p1.chip_the_teacup_gentle_soul.d -> p1 CAN_QUEST

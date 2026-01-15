@@ -1,0 +1,6 @@
+0: challenge:p2.prince_naveen_penniless_royal.d->p1.aladdin_prince_ali.d
+1: challenge:p2.prince_naveen_penniless_royal.d->p1.winnie_the_pooh_hunny_wizard.b
+2: ink:p2.chien_po_imperial_soldier.a
+3: end
+4: play:p2.chien_po_imperial_soldier.a
+5: quest:p2.prince_naveen_penniless_royal.d

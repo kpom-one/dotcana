@@ -1,0 +1,11 @@
+0: challenge:p2.mulan_free_spirit.b->p1.the_white_rose_jewel_of_the_garden.a
+1: ink:p2.jafar_royal_vizier.d
+2: ink:p2.mulan_free_spirit.d
+3: ink:p2.prince_eric_dashing_and_brave.b
+4: ink:p2.prince_naveen_penniless_royal.c
+5: end
+6: play:p2.jafar_royal_vizier.d
+7: play:p2.mulan_free_spirit.d
+8: play:p2.prince_eric_dashing_and_brave.b
+9: play:p2.prince_naveen_penniless_royal.c
+a: quest:p2.mulan_free_spirit.b

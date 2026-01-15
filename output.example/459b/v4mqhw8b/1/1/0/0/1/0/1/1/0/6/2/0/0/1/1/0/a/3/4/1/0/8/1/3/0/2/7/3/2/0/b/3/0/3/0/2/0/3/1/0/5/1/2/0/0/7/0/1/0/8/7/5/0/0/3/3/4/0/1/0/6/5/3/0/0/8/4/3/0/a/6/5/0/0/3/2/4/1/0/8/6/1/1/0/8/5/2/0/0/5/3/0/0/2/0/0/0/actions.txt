@@ -1,0 +1,7 @@
+0: challenge:p1.fred_mascot_by_day.c->p2.stitch_carefree_surfer.c
+1: challenge:p1.lena_sabrewing_rebellious_teenager.a->p2.stitch_carefree_surfer.c
+2: ink:p1.tinker_bell_fast_flier.c
+3: end
+4: play:p1.tinker_bell_fast_flier.c
+5: quest:p1.fred_mascot_by_day.c
+6: quest:p1.lena_sabrewing_rebellious_teenager.a

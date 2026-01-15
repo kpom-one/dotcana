@@ -1,0 +1,8 @@
+# turn: 8
+# current_player: p1
+# lore: p1=7, p2=3
+# action: quest:p1.the_white_rose_jewel_of_the_garden.a
+
+set node p1 lore=7
+set node p1.the_white_rose_jewel_of_the_garden.a exerted=1
+remove edge p1.the_white_rose_jewel_of_the_garden.a -> p1 CAN_QUEST

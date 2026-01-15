@@ -1,0 +1,14 @@
+# turn: 9
+# current_player: p2
+# lore: p1=2, p2=3
+# action: play:p2.prince_naveen_penniless_royal.a
+
+set node p2 ink_available=1
+set node p2.prince_naveen_penniless_royal.a entered_play=9 zone=play
+remove edge p2.genie_satisfied_dragon.c -> p2 CAN_PLAY
+remove edge p2.prince_naveen_penniless_royal.a -> p2 CAN_INK
+remove edge p2.prince_naveen_penniless_royal.a -> p2 CAN_PLAY
+set edge p2 -> game CAN_PASS action_id=5
+set edge p2.prince_eric_dashing_and_brave.a -> p2 CAN_QUEST action_id=6
+set edge p2.simba_protective_cub.d -> p2 CAN_QUEST action_id=7
+set edge p2.stitch_carefree_surfer.b -> p2 CAN_INK action_id=4

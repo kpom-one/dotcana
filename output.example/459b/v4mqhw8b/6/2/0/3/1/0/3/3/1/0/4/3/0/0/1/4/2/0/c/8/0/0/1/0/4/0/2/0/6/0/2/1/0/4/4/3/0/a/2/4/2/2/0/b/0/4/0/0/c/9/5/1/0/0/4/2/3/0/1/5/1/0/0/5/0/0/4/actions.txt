@@ -1,0 +1,5 @@
+0: challenge:p2.genie_satisfied_dragon.d->p1.heathcliff_stoic_butler.a
+1: challenge:p2.simba_protective_cub.c->p1.heathcliff_stoic_butler.a
+2: end
+3: quest:p2.genie_satisfied_dragon.d
+4: quest:p2.simba_protective_cub.c

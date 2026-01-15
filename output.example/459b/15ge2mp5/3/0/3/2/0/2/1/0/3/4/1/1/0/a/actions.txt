@@ -1,0 +1,9 @@
+0: ink:p1.cauldron_born_mindless_horde.b
+1: ink:p1.fred_mascot_by_day.d
+2: ink:p1.kuzco_wanted_llama.c
+3: ink:p1.maleficent_sorceress.c
+4: ink:p1.the_white_rose_jewel_of_the_garden.a
+5: ink:p1.tor_florist.a
+6: end
+7: play:p1.fred_mascot_by_day.d
+8: play:p1.kuzco_wanted_llama.c

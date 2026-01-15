@@ -1,0 +1,11 @@
+0: challenge:p1.the_white_rose_jewel_of_the_garden.b->p2.robin_hood_beloved_outlaw.b
+1: challenge:p1.the_white_rose_jewel_of_the_garden.b->p2.robin_hood_beloved_outlaw.d
+2: ink:p1.chip_the_teacup_gentle_soul.c
+3: ink:p1.heathcliff_stoic_butler.d
+4: ink:p1.kuzco_wanted_llama.a
+5: ink:p1.maleficent_sorceress.d
+6: end
+7: play:p1.chip_the_teacup_gentle_soul.c
+8: play:p1.kuzco_wanted_llama.a
+9: play:p1.maleficent_sorceress.d
+a: quest:p1.the_white_rose_jewel_of_the_garden.b

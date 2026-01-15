@@ -1,0 +1,8 @@
+0: challenge:p1.cogsworth_illuminary_watchman.b->p2.stitch_new_dog.d
+1: challenge:p1.kuzco_wanted_llama.c->p2.stitch_new_dog.d
+2: end
+3: play:p1.the_white_rose_jewel_of_the_garden.b
+4: play:p1.the_white_rose_jewel_of_the_garden.c
+5: play:p1.tinker_bell_fast_flier.a
+6: quest:p1.cogsworth_illuminary_watchman.b
+7: quest:p1.kuzco_wanted_llama.c

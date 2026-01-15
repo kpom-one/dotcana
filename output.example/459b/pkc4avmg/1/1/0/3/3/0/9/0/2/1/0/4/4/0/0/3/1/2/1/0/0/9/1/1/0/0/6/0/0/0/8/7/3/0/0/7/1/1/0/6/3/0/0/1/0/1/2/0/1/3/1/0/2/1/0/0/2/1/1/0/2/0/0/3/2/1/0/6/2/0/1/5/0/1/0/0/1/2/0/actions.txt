@@ -1,0 +1,5 @@
+0: challenge:p2.jafar_royal_vizier.c->p1.cauldron_born_mindless_horde.c
+1: ink:p2.simba_protective_cub.a
+2: end
+3: play:p2.simba_protective_cub.a
+4: quest:p2.jafar_royal_vizier.c

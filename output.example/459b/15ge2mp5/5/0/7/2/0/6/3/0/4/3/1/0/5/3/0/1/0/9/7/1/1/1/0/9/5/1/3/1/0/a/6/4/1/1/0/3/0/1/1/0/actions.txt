@@ -1,0 +1,9 @@
+0: ink:p2.jafar_royal_vizier.d
+1: ink:p2.mulan_free_spirit.d
+2: ink:p2.prince_naveen_penniless_royal.a
+3: end
+4: play:p2.jafar_royal_vizier.d
+5: play:p2.mulan_free_spirit.d
+6: play:p2.prince_naveen_penniless_royal.a
+7: quest:p2.mulan_free_spirit.b
+8: quest:p2.robin_hood_beloved_outlaw.d

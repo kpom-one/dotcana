@@ -1,0 +1,5 @@
+0: challenge:p2.arges_the_cyclops.b->p1.cogsworth_illuminary_watchman.a
+1: challenge:p2.arges_the_cyclops.b->p1.luisa_madrigal_magically_strong_one.a
+2: challenge:p2.arges_the_cyclops.b->p1.tinker_bell_fast_flier.b
+3: end
+4: quest:p2.arges_the_cyclops.b

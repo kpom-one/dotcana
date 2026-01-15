@@ -1,0 +1,15 @@
+# turn: 25
+# current_player: p2
+# lore: p1=12, p2=21
+# action: quest:p2.stitch_carefree_surfer.b
+
+set node game game_over=1 winner=p2
+set node p2 lore=21
+set node p2.stitch_carefree_surfer.b exerted=1
+remove edge p2 -> game CAN_PASS
+remove edge p2.chien_po_imperial_soldier.b -> p1.aladdin_prince_ali.b CAN_CHALLENGE
+remove edge p2.chien_po_imperial_soldier.b -> p2 CAN_QUEST
+remove edge p2.robin_hood_beloved_outlaw.d -> p2 CAN_INK
+remove edge p2.robin_hood_beloved_outlaw.d -> p2 CAN_PLAY
+remove edge p2.stitch_carefree_surfer.b -> p1.aladdin_prince_ali.b CAN_CHALLENGE
+remove edge p2.stitch_carefree_surfer.b -> p2 CAN_QUEST

@@ -1,0 +1,7 @@
+0: challenge:p1.the_white_rose_jewel_of_the_garden.a->p2.dumptruck_karnage's_second_mate.b
+1: challenge:p1.the_white_rose_jewel_of_the_garden.a->p2.robin_hood_beloved_outlaw.d
+2: ink:p1.fred_mascot_by_day.c
+3: ink:p1.heathcliff_stoic_butler.d
+4: ink:p1.maleficent_sorceress.d
+5: end
+6: quest:p1.the_white_rose_jewel_of_the_garden.a

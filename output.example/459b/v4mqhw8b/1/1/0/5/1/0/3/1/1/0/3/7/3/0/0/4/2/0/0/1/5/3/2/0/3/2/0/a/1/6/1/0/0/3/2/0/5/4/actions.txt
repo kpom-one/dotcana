@@ -1,0 +1,4 @@
+0: ink:p2.genie_satisfied_dragon.c
+1: ink:p2.stitch_carefree_surfer.b
+2: end
+3: quest:p2.arges_the_cyclops.b

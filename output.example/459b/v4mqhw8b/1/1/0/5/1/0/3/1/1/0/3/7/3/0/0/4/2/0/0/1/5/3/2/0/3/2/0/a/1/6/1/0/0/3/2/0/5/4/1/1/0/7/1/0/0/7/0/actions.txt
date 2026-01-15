@@ -1,0 +1,5 @@
+0: ink:p2.genie_satisfied_dragon.c
+1: ink:p2.genie_satisfied_dragon.d
+2: end
+3: play:p2.genie_satisfied_dragon.c
+4: play:p2.genie_satisfied_dragon.d

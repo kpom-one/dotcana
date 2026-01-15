@@ -1,0 +1,7 @@
+0: challenge:p2.prince_eric_dashing_and_brave.b->p1.maleficent_sorceress.a
+1: ink:p2.arges_the_cyclops.d
+2: ink:p2.prince_naveen_penniless_royal.c
+3: end
+4: play:p2.arges_the_cyclops.d
+5: play:p2.prince_naveen_penniless_royal.c
+6: quest:p2.prince_eric_dashing_and_brave.b

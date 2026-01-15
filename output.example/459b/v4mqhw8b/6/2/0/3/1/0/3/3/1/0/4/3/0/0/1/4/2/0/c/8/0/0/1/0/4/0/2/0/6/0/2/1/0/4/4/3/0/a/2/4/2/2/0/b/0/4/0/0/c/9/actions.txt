@@ -1,0 +1,7 @@
+0: challenge:p2.mulan_free_spirit.c->p1.heathcliff_stoic_butler.a
+1: challenge:p2.mulan_free_spirit.c->p1.the_white_rose_jewel_of_the_garden.b
+2: ink:p2.genie_satisfied_dragon.d
+3: ink:p2.stitch_carefree_surfer.b
+4: end
+5: play:p2.genie_satisfied_dragon.d
+6: quest:p2.mulan_free_spirit.c

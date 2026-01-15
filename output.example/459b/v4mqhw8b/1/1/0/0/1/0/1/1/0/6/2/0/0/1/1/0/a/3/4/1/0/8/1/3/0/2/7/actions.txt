@@ -1,0 +1,6 @@
+0: challenge:p2.arges_the_cyclops.c->p1.the_white_rose_jewel_of_the_garden.b
+1: end
+2: play:p2.mulan_free_spirit.c
+3: play:p2.prince_eric_dashing_and_brave.a
+4: play:p2.prince_naveen_penniless_royal.a
+5: quest:p2.arges_the_cyclops.c

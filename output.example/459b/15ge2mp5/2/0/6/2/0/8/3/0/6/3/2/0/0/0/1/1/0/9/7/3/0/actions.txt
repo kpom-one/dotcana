@@ -1,0 +1,12 @@
+0: challenge:p1.fred_mascot_by_day.d->p2.robin_hood_beloved_outlaw.c
+1: challenge:p1.kuzco_wanted_llama.a->p2.robin_hood_beloved_outlaw.c
+2: ink:p1.chip_the_teacup_gentle_soul.d
+3: ink:p1.maleficent_sorceress.a
+4: ink:p1.the_white_rose_jewel_of_the_garden.a
+5: ink:p1.tor_florist.a
+6: end
+7: play:p1.chip_the_teacup_gentle_soul.d
+8: play:p1.maleficent_sorceress.a
+9: play:p1.the_white_rose_jewel_of_the_garden.a
+a: quest:p1.fred_mascot_by_day.d
+b: quest:p1.kuzco_wanted_llama.a

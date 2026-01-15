@@ -1,0 +1,13 @@
+# turn: 16
+# current_player: p1
+# lore: p1=20, p2=4
+# action: quest:p1.luisa_madrigal_magically_strong_one.b
+
+set node game game_over=1 winner=p1
+set node p1 lore=20
+set node p1.luisa_madrigal_magically_strong_one.b exerted=1
+remove edge p1 -> game CAN_PASS
+remove edge p1.heathcliff_stoic_butler.d -> p1 CAN_QUEST
+remove edge p1.luisa_madrigal_magically_strong_one.b -> p1 CAN_QUEST
+remove edge p1.winnie_the_pooh_hunny_wizard.b -> p1 CAN_INK
+remove edge p1.winnie_the_pooh_hunny_wizard.b -> p1 CAN_PLAY

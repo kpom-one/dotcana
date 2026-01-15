@@ -1,0 +1,9 @@
+0: challenge:p2.robin_hood_beloved_outlaw.d->p1.the_white_rose_jewel_of_the_garden.a
+1: ink:p2.arges_the_cyclops.b
+2: ink:p2.chien_po_imperial_soldier.d
+3: ink:p2.prince_naveen_penniless_royal.a
+4: ink:p2.stitch_carefree_surfer.b
+5: end
+6: play:p2.arges_the_cyclops.b
+7: play:p2.prince_naveen_penniless_royal.a
+8: quest:p2.robin_hood_beloved_outlaw.d

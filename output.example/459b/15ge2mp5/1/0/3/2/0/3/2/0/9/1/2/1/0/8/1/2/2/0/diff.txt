@@ -1,0 +1,28 @@
+# turn: 5
+# current_player: p2
+# lore: p1=1, p2=1
+# action: end
+
+add node p2.aladdin_cornered_swordsman.c card_id=171 damage=0 exerted=0 label=aladdin_cornered_swordsman type=Card zone=hand
+set node game turn=5
+set node p2 ink_available=2 ink_drops=1
+set node p2.robin_hood_beloved_outlaw.d exerted=0
+add edge game -> p2 CURRENT_TURN
+add edge game -> step.p2.main CURRENT_STEP
+add edge p2 -> game CAN_PASS action_id=8 action_type=CAN_PASS description=end
+add edge p2.aladdin_cornered_swordsman.c -> p2 CAN_INK action_id=3 action_type=CAN_INK description=ink:p2.aladdin_cornered_swordsman.c
+add edge p2.aladdin_cornered_swordsman.c -> p2 CAN_PLAY action_id=9 action_type=CAN_PLAY description=play:p2.aladdin_cornered_swordsman.c
+add edge p2.chien_po_imperial_soldier.d -> p2 CAN_INK action_id=4 action_type=CAN_INK description=ink:p2.chien_po_imperial_soldier.d
+add edge p2.mulan_free_spirit.b -> p2 CAN_INK action_id=5 action_type=CAN_INK description=ink:p2.mulan_free_spirit.b
+add edge p2.prince_naveen_penniless_royal.a -> p2 CAN_INK action_id=6 action_type=CAN_INK description=ink:p2.prince_naveen_penniless_royal.a
+add edge p2.robin_hood_beloved_outlaw.c -> p1.kuzco_wanted_llama.c CAN_CHALLENGE action_id=0 action_type=CAN_CHALLENGE description=challenge:p2.robin_hood_beloved_outlaw.c->p1.kuzco_wanted_llama.c
+add edge p2.robin_hood_beloved_outlaw.c -> p2 CAN_QUEST action_id=b action_type=CAN_QUEST description=quest:p2.robin_hood_beloved_outlaw.c
+add edge p2.robin_hood_beloved_outlaw.d -> p1.kuzco_wanted_llama.c CAN_CHALLENGE action_id=1 action_type=CAN_CHALLENGE description=challenge:p2.robin_hood_beloved_outlaw.d->p1.kuzco_wanted_llama.c
+add edge p2.robin_hood_beloved_outlaw.d -> p2 CAN_QUEST action_id=c action_type=CAN_QUEST description=quest:p2.robin_hood_beloved_outlaw.d
+add edge p2.simba_protective_cub.d -> p2 CAN_INK action_id=7 action_type=CAN_INK description=ink:p2.simba_protective_cub.d
+add edge p2.simba_protective_cub.d -> p2 CAN_PLAY action_id=a action_type=CAN_PLAY description=play:p2.simba_protective_cub.d
+add edge p2.stitch_new_dog.a -> p1.kuzco_wanted_llama.c CAN_CHALLENGE action_id=2 action_type=CAN_CHALLENGE description=challenge:p2.stitch_new_dog.a->p1.kuzco_wanted_llama.c
+add edge p2.stitch_new_dog.a -> p2 CAN_QUEST action_id=d action_type=CAN_QUEST description=quest:p2.stitch_new_dog.a
+remove edge game -> p1 CURRENT_TURN
+remove edge game -> step.p1.main CURRENT_STEP
+remove edge p1 -> game CAN_PASS

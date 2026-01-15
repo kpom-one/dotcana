@@ -1,0 +1,9 @@
+0: challenge:p2.jafar_royal_vizier.c->p1.aladdin_prince_ali.c
+1: challenge:p2.robin_hood_beloved_outlaw.d->p1.aladdin_prince_ali.c
+2: ink:p2.chien_po_imperial_soldier.a
+3: ink:p2.chien_po_imperial_soldier.b
+4: ink:p2.mulan_free_spirit.a
+5: ink:p2.prince_naveen_penniless_royal.a
+6: end
+7: quest:p2.jafar_royal_vizier.c
+8: quest:p2.robin_hood_beloved_outlaw.d

@@ -1,0 +1,9 @@
+0: challenge:p2.jafar_royal_vizier.d->p1.cauldron_born_mindless_horde.b
+1: challenge:p2.mulan_free_spirit.d->p1.cauldron_born_mindless_horde.b
+2: challenge:p2.robin_hood_beloved_outlaw.d->p1.cauldron_born_mindless_horde.b
+3: ink:p2.arges_the_cyclops.d
+4: end
+5: play:p2.arges_the_cyclops.d
+6: quest:p2.jafar_royal_vizier.d
+7: quest:p2.mulan_free_spirit.d
+8: quest:p2.robin_hood_beloved_outlaw.d

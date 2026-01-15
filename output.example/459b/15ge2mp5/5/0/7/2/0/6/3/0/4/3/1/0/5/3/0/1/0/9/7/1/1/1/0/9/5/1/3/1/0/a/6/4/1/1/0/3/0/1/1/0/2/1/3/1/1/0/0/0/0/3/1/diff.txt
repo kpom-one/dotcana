@@ -1,0 +1,13 @@
+# turn: 11
+# current_player: p2
+# lore: p1=0, p2=10
+# action: challenge:p2.mulan_free_spirit.d->p1.cauldron_born_mindless_horde.b
+
+set node p1.cauldron_born_mindless_horde.b damage=4
+set node p2.mulan_free_spirit.d damage=6 exerted=1 zone=discard
+remove edge p2.mulan_free_spirit.d -> p1.cauldron_born_mindless_horde.b CAN_CHALLENGE
+remove edge p2.mulan_free_spirit.d -> p2 CAN_QUEST
+set edge p2 -> game CAN_PASS action_id=2
+set edge p2.jafar_royal_vizier.d -> p2 CAN_QUEST action_id=3
+set edge p2.robin_hood_beloved_outlaw.d -> p1.cauldron_born_mindless_horde.b CAN_CHALLENGE action_id=1
+set edge p2.robin_hood_beloved_outlaw.d -> p2 CAN_QUEST action_id=4

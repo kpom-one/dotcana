@@ -1,0 +1,5 @@
+0: challenge:p2.robin_hood_beloved_outlaw.b->p1.the_white_rose_jewel_of_the_garden.b
+1: ink:p2.mickey_mouse_standard_bearer.c
+2: ink:p2.stitch_carefree_surfer.b
+3: end
+4: quest:p2.robin_hood_beloved_outlaw.b

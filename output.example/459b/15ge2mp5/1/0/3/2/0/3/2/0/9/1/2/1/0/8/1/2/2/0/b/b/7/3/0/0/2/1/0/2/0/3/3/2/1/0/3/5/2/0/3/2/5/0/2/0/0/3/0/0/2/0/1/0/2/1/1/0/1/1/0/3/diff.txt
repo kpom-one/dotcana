@@ -1,0 +1,8 @@
+# turn: 14
+# current_player: p1
+# lore: p1=5, p2=8
+# action: quest:p1.cogsworth_illuminary_watchman.c
+
+set node p1 lore=5
+set node p1.cogsworth_illuminary_watchman.c exerted=1
+remove edge p1.cogsworth_illuminary_watchman.c -> p1 CAN_QUEST

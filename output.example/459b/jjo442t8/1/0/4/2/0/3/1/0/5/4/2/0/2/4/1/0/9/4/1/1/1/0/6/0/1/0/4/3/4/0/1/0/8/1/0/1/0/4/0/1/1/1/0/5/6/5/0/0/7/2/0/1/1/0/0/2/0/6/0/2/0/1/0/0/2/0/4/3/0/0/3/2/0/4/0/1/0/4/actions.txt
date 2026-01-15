@@ -1,0 +1,4 @@
+0: challenge:p1.lena_sabrewing_rebellious_teenager.d->p2.mulan_free_spirit.c
+1: challenge:p1.lena_sabrewing_rebellious_teenager.d->p2.stitch_carefree_surfer.c
+2: end
+3: quest:p1.lena_sabrewing_rebellious_teenager.d

@@ -1,0 +1,6 @@
+0: ink:p1.tor_florist.d
+1: end
+2: play:p1.tor_florist.d
+3: quest:p1.tinker_bell_fast_flier.b
+4: quest:p1.tor_florist.c
+5: quest:p1.winnie_the_pooh_hunny_wizard.a

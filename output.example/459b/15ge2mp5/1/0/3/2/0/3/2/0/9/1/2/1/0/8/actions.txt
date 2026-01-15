@@ -1,0 +1,9 @@
+0: challenge:p1.kuzco_wanted_llama.c->p2.robin_hood_beloved_outlaw.d
+1: ink:p1.cauldron_born_mindless_horde.b
+2: ink:p1.fred_mascot_by_day.d
+3: ink:p1.maleficent_sorceress.c
+4: ink:p1.the_white_rose_jewel_of_the_garden.a
+5: ink:p1.tor_florist.a
+6: end
+7: play:p1.fred_mascot_by_day.d
+8: quest:p1.kuzco_wanted_llama.c

@@ -1,0 +1,8 @@
+0: challenge:p1.fred_mascot_by_day.b->p2.dumptruck_karnage's_second_mate.d
+1: ink:p1.maleficent_sorceress.b
+2: ink:p1.tinker_bell_fast_flier.b
+3: end
+4: play:p1.maleficent_sorceress.b
+5: play:p1.pinocchio_star_attraction.b
+6: play:p1.tinker_bell_fast_flier.b
+7: quest:p1.fred_mascot_by_day.b

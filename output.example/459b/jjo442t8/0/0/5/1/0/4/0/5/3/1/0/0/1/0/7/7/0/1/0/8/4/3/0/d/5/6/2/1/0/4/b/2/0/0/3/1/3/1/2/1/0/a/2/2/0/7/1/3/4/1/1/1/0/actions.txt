@@ -1,0 +1,17 @@
+0: challenge:p1.lena_sabrewing_rebellious_teenager.b->p2.chien_po_imperial_soldier.b
+1: challenge:p1.lena_sabrewing_rebellious_teenager.b->p2.dumptruck_karnage's_second_mate.d
+2: challenge:p1.lena_sabrewing_rebellious_teenager.b->p2.jafar_royal_vizier.c
+3: challenge:p1.lena_sabrewing_rebellious_teenager.b->p2.jafar_royal_vizier.d
+4: challenge:p1.lena_sabrewing_rebellious_teenager.b->p2.simba_protective_cub.a
+5: challenge:p1.maleficent_sorceress.c->p2.chien_po_imperial_soldier.b
+6: challenge:p1.maleficent_sorceress.c->p2.dumptruck_karnage's_second_mate.d
+7: challenge:p1.maleficent_sorceress.c->p2.jafar_royal_vizier.c
+8: challenge:p1.maleficent_sorceress.c->p2.jafar_royal_vizier.d
+9: challenge:p1.maleficent_sorceress.c->p2.simba_protective_cub.a
+a: ink:p1.heathcliff_stoic_butler.d
+b: end
+c: play:p1.heathcliff_stoic_butler.d
+d: play:p1.luisa_madrigal_magically_strong_one.a
+e: play:p1.luisa_madrigal_magically_strong_one.d
+f: quest:p1.lena_sabrewing_rebellious_teenager.b
+g: quest:p1.maleficent_sorceress.c

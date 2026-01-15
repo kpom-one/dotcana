@@ -1,0 +1,12 @@
+0: challenge:p1.chip_the_teacup_gentle_soul.c->p2.mr._arrow_legacy's_first_mate.d
+1: challenge:p1.chip_the_teacup_gentle_soul.c->p2.prince_naveen_penniless_royal.a
+2: challenge:p1.kuzco_wanted_llama.a->p2.mr._arrow_legacy's_first_mate.d
+3: challenge:p1.kuzco_wanted_llama.a->p2.prince_naveen_penniless_royal.a
+4: challenge:p1.the_white_rose_jewel_of_the_garden.b->p2.mr._arrow_legacy's_first_mate.d
+5: challenge:p1.the_white_rose_jewel_of_the_garden.b->p2.prince_naveen_penniless_royal.a
+6: ink:p1.aladdin_prince_ali.c
+7: end
+8: play:p1.aladdin_prince_ali.c
+9: quest:p1.chip_the_teacup_gentle_soul.c
+a: quest:p1.kuzco_wanted_llama.a
+b: quest:p1.the_white_rose_jewel_of_the_garden.b

@@ -1,0 +1,13 @@
+# turn: 8
+# current_player: p1
+# lore: p1=2, p2=6
+# action: quest:p1.the_white_rose_jewel_of_the_garden.a
+
+set node p1 lore=2
+set node p1.the_white_rose_jewel_of_the_garden.a exerted=1
+remove edge p1.the_white_rose_jewel_of_the_garden.a -> p1 CAN_QUEST
+remove edge p1.the_white_rose_jewel_of_the_garden.a -> p2.aladdin_cornered_swordsman.c CAN_CHALLENGE
+remove edge p1.the_white_rose_jewel_of_the_garden.a -> p2.robin_hood_beloved_outlaw.c CAN_CHALLENGE
+set edge p1 -> game CAN_PASS action_id=0
+set edge p1.maleficent_sorceress.c -> p1 CAN_PLAY action_id=1
+set edge p1.tor_florist.b -> p1 CAN_PLAY action_id=2

@@ -1,0 +1,10 @@
+0: challenge:p2.robin_hood_beloved_outlaw.d->p1.kuzco_wanted_llama.c
+1: ink:p2.aladdin_cornered_swordsman.c
+2: ink:p2.chien_po_imperial_soldier.d
+3: ink:p2.mulan_free_spirit.b
+4: ink:p2.prince_naveen_penniless_royal.a
+5: ink:p2.simba_protective_cub.d
+6: end
+7: play:p2.aladdin_cornered_swordsman.c
+8: play:p2.simba_protective_cub.d
+9: quest:p2.robin_hood_beloved_outlaw.d

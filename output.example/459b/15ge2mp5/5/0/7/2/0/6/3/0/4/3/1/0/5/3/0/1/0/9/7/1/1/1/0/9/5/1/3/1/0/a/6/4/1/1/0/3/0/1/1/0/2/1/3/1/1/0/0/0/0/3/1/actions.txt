@@ -1,0 +1,5 @@
+0: challenge:p2.jafar_royal_vizier.d->p1.cauldron_born_mindless_horde.b
+1: challenge:p2.robin_hood_beloved_outlaw.d->p1.cauldron_born_mindless_horde.b
+2: end
+3: quest:p2.jafar_royal_vizier.d
+4: quest:p2.robin_hood_beloved_outlaw.d

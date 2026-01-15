@@ -1,0 +1,6 @@
+0: challenge:p1.the_white_rose_jewel_of_the_garden.b->p2.robin_hood_beloved_outlaw.d
+1: challenge:p1.the_white_rose_jewel_of_the_garden.b->p2.simba_protective_cub.d
+2: end
+3: play:p1.cauldron_born_mindless_horde.c
+4: play:p1.heathcliff_stoic_butler.a
+5: quest:p1.the_white_rose_jewel_of_the_garden.b

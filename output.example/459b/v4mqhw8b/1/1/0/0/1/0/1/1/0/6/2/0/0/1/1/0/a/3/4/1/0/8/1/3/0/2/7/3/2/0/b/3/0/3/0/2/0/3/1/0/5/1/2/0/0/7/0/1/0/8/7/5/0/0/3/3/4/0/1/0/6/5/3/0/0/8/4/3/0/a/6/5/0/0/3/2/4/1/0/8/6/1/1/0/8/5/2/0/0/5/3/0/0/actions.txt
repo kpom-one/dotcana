@@ -1,0 +1,7 @@
+0: challenge:p2.stitch_carefree_surfer.c->p1.chip_the_teacup_gentle_soul.d
+1: challenge:p2.stitch_carefree_surfer.c->p1.lena_sabrewing_rebellious_teenager.a
+2: challenge:p2.stitch_carefree_surfer.c->p1.luisa_madrigal_magically_strong_one.d
+3: ink:p2.prince_naveen_penniless_royal.d
+4: end
+5: play:p2.prince_naveen_penniless_royal.d
+6: quest:p2.stitch_carefree_surfer.c

@@ -1,0 +1,7 @@
+0: challenge:p1.aladdin_prince_ali.b->p2.dumptruck_karnage's_second_mate.d
+1: challenge:p1.lena_sabrewing_rebellious_teenager.d->p2.dumptruck_karnage's_second_mate.d
+2: ink:p1.cauldron_born_mindless_horde.a
+3: end
+4: play:p1.cauldron_born_mindless_horde.a
+5: quest:p1.aladdin_prince_ali.b
+6: quest:p1.lena_sabrewing_rebellious_teenager.d

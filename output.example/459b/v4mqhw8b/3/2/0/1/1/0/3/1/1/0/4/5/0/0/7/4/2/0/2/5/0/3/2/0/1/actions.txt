@@ -1,0 +1,7 @@
+0: ink:p1.cauldron_born_mindless_horde.b
+1: ink:p1.cauldron_born_mindless_horde.c
+2: ink:p1.the_white_rose_jewel_of_the_garden.c
+3: ink:p1.tinker_bell_fast_flier.a
+4: end
+5: play:p1.the_white_rose_jewel_of_the_garden.c
+6: play:p1.tinker_bell_fast_flier.a

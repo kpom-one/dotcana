@@ -1,0 +1,13 @@
+0: challenge:p2.jafar_royal_vizier.c->p1.the_white_rose_jewel_of_the_garden.a
+1: challenge:p2.robin_hood_beloved_outlaw.d->p1.the_white_rose_jewel_of_the_garden.a
+2: ink:p2.mickey_mouse_standard_bearer.a
+3: ink:p2.mickey_mouse_standard_bearer.c
+4: ink:p2.mr._arrow_legacy's_first_mate.d
+5: ink:p2.prince_naveen_penniless_royal.a
+6: end
+7: play:p2.mickey_mouse_standard_bearer.a
+8: play:p2.mickey_mouse_standard_bearer.c
+9: play:p2.mr._arrow_legacy's_first_mate.d
+a: play:p2.prince_naveen_penniless_royal.a
+b: quest:p2.jafar_royal_vizier.c
+c: quest:p2.robin_hood_beloved_outlaw.d

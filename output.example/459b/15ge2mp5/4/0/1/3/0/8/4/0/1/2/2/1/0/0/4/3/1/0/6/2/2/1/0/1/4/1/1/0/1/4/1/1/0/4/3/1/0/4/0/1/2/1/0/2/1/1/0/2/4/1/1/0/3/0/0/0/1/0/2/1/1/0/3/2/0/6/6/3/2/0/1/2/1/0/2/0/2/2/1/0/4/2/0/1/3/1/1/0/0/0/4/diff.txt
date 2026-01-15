@@ -1,0 +1,10 @@
+# turn: 22
+# current_player: p1
+# lore: p1=12, p2=13
+# action: quest:p1.cogsworth_illuminary_watchman.c
+
+set node p1 lore=12
+set node p1.cogsworth_illuminary_watchman.c exerted=1
+remove edge p1.cogsworth_illuminary_watchman.c -> p1 CAN_QUEST
+set edge p1.luisa_madrigal_magically_strong_one.a -> p1 CAN_QUEST action_id=4
+set edge p1.tor_florist.a -> p1 CAN_QUEST action_id=5

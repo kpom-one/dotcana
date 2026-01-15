@@ -1,0 +1,4 @@
+0: challenge:p2.prince_naveen_penniless_royal.c->p1.maleficent_sorceress.a
+1: end
+2: play:p2.dumptruck_karnage's_second_mate.d
+3: quest:p2.prince_naveen_penniless_royal.c

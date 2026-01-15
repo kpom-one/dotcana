@@ -1,0 +1,4 @@
+0: challenge:p1.fred_mascot_by_day.a->p2.dumptruck_karnage's_second_mate.b
+1: challenge:p1.fred_mascot_by_day.a->p2.jafar_royal_vizier.c
+2: end
+3: quest:p1.fred_mascot_by_day.a

@@ -1,0 +1,11 @@
+0: challenge:p2.jafar_royal_vizier.d->p1.maleficent_sorceress.a
+1: challenge:p2.jafar_royal_vizier.d->p1.the_white_rose_jewel_of_the_garden.a
+2: challenge:p2.prince_eric_dashing_and_brave.b->p1.maleficent_sorceress.a
+3: challenge:p2.prince_eric_dashing_and_brave.b->p1.the_white_rose_jewel_of_the_garden.a
+4: ink:p2.arges_the_cyclops.d
+5: ink:p2.prince_naveen_penniless_royal.c
+6: end
+7: play:p2.arges_the_cyclops.d
+8: play:p2.prince_naveen_penniless_royal.c
+9: quest:p2.jafar_royal_vizier.d
+a: quest:p2.prince_eric_dashing_and_brave.b

@@ -1,0 +1,10 @@
+# turn: 32
+# current_player: p1
+# lore: p1=19, p2=19
+# action: play:p1.luisa_madrigal_magically_strong_one.b
+
+set node p1 ink_available=8
+set node p1.luisa_madrigal_magically_strong_one.b entered_play=32 zone=play
+remove edge p1.luisa_madrigal_magically_strong_one.b -> p1 CAN_PLAY
+set edge p1.aladdin_prince_ali.d -> p1 CAN_QUEST action_id=3
+set edge p1.winnie_the_pooh_hunny_wizard.b -> p1 CAN_QUEST action_id=4

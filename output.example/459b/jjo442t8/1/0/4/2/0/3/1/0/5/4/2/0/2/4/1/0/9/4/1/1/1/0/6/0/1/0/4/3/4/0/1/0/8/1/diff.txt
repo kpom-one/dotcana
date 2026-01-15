@@ -1,0 +1,13 @@
+# turn: 8
+# current_player: p1
+# lore: p1=2, p2=4
+# action: challenge:p1.luisa_madrigal_magically_strong_one.a->p2.jafar_royal_vizier.c
+
+set node p1.luisa_madrigal_magically_strong_one.a damage=3 exerted=1 zone=discard
+set node p2.jafar_royal_vizier.c damage=4 zone=discard
+remove edge p1.luisa_madrigal_magically_strong_one.a -> p1 CAN_QUEST
+remove edge p1.luisa_madrigal_magically_strong_one.a -> p2.dumptruck_karnage's_second_mate.d CAN_CHALLENGE
+remove edge p1.luisa_madrigal_magically_strong_one.a -> p2.jafar_royal_vizier.c CAN_CHALLENGE
+remove edge p1.luisa_madrigal_magically_strong_one.a -> p2.jafar_royal_vizier.d CAN_CHALLENGE
+set edge p1 -> game CAN_PASS action_id=1
+set edge p1.winnie_the_pooh_hunny_wizard.a -> p1 CAN_INK action_id=0

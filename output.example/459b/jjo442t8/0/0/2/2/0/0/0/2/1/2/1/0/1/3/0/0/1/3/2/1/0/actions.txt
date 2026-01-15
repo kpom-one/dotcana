@@ -1,0 +1,11 @@
+0: challenge:p1.tinker_bell_fast_flier.b->p2.dumptruck_karnage's_second_mate.d
+1: challenge:p1.tinker_bell_fast_flier.b->p2.robin_hood_beloved_outlaw.b
+2: challenge:p1.tinker_bell_fast_flier.b->p2.robin_hood_beloved_outlaw.d
+3: ink:p1.fred_mascot_by_day.b
+4: ink:p1.maleficent_sorceress.c
+5: ink:p1.winnie_the_pooh_hunny_wizard.a
+6: end
+7: play:p1.fred_mascot_by_day.b
+8: play:p1.maleficent_sorceress.c
+9: play:p1.pinocchio_star_attraction.b
+a: quest:p1.tinker_bell_fast_flier.b

@@ -1,0 +1,7 @@
+0: challenge:p2.jafar_royal_vizier.c->p1.cogsworth_illuminary_watchman.a
+1: challenge:p2.jafar_royal_vizier.c->p1.fred_mascot_by_day.c
+2: end
+3: play:p2.dumptruck_karnage's_second_mate.b
+4: play:p2.mickey_mouse_standard_bearer.a
+5: play:p2.robin_hood_beloved_outlaw.b
+6: quest:p2.jafar_royal_vizier.c

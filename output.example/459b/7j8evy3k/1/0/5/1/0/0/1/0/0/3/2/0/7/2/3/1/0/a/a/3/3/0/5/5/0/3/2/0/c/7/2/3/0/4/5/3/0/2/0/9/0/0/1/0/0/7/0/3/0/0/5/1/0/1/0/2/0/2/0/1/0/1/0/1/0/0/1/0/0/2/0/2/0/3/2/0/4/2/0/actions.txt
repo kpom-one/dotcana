@@ -1,0 +1,7 @@
+0: challenge:p1.tor_florist.a->p2.prince_eric_dashing_and_brave.d
+1: challenge:p1.winnie_the_pooh_hunny_wizard.b->p2.prince_eric_dashing_and_brave.d
+2: ink:p1.aladdin_prince_ali.b
+3: end
+4: play:p1.aladdin_prince_ali.b
+5: quest:p1.tor_florist.a
+6: quest:p1.winnie_the_pooh_hunny_wizard.b

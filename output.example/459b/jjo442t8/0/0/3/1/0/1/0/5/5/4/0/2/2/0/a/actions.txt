@@ -1,0 +1,11 @@
+0: ink:p2.chien_po_imperial_soldier.a
+1: ink:p2.chien_po_imperial_soldier.b
+2: ink:p2.jafar_royal_vizier.c
+3: ink:p2.jafar_royal_vizier.d
+4: ink:p2.mulan_free_spirit.a
+5: ink:p2.robin_hood_beloved_outlaw.b
+6: end
+7: play:p2.jafar_royal_vizier.c
+8: play:p2.jafar_royal_vizier.d
+9: play:p2.robin_hood_beloved_outlaw.b
+a: quest:p2.simba_protective_cub.a

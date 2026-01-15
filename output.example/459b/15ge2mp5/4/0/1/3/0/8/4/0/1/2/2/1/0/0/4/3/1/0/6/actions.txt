@@ -1,0 +1,7 @@
+0: ink:p2.chien_po_imperial_soldier.d
+1: ink:p2.prince_naveen_penniless_royal.a
+2: ink:p2.prince_naveen_penniless_royal.c
+3: ink:p2.simba_protective_cub.d
+4: end
+5: quest:p2.robin_hood_beloved_outlaw.c
+6: quest:p2.robin_hood_beloved_outlaw.d

@@ -1,0 +1,13 @@
+# turn: 11
+# current_player: p2
+# lore: p1=0, p2=10
+# action: ink:p2.arges_the_cyclops.d
+
+set node p2 ink_available=6 ink_drops=0 ink_total=6
+set node p2.arges_the_cyclops.d zone=ink
+remove edge p2.arges_the_cyclops.d -> p2 CAN_INK
+remove edge p2.arges_the_cyclops.d -> p2 CAN_PLAY
+set edge p2 -> game CAN_PASS action_id=3
+set edge p2.jafar_royal_vizier.d -> p2 CAN_QUEST action_id=4
+set edge p2.mulan_free_spirit.d -> p2 CAN_QUEST action_id=5
+set edge p2.robin_hood_beloved_outlaw.d -> p2 CAN_QUEST action_id=6

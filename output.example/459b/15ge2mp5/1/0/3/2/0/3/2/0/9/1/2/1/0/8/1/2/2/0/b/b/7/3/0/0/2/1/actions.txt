@@ -1,0 +1,8 @@
+0: ink:p1.chip_the_teacup_gentle_soul.d
+1: ink:p1.maleficent_sorceress.c
+2: ink:p1.the_white_rose_jewel_of_the_garden.a
+3: ink:p1.tor_florist.a
+4: end
+5: play:p1.chip_the_teacup_gentle_soul.d
+6: play:p1.maleficent_sorceress.c
+7: play:p1.the_white_rose_jewel_of_the_garden.a

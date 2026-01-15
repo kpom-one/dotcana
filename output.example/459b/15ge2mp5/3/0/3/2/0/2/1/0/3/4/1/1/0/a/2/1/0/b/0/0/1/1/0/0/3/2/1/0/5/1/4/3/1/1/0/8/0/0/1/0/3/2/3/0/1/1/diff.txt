@@ -1,0 +1,8 @@
+# turn: 9
+# current_player: p2
+# lore: p1=1, p2=10
+# action: quest:p2.stitch_new_dog.a
+
+set node p2 lore=10
+set node p2.stitch_new_dog.a exerted=1
+remove edge p2.stitch_new_dog.a -> p2 CAN_QUEST

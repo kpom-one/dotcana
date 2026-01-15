@@ -1,0 +1,5 @@
+0: challenge:p2.prince_eric_dashing_and_brave.b->p1.tinker_bell_fast_flier.b
+1: ink:p2.stitch_new_dog.c
+2: end
+3: play:p2.stitch_new_dog.c
+4: quest:p2.prince_eric_dashing_and_brave.b

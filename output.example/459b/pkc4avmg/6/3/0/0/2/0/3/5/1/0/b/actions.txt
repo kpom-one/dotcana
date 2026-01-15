@@ -1,0 +1,10 @@
+0: ink:p2.mickey_mouse_standard_bearer.a
+1: ink:p2.mickey_mouse_standard_bearer.c
+2: ink:p2.robin_hood_beloved_outlaw.d
+3: ink:p2.stitch_carefree_surfer.a
+4: ink:p2.stitch_carefree_surfer.b
+5: ink:p2.stitch_new_dog.b
+6: end
+7: play:p2.dumptruck_karnage's_second_mate.b
+8: play:p2.robin_hood_beloved_outlaw.d
+9: play:p2.stitch_new_dog.b

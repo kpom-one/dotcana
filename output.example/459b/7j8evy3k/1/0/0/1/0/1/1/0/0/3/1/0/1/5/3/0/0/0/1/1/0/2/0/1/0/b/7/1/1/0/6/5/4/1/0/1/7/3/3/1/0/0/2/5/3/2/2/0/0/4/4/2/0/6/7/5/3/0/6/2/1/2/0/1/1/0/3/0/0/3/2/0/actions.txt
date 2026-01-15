@@ -1,0 +1,5 @@
+0: challenge:p2.stitch_new_dog.d->p1.luisa_madrigal_magically_strong_one.b
+1: ink:p2.prince_eric_dashing_and_brave.d
+2: end
+3: play:p2.prince_eric_dashing_and_brave.d
+4: quest:p2.stitch_new_dog.d

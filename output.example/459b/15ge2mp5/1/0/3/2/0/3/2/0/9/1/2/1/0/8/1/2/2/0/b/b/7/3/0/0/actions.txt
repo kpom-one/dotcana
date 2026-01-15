@@ -1,0 +1,16 @@
+0: challenge:p1.chip_the_teacup_gentle_soul.b->p2.robin_hood_beloved_outlaw.c
+1: challenge:p1.chip_the_teacup_gentle_soul.b->p2.robin_hood_beloved_outlaw.d
+2: challenge:p1.chip_the_teacup_gentle_soul.b->p2.stitch_new_dog.a
+3: challenge:p1.fred_mascot_by_day.d->p2.robin_hood_beloved_outlaw.c
+4: challenge:p1.fred_mascot_by_day.d->p2.robin_hood_beloved_outlaw.d
+5: challenge:p1.fred_mascot_by_day.d->p2.stitch_new_dog.a
+6: ink:p1.chip_the_teacup_gentle_soul.d
+7: ink:p1.maleficent_sorceress.c
+8: ink:p1.the_white_rose_jewel_of_the_garden.a
+9: ink:p1.tor_florist.a
+a: end
+b: play:p1.chip_the_teacup_gentle_soul.d
+c: play:p1.maleficent_sorceress.c
+d: play:p1.the_white_rose_jewel_of_the_garden.a
+e: quest:p1.chip_the_teacup_gentle_soul.b
+f: quest:p1.fred_mascot_by_day.d

@@ -1,0 +1,13 @@
+# turn: 22
+# current_player: p1
+# lore: p1=9, p2=11
+# action: challenge:p1.luisa_madrigal_magically_strong_one.d->p2.stitch_carefree_surfer.c
+
+set node p1.luisa_madrigal_magically_strong_one.d damage=6 exerted=1 zone=discard
+set node p2.stitch_carefree_surfer.c damage=4
+remove edge p1.luisa_madrigal_magically_strong_one.d -> p1 CAN_QUEST
+remove edge p1.luisa_madrigal_magically_strong_one.d -> p2.stitch_carefree_surfer.c CAN_CHALLENGE
+set edge p1 -> game CAN_PASS action_id=2
+set edge p1.chip_the_teacup_gentle_soul.d -> p1 CAN_QUEST action_id=4
+set edge p1.tinker_bell_fast_flier.c -> p1 CAN_INK action_id=1
+set edge p1.tinker_bell_fast_flier.c -> p1 CAN_PLAY action_id=3

@@ -1,0 +1,13 @@
+# turn: 32
+# current_player: p1
+# lore: p1=20, p2=19
+# action: quest:p1.aladdin_prince_ali.d
+
+set node game game_over=1 winner=p1
+set node p1 lore=20
+set node p1.aladdin_prince_ali.d exerted=1
+remove edge p1 -> game CAN_PASS
+remove edge p1.aladdin_prince_ali.d -> p1 CAN_QUEST
+remove edge p1.aladdin_prince_ali.d -> p2.prince_naveen_penniless_royal.d CAN_CHALLENGE
+remove edge p1.winnie_the_pooh_hunny_wizard.b -> p1 CAN_QUEST
+remove edge p1.winnie_the_pooh_hunny_wizard.b -> p2.prince_naveen_penniless_royal.d CAN_CHALLENGE

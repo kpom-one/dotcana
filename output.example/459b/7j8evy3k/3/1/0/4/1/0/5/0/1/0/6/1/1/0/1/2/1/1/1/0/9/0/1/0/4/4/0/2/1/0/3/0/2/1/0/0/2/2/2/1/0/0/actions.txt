@@ -1,0 +1,11 @@
+0: challenge:p2.mickey_mouse_standard_bearer.d->p1.lena_sabrewing_rebellious_teenager.a
+1: challenge:p2.mickey_mouse_standard_bearer.d->p1.pinocchio_star_attraction.d
+2: challenge:p2.mickey_mouse_standard_bearer.d->p1.tinker_bell_fast_flier.b
+3: ink:p2.genie_satisfied_dragon.d
+4: ink:p2.mr._arrow_legacy's_first_mate.a
+5: ink:p2.mulan_free_spirit.c
+6: end
+7: play:p2.genie_satisfied_dragon.d
+8: play:p2.mr._arrow_legacy's_first_mate.a
+9: play:p2.mulan_free_spirit.c
+a: quest:p2.mickey_mouse_standard_bearer.d

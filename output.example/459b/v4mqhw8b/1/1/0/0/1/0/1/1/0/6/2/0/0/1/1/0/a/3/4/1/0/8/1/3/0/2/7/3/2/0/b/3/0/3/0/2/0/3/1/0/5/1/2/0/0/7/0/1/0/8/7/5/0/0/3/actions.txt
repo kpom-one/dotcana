@@ -1,0 +1,8 @@
+0: challenge:p2.mulan_free_spirit.c->p1.cauldron_born_mindless_horde.b
+1: challenge:p2.simba_protective_cub.d->p1.cauldron_born_mindless_horde.b
+2: ink:p2.prince_eric_dashing_and_brave.b
+3: ink:p2.stitch_carefree_surfer.b
+4: end
+5: play:p2.prince_eric_dashing_and_brave.b
+6: quest:p2.mulan_free_spirit.c
+7: quest:p2.simba_protective_cub.d

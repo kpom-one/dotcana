@@ -1,0 +1,5 @@
+0: challenge:p1.heathcliff_stoic_butler.d->p2.aladdin_cornered_swordsman.b
+1: challenge:p1.luisa_madrigal_magically_strong_one.c->p2.aladdin_cornered_swordsman.b
+2: end
+3: quest:p1.heathcliff_stoic_butler.d
+4: quest:p1.luisa_madrigal_magically_strong_one.c

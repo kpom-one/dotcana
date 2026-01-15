@@ -1,0 +1,13 @@
+0: challenge:p1.heathcliff_stoic_butler.a->p2.robin_hood_beloved_outlaw.d
+1: challenge:p1.heathcliff_stoic_butler.a->p2.simba_protective_cub.c
+2: challenge:p1.heathcliff_stoic_butler.a->p2.simba_protective_cub.d
+3: challenge:p1.the_white_rose_jewel_of_the_garden.b->p2.robin_hood_beloved_outlaw.d
+4: challenge:p1.the_white_rose_jewel_of_the_garden.b->p2.simba_protective_cub.c
+5: challenge:p1.the_white_rose_jewel_of_the_garden.b->p2.simba_protective_cub.d
+6: ink:p1.cauldron_born_mindless_horde.c
+7: ink:p1.tinker_bell_fast_flier.d
+8: end
+9: play:p1.cauldron_born_mindless_horde.c
+a: play:p1.tinker_bell_fast_flier.d
+b: quest:p1.heathcliff_stoic_butler.a
+c: quest:p1.the_white_rose_jewel_of_the_garden.b

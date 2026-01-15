@@ -1,0 +1,5 @@
+0: ink:p2.jafar_royal_vizier.c
+1: ink:p2.mickey_mouse_standard_bearer.c
+2: ink:p2.stitch_carefree_surfer.a
+3: ink:p2.stitch_carefree_surfer.b
+4: end

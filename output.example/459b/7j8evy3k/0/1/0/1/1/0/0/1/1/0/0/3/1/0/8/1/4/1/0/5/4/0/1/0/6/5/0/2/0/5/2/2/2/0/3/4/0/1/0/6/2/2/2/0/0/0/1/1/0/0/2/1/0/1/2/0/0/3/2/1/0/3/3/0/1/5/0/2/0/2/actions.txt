@@ -1,0 +1,4 @@
+0: challenge:p1.luisa_madrigal_magically_strong_one.b->p2.mickey_mouse_standard_bearer.d
+1: challenge:p1.luisa_madrigal_magically_strong_one.b->p2.stitch_carefree_surfer.c
+2: end
+3: quest:p1.luisa_madrigal_magically_strong_one.b

@@ -1,0 +1,6 @@
+0: challenge:p1.luisa_madrigal_magically_strong_one.c->p2.dumptruck_karnage's_second_mate.d
+1: challenge:p1.luisa_madrigal_magically_strong_one.c->p2.prince_naveen_penniless_royal.c
+2: ink:p1.cogsworth_illuminary_watchman.a
+3: end
+4: play:p1.cogsworth_illuminary_watchman.a
+5: quest:p1.luisa_madrigal_magically_strong_one.c

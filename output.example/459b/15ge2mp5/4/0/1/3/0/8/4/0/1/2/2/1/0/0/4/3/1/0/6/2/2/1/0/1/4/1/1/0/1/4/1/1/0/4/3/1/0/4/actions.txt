@@ -1,0 +1,5 @@
+0: ink:p2.chien_po_imperial_soldier.d
+1: ink:p2.simba_protective_cub.d
+2: end
+3: quest:p2.aladdin_cornered_swordsman.c
+4: quest:p2.prince_naveen_penniless_royal.a

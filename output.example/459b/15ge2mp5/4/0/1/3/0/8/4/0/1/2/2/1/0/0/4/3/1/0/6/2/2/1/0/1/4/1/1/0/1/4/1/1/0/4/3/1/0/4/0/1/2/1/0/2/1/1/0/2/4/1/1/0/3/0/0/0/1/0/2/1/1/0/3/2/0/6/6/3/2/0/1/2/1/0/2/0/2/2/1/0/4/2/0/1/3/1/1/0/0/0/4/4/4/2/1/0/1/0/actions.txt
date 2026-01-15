@@ -1,0 +1,8 @@
+0: ink:p1.tor_florist.c
+1: end
+2: play:p1.tor_florist.c
+3: quest:p1.cogsworth_illuminary_watchman.a
+4: quest:p1.cogsworth_illuminary_watchman.c
+5: quest:p1.luisa_madrigal_magically_strong_one.a
+6: quest:p1.tor_florist.a
+7: quest:p1.winnie_the_pooh_hunny_wizard.a

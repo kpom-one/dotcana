@@ -1,0 +1,11 @@
+# turn: 24
+# current_player: p1
+# lore: p1=6, p2=15
+# action: play:p1.tor_florist.c
+
+set node p1 ink_available=3
+set node p1.tor_florist.c entered_play=24 zone=play
+remove edge p1.tor_florist.c -> p1 CAN_INK
+remove edge p1.tor_florist.c -> p1 CAN_PLAY
+set edge p1 -> game CAN_PASS action_id=0
+set edge p1.winnie_the_pooh_hunny_wizard.a -> p1 CAN_QUEST action_id=1

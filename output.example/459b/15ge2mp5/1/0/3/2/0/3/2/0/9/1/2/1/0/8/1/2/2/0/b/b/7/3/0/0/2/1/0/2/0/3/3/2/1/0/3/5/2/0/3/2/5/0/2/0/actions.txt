@@ -1,0 +1,7 @@
+0: challenge:p1.tor_florist.b->p2.aladdin_cornered_swordsman.c
+1: ink:p1.aladdin_prince_ali.a
+2: ink:p1.maleficent_sorceress.c
+3: end
+4: play:p1.aladdin_prince_ali.a
+5: play:p1.maleficent_sorceress.c
+6: quest:p1.tor_florist.b

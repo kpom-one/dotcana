@@ -1,0 +1,6 @@
+0: challenge:p1.heathcliff_stoic_butler.c->p2.mickey_mouse_standard_bearer.b
+1: challenge:p1.heathcliff_stoic_butler.c->p2.mulan_free_spirit.b
+2: ink:p1.winnie_the_pooh_hunny_wizard.b
+3: end
+4: play:p1.winnie_the_pooh_hunny_wizard.b
+5: quest:p1.heathcliff_stoic_butler.c

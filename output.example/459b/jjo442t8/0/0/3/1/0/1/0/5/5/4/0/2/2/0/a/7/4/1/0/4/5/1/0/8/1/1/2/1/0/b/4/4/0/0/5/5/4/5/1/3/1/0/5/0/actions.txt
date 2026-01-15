@@ -1,0 +1,7 @@
+0: challenge:p1.tinker_bell_fast_flier.d->p2.genie_satisfied_dragon.d
+1: ink:p1.lena_sabrewing_rebellious_teenager.b
+2: end
+3: play:p1.lena_sabrewing_rebellious_teenager.b
+4: play:p1.luisa_madrigal_magically_strong_one.a
+5: play:p1.pinocchio_star_attraction.b
+6: quest:p1.tinker_bell_fast_flier.d

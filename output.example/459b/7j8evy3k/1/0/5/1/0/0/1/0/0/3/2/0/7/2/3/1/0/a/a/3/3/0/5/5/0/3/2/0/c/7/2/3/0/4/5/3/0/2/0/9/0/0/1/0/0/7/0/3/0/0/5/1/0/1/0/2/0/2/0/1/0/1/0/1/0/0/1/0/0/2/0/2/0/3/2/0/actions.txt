@@ -1,0 +1,5 @@
+0: challenge:p2.prince_eric_dashing_and_brave.d->p1.winnie_the_pooh_hunny_wizard.b
+1: ink:p2.jafar_royal_vizier.a
+2: end
+3: play:p2.jafar_royal_vizier.a
+4: quest:p2.prince_eric_dashing_and_brave.d

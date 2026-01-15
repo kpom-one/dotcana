@@ -1,0 +1,4 @@
+0: ink:p2.mickey_mouse_standard_bearer.b
+1: end
+2: play:p2.mickey_mouse_standard_bearer.b
+3: quest:p2.dumptruck_karnage's_second_mate.b

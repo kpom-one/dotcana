@@ -1,0 +1,7 @@
+0: challenge:p1.fred_mascot_by_day.a->p2.mickey_mouse_standard_bearer.a
+1: challenge:p1.fred_mascot_by_day.c->p2.mickey_mouse_standard_bearer.a
+2: ink:p1.aladdin_prince_ali.c
+3: end
+4: play:p1.aladdin_prince_ali.c
+5: quest:p1.fred_mascot_by_day.a
+6: quest:p1.fred_mascot_by_day.c

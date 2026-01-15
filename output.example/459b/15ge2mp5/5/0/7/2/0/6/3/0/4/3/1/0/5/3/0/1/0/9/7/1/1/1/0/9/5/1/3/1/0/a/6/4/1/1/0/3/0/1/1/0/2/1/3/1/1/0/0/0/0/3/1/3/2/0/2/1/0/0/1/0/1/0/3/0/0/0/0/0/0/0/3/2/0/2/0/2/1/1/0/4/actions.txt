@@ -1,0 +1,4 @@
+0: challenge:p2.stitch_carefree_surfer.d->p1.luisa_madrigal_magically_strong_one.c
+1: challenge:p2.stitch_carefree_surfer.d->p1.tinker_bell_fast_flier.b
+2: end
+3: quest:p2.stitch_carefree_surfer.d

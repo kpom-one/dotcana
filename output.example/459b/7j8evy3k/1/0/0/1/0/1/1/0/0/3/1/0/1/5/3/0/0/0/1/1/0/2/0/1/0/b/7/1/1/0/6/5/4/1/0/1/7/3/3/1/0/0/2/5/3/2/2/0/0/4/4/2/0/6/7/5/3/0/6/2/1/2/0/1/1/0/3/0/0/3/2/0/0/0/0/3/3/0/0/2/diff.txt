@@ -1,0 +1,10 @@
+# turn: 19
+# current_player: p2
+# lore: p1=16, p2=9
+# action: play:p2.jafar_royal_vizier.a
+
+set node p2 ink_available=5
+set node p2.jafar_royal_vizier.a entered_play=19 zone=play
+remove edge p2.jafar_royal_vizier.a -> p2 CAN_INK
+remove edge p2.jafar_royal_vizier.a -> p2 CAN_PLAY
+set edge p2 -> game CAN_PASS action_id=0

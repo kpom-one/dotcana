@@ -1,0 +1,6 @@
+0: ink:p2.chien_po_imperial_soldier.a
+1: ink:p2.genie_satisfied_dragon.b
+2: ink:p2.genie_satisfied_dragon.d
+3: ink:p2.mickey_mouse_standard_bearer.c
+4: ink:p2.mulan_free_spirit.c
+5: end

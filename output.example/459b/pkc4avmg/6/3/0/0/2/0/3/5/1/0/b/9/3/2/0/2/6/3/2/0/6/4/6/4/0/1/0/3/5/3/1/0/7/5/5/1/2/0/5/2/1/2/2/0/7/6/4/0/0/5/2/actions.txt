@@ -1,0 +1,5 @@
+0: challenge:p1.chip_the_teacup_gentle_soul.c->p2.mr._arrow_legacy's_first_mate.d
+1: challenge:p1.kuzco_wanted_llama.a->p2.mr._arrow_legacy's_first_mate.d
+2: end
+3: quest:p1.chip_the_teacup_gentle_soul.c
+4: quest:p1.kuzco_wanted_llama.a

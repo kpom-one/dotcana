@@ -1,0 +1,6 @@
+0: challenge:p1.lena_sabrewing_rebellious_teenager.a->p2.mickey_mouse_standard_bearer.c
+1: challenge:p1.lena_sabrewing_rebellious_teenager.a->p2.mickey_mouse_standard_bearer.d
+2: ink:p1.fred_mascot_by_day.b
+3: end
+4: play:p1.fred_mascot_by_day.b
+5: quest:p1.lena_sabrewing_rebellious_teenager.a

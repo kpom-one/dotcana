@@ -1,0 +1,4 @@
+0: challenge:p2.mulan_free_spirit.d->p1.lena_sabrewing_rebellious_teenager.a
+1: challenge:p2.mulan_free_spirit.d->p1.tinker_bell_fast_flier.b
+2: end
+3: quest:p2.mulan_free_spirit.d

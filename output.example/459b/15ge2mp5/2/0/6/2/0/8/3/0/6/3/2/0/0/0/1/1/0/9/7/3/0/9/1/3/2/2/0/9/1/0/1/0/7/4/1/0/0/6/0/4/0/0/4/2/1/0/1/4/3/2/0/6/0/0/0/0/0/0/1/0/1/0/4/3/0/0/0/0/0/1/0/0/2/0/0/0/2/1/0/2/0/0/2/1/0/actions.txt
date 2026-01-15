@@ -1,0 +1,5 @@
+0: challenge:p2.arges_the_cyclops.b->p1.luisa_madrigal_magically_strong_one.a
+1: challenge:p2.arges_the_cyclops.b->p1.tinker_bell_fast_flier.b
+2: end
+3: play:p2.dumptruck_karnage's_second_mate.a
+4: quest:p2.arges_the_cyclops.b

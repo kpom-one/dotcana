@@ -1,0 +1,5 @@
+0: ink:p1.fred_mascot_by_day.b
+1: ink:p1.heathcliff_stoic_butler.d
+2: end
+3: play:p1.fred_mascot_by_day.b
+4: play:p1.heathcliff_stoic_butler.d

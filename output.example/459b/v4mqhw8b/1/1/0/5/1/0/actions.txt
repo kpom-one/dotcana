@@ -1,0 +1,8 @@
+0: ink:p1.cauldron_born_mindless_horde.b
+1: ink:p1.kuzco_wanted_llama.c
+2: ink:p1.the_white_rose_jewel_of_the_garden.a
+3: ink:p1.the_white_rose_jewel_of_the_garden.b
+4: ink:p1.tinker_bell_fast_flier.a
+5: ink:p1.tor_florist.c
+6: end
+7: quest:p1.cogsworth_illuminary_watchman.b

@@ -1,0 +1,10 @@
+# turn: 26
+# current_player: p1
+# lore: p1=9, p2=16
+# action: challenge:p1.winnie_the_pooh_hunny_wizard.a->p2.dumptruck_karnage's_second_mate.a
+
+set node p1.winnie_the_pooh_hunny_wizard.a exerted=1
+set node p2.dumptruck_karnage's_second_mate.a damage=5 zone=discard
+remove edge p1.winnie_the_pooh_hunny_wizard.a -> p1 CAN_QUEST
+remove edge p1.winnie_the_pooh_hunny_wizard.a -> p2.dumptruck_karnage's_second_mate.a CAN_CHALLENGE
+set edge p1 -> game CAN_PASS action_id=0

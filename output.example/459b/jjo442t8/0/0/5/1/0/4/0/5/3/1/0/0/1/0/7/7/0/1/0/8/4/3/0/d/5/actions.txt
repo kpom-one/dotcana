@@ -1,0 +1,7 @@
+0: challenge:p2.simba_protective_cub.a->p1.fred_mascot_by_day.b
+1: end
+2: play:p2.genie_satisfied_dragon.d
+3: play:p2.jafar_royal_vizier.d
+4: play:p2.mulan_free_spirit.a
+5: quest:p2.dumptruck_karnage's_second_mate.d
+6: quest:p2.simba_protective_cub.a

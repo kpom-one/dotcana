@@ -1,0 +1,11 @@
+# turn: 4
+# current_player: p1
+# lore: p1=1, p2=1
+# action: play:p1.chip_the_teacup_gentle_soul.d
+
+set node p1 ink_available=2
+set node p1.chip_the_teacup_gentle_soul.d entered_play=4 zone=play
+remove edge p1.chip_the_teacup_gentle_soul.d -> p1 CAN_PLAY
+remove edge p1.the_white_rose_jewel_of_the_garden.a -> p1 CAN_PLAY
+set edge p1.cogsworth_illuminary_watchman.a -> p1 CAN_QUEST action_id=2
+set edge p1.pinocchio_star_attraction.d -> p1 CAN_PLAY action_id=1

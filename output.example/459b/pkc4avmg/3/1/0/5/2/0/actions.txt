@@ -1,0 +1,10 @@
+0: ink:p1.aladdin_prince_ali.a
+1: ink:p1.chip_the_teacup_gentle_soul.c
+2: ink:p1.fred_mascot_by_day.c
+3: ink:p1.kuzco_wanted_llama.a
+4: ink:p1.maleficent_sorceress.d
+5: ink:p1.the_white_rose_jewel_of_the_garden.a
+6: end
+7: play:p1.chip_the_teacup_gentle_soul.c
+8: play:p1.fred_mascot_by_day.c
+9: quest:p1.chip_the_teacup_gentle_soul.a

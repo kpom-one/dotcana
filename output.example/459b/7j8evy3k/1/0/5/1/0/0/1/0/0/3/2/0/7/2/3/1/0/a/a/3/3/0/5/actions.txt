@@ -1,0 +1,12 @@
+0: challenge:p1.chip_the_teacup_gentle_soul.d->p2.dumptruck_karnage's_second_mate.a
+1: challenge:p1.chip_the_teacup_gentle_soul.d->p2.mickey_mouse_standard_bearer.a
+2: challenge:p1.lena_sabrewing_rebellious_teenager.a->p2.dumptruck_karnage's_second_mate.a
+3: challenge:p1.lena_sabrewing_rebellious_teenager.a->p2.mickey_mouse_standard_bearer.a
+4: ink:p1.tinker_bell_fast_flier.b
+5: ink:p1.tinker_bell_fast_flier.c
+6: ink:p1.winnie_the_pooh_hunny_wizard.d
+7: end
+8: play:p1.tinker_bell_fast_flier.b
+9: play:p1.tinker_bell_fast_flier.c
+a: quest:p1.chip_the_teacup_gentle_soul.d
+b: quest:p1.lena_sabrewing_rebellious_teenager.a

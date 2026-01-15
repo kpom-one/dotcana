@@ -1,0 +1,12 @@
+0: challenge:p2.prince_eric_dashing_and_brave.a->p1.the_white_rose_jewel_of_the_garden.b
+1: challenge:p2.simba_protective_cub.d->p1.the_white_rose_jewel_of_the_garden.b
+2: ink:p2.genie_satisfied_dragon.c
+3: ink:p2.mulan_free_spirit.c
+4: ink:p2.prince_naveen_penniless_royal.a
+5: ink:p2.stitch_carefree_surfer.b
+6: end
+7: play:p2.genie_satisfied_dragon.c
+8: play:p2.mulan_free_spirit.c
+9: play:p2.prince_naveen_penniless_royal.a
+a: quest:p2.prince_eric_dashing_and_brave.a
+b: quest:p2.simba_protective_cub.d

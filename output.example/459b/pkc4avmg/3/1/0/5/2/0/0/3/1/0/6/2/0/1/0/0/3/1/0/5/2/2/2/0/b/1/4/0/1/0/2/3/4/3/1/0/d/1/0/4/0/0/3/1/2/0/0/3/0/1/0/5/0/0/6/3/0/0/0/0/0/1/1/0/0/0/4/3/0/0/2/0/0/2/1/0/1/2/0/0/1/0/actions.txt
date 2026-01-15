@@ -1,0 +1,5 @@
+0: challenge:p2.simba_protective_cub.a->p1.fred_mascot_by_day.b
+1: ink:p2.prince_naveen_penniless_royal.c
+2: end
+3: play:p2.prince_naveen_penniless_royal.c
+4: quest:p2.simba_protective_cub.a

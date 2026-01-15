@@ -1,0 +1,7 @@
+0: challenge:p1.chip_the_teacup_gentle_soul.c->p2.mr._arrow_legacy's_first_mate.d
+1: ink:p1.fred_mascot_by_day.a
+2: ink:p1.kuzco_wanted_llama.a
+3: end
+4: play:p1.fred_mascot_by_day.a
+5: play:p1.kuzco_wanted_llama.a
+6: quest:p1.chip_the_teacup_gentle_soul.c

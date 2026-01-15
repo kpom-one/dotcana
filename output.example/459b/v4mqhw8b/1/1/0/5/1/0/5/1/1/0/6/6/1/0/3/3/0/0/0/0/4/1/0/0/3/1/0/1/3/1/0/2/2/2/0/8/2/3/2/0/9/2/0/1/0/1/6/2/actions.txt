@@ -1,0 +1,4 @@
+0: challenge:p2.simba_protective_cub.d->p1.cauldron_born_mindless_horde.b
+1: end
+2: play:p2.genie_satisfied_dragon.c
+3: quest:p2.simba_protective_cub.d

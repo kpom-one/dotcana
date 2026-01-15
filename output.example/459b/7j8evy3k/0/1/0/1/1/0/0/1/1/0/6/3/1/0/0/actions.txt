@@ -1,0 +1,7 @@
+0: ink:p1.chip_the_teacup_gentle_soul.d
+1: ink:p1.the_white_rose_jewel_of_the_garden.a
+2: ink:p1.tinker_bell_fast_flier.c
+3: ink:p1.winnie_the_pooh_hunny_wizard.d
+4: end
+5: play:p1.chip_the_teacup_gentle_soul.d
+6: quest:p1.pinocchio_star_attraction.d

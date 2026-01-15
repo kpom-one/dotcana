@@ -1,0 +1,6 @@
+0: end
+1: play:p1.aladdin_prince_ali.a
+2: play:p1.chip_the_teacup_gentle_soul.a
+3: play:p1.chip_the_teacup_gentle_soul.c
+4: play:p1.kuzco_wanted_llama.a
+5: quest:p1.cogsworth_illuminary_watchman.a

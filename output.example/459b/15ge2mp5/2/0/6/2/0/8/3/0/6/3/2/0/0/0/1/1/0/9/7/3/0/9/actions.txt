@@ -1,0 +1,8 @@
+0: challenge:p1.fred_mascot_by_day.d->p2.robin_hood_beloved_outlaw.c
+1: challenge:p1.kuzco_wanted_llama.a->p2.robin_hood_beloved_outlaw.c
+2: ink:p1.chip_the_teacup_gentle_soul.d
+3: ink:p1.maleficent_sorceress.a
+4: ink:p1.tor_florist.a
+5: end
+6: quest:p1.fred_mascot_by_day.d
+7: quest:p1.kuzco_wanted_llama.a

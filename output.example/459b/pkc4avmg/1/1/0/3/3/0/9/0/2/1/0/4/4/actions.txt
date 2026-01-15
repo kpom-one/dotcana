@@ -1,0 +1,3 @@
+0: challenge:p2.stitch_new_dog.b->p1.chip_the_teacup_gentle_soul.c
+1: end
+2: quest:p2.stitch_new_dog.b

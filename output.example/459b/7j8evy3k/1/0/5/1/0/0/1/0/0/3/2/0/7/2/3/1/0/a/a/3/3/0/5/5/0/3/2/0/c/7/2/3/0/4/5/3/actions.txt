@@ -1,0 +1,5 @@
+0: challenge:p1.chip_the_teacup_gentle_soul.d->p2.mickey_mouse_standard_bearer.a
+1: end
+2: play:p1.heathcliff_stoic_butler.d
+3: play:p1.luisa_madrigal_magically_strong_one.c
+4: quest:p1.chip_the_teacup_gentle_soul.d

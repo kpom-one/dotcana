@@ -1,0 +1,6 @@
+0: challenge:p1.aladdin_prince_ali.a->p2.dumptruck_karnage's_second_mate.b
+1: challenge:p1.chip_the_teacup_gentle_soul.c->p2.dumptruck_karnage's_second_mate.b
+2: end
+3: play:p1.the_white_rose_jewel_of_the_garden.a
+4: quest:p1.aladdin_prince_ali.a
+5: quest:p1.chip_the_teacup_gentle_soul.c

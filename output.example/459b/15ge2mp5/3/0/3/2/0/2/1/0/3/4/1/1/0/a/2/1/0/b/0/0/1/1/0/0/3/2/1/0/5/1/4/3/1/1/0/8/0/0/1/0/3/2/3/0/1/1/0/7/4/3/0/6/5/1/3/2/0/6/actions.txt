@@ -1,0 +1,9 @@
+0: challenge:p1.aladdin_prince_ali.a->p2.jafar_royal_vizier.d
+1: challenge:p1.aladdin_prince_ali.a->p2.mulan_free_spirit.d
+2: challenge:p1.aladdin_prince_ali.a->p2.simba_protective_cub.d
+3: challenge:p1.cauldron_born_mindless_horde.b->p2.jafar_royal_vizier.d
+4: challenge:p1.cauldron_born_mindless_horde.b->p2.mulan_free_spirit.d
+5: challenge:p1.cauldron_born_mindless_horde.b->p2.simba_protective_cub.d
+6: end
+7: quest:p1.aladdin_prince_ali.a
+8: quest:p1.cauldron_born_mindless_horde.b

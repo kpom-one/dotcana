@@ -1,0 +1,11 @@
+0: challenge:p2.chien_po_imperial_soldier.b->p1.luisa_madrigal_magically_strong_one.d
+1: challenge:p2.chien_po_imperial_soldier.b->p1.pinocchio_star_attraction.b
+2: challenge:p2.mulan_free_spirit.a->p1.luisa_madrigal_magically_strong_one.d
+3: challenge:p2.mulan_free_spirit.a->p1.pinocchio_star_attraction.b
+4: challenge:p2.simba_protective_cub.a->p1.luisa_madrigal_magically_strong_one.d
+5: challenge:p2.simba_protective_cub.a->p1.pinocchio_star_attraction.b
+6: end
+7: play:p2.mickey_mouse_standard_bearer.a
+8: quest:p2.chien_po_imperial_soldier.b
+9: quest:p2.mulan_free_spirit.a
+a: quest:p2.simba_protective_cub.a

@@ -1,0 +1,13 @@
+0: challenge:p1.aladdin_prince_ali.a->p2.robin_hood_beloved_outlaw.b
+1: challenge:p1.cogsworth_illuminary_watchman.a->p2.robin_hood_beloved_outlaw.b
+2: ink:p1.chip_the_teacup_gentle_soul.a
+3: ink:p1.chip_the_teacup_gentle_soul.c
+4: ink:p1.kuzco_wanted_llama.a
+5: ink:p1.maleficent_sorceress.d
+6: ink:p1.the_white_rose_jewel_of_the_garden.b
+7: end
+8: play:p1.chip_the_teacup_gentle_soul.a
+9: play:p1.chip_the_teacup_gentle_soul.c
+a: play:p1.kuzco_wanted_llama.a
+b: quest:p1.aladdin_prince_ali.a
+c: quest:p1.cogsworth_illuminary_watchman.a

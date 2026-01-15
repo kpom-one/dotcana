@@ -1,0 +1,11 @@
+0: challenge:p2.aladdin_cornered_swordsman.b->p1.winnie_the_pooh_hunny_wizard.a
+1: challenge:p2.mulan_free_spirit.a->p1.winnie_the_pooh_hunny_wizard.a
+2: challenge:p2.prince_naveen_penniless_royal.c->p1.winnie_the_pooh_hunny_wizard.a
+3: challenge:p2.prince_naveen_penniless_royal.d->p1.winnie_the_pooh_hunny_wizard.a
+4: ink:p2.chien_po_imperial_soldier.a
+5: end
+6: play:p2.chien_po_imperial_soldier.a
+7: quest:p2.aladdin_cornered_swordsman.b
+8: quest:p2.mulan_free_spirit.a
+9: quest:p2.prince_naveen_penniless_royal.c
+a: quest:p2.prince_naveen_penniless_royal.d

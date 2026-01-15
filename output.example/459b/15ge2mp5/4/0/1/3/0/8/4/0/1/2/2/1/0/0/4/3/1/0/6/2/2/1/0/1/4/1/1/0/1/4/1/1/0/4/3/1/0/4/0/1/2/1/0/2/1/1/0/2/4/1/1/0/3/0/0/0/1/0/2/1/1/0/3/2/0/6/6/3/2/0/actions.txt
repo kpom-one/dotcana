@@ -1,0 +1,8 @@
+0: challenge:p2.simba_protective_cub.b->p1.cogsworth_illuminary_watchman.c
+1: challenge:p2.simba_protective_cub.b->p1.luisa_madrigal_magically_strong_one.c
+2: challenge:p2.simba_protective_cub.b->p1.tor_florist.a
+3: ink:p2.stitch_new_dog.b
+4: end
+5: play:p2.stitch_new_dog.b
+6: quest:p2.dumptruck_karnage's_second_mate.d
+7: quest:p2.simba_protective_cub.b

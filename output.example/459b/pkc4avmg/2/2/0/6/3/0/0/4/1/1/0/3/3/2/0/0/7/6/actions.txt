@@ -1,0 +1,6 @@
+0: ink:p1.kuzco_wanted_llama.a
+1: ink:p1.maleficent_sorceress.d
+2: ink:p1.the_white_rose_jewel_of_the_garden.a
+3: ink:p1.the_white_rose_jewel_of_the_garden.b
+4: end
+5: play:p1.kuzco_wanted_llama.a

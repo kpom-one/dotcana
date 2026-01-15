@@ -1,0 +1,10 @@
+# turn: 7
+# current_player: p2
+# lore: p1=2, p2=3
+# action: challenge:p2.robin_hood_beloved_outlaw.d->p1.the_white_rose_jewel_of_the_garden.a
+
+set node p1.the_white_rose_jewel_of_the_garden.a damage=4 zone=discard
+set node p2.robin_hood_beloved_outlaw.d damage=3 exerted=1 zone=discard
+remove edge p2.robin_hood_beloved_outlaw.d -> p1.the_white_rose_jewel_of_the_garden.a CAN_CHALLENGE
+remove edge p2.robin_hood_beloved_outlaw.d -> p2 CAN_QUEST
+set edge p2 -> game CAN_PASS action_id=0

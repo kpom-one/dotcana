@@ -1,0 +1,11 @@
+0: challenge:p2.jafar_royal_vizier.d->p1.cauldron_born_mindless_horde.b
+1: challenge:p2.mulan_free_spirit.d->p1.cauldron_born_mindless_horde.b
+2: challenge:p2.prince_eric_dashing_and_brave.b->p1.cauldron_born_mindless_horde.b
+3: challenge:p2.simba_protective_cub.d->p1.cauldron_born_mindless_horde.b
+4: ink:p2.arges_the_cyclops.d
+5: end
+6: play:p2.arges_the_cyclops.d
+7: quest:p2.jafar_royal_vizier.d
+8: quest:p2.mulan_free_spirit.d
+9: quest:p2.prince_eric_dashing_and_brave.b
+a: quest:p2.simba_protective_cub.d

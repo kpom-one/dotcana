@@ -1,0 +1,4 @@
+0: end
+1: quest:p2.dumptruck_karnage's_second_mate.d
+2: quest:p2.jafar_royal_vizier.d
+3: quest:p2.prince_naveen_penniless_royal.a

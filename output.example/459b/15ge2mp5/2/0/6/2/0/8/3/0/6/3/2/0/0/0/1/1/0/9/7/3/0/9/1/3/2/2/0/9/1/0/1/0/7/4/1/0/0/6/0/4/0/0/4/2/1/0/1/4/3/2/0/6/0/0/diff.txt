@@ -1,0 +1,10 @@
+# turn: 12
+# current_player: p1
+# lore: p1=5, p2=5
+# action: ink:p1.cogsworth_illuminary_watchman.c
+
+set node p1 ink_available=6 ink_drops=0 ink_total=6
+set node p1.cogsworth_illuminary_watchman.c zone=ink
+remove edge p1.cogsworth_illuminary_watchman.c -> p1 CAN_INK
+remove edge p1.cogsworth_illuminary_watchman.c -> p1 CAN_PLAY
+set edge p1 -> game CAN_PASS action_id=0

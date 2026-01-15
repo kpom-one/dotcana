@@ -1,0 +1,5 @@
+0: challenge:p2.simba_protective_cub.c->p1.fred_mascot_by_day.c
+1: ink:p2.arges_the_cyclops.d
+2: end
+3: play:p2.arges_the_cyclops.d
+4: quest:p2.simba_protective_cub.c

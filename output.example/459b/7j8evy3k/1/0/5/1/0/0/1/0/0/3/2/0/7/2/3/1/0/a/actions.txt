@@ -1,0 +1,11 @@
+0: challenge:p2.mickey_mouse_standard_bearer.a->p1.lena_sabrewing_rebellious_teenager.a
+1: ink:p2.chien_po_imperial_soldier.a
+2: ink:p2.genie_satisfied_dragon.b
+3: ink:p2.genie_satisfied_dragon.d
+4: ink:p2.jafar_royal_vizier.c
+5: ink:p2.mickey_mouse_standard_bearer.c
+6: ink:p2.stitch_carefree_surfer.c
+7: end
+8: play:p2.jafar_royal_vizier.c
+9: play:p2.mickey_mouse_standard_bearer.c
+a: quest:p2.mickey_mouse_standard_bearer.a

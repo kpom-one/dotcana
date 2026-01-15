@@ -1,0 +1,8 @@
+# turn: 24
+# current_player: p1
+# lore: p1=8, p2=15
+# action: quest:p1.winnie_the_pooh_hunny_wizard.a
+
+set node p1 lore=8
+set node p1.winnie_the_pooh_hunny_wizard.a exerted=1
+remove edge p1.winnie_the_pooh_hunny_wizard.a -> p1 CAN_QUEST

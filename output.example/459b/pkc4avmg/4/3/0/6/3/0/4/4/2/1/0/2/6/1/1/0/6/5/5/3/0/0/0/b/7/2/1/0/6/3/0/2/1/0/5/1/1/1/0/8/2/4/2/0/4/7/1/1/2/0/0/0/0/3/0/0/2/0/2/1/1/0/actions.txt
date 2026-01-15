@@ -1,0 +1,6 @@
+0: challenge:p1.fred_mascot_by_day.b->p2.prince_naveen_penniless_royal.a
+1: challenge:p1.fred_mascot_by_day.b->p2.simba_protective_cub.b
+2: ink:p1.cauldron_born_mindless_horde.c
+3: end
+4: play:p1.cauldron_born_mindless_horde.c
+5: quest:p1.fred_mascot_by_day.b

@@ -1,0 +1,13 @@
+# turn: 8
+# current_player: p1
+# lore: p1=1, p2=6
+# action: challenge:p1.maleficent_sorceress.c->p2.simba_protective_cub.d
+
+set node p1.maleficent_sorceress.c damage=2 exerted=1 zone=discard
+set node p2.simba_protective_cub.d damage=2
+remove edge p1.maleficent_sorceress.c -> p1 CAN_QUEST
+remove edge p1.maleficent_sorceress.c -> p2.simba_protective_cub.d CAN_CHALLENGE
+remove edge p1.maleficent_sorceress.c -> p2.stitch_new_dog.a CAN_CHALLENGE
+set edge p1 -> game CAN_PASS action_id=0
+set edge p1.cauldron_born_mindless_horde.b -> p1 CAN_PLAY action_id=1
+set edge p1.tor_florist.a -> p1 CAN_PLAY action_id=2

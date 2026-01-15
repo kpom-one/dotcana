@@ -1,0 +1,6 @@
+0: challenge:p1.cauldron_born_mindless_horde.b->p2.jafar_royal_vizier.d
+1: challenge:p1.cauldron_born_mindless_horde.b->p2.robin_hood_beloved_outlaw.d
+2: ink:p1.cogsworth_illuminary_watchman.c
+3: end
+4: play:p1.cogsworth_illuminary_watchman.c
+5: quest:p1.cauldron_born_mindless_horde.b

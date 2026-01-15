@@ -1,0 +1,12 @@
+0: ink:p2.aladdin_cornered_swordsman.c
+1: ink:p2.chien_po_imperial_soldier.d
+2: ink:p2.jafar_royal_vizier.d
+3: ink:p2.mulan_free_spirit.b
+4: ink:p2.prince_naveen_penniless_royal.a
+5: ink:p2.robin_hood_beloved_outlaw.c
+6: end
+7: play:p2.aladdin_cornered_swordsman.c
+8: play:p2.jafar_royal_vizier.d
+9: play:p2.robin_hood_beloved_outlaw.c
+a: quest:p2.robin_hood_beloved_outlaw.d
+b: quest:p2.simba_protective_cub.d

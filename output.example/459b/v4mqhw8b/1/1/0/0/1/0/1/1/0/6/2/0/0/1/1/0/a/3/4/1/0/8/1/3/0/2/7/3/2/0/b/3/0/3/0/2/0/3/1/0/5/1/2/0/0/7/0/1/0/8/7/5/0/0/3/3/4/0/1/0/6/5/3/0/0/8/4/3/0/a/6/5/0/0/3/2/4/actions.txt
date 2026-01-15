@@ -1,0 +1,4 @@
+0: challenge:p2.prince_eric_dashing_and_brave.b->p1.lena_sabrewing_rebellious_teenager.a
+1: challenge:p2.prince_eric_dashing_and_brave.b->p1.tinker_bell_fast_flier.d
+2: end
+3: quest:p2.prince_eric_dashing_and_brave.b

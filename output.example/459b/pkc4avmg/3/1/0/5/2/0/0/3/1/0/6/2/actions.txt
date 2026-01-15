@@ -1,0 +1,4 @@
+0: challenge:p2.robin_hood_beloved_outlaw.b->p1.chip_the_teacup_gentle_soul.a
+1: end
+2: play:p2.robin_hood_beloved_outlaw.d
+3: quest:p2.robin_hood_beloved_outlaw.b

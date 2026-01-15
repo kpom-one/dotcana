@@ -1,0 +1,6 @@
+0: challenge:p1.fred_mascot_by_day.d->p2.mickey_mouse_standard_bearer.b
+1: challenge:p1.fred_mascot_by_day.d->p2.mulan_free_spirit.b
+2: ink:p1.heathcliff_stoic_butler.c
+3: end
+4: play:p1.heathcliff_stoic_butler.c
+5: quest:p1.fred_mascot_by_day.d

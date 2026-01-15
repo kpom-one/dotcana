@@ -1,0 +1,27 @@
+# turn: 6
+# current_player: p1
+# lore: p1=2, p2=3
+# action: end
+
+add node p1.heathcliff_stoic_butler.d card_id=1277 damage=0 exerted=0 label=heathcliff_stoic_butler type=Card zone=hand
+set node game turn=6
+set node p1 ink_available=3 ink_drops=1
+set node p1.chip_the_teacup_gentle_soul.c exerted=0
+add edge game -> p1 CURRENT_TURN
+add edge game -> step.p1.main CURRENT_STEP
+add edge p1 -> game CAN_PASS action_id=8 action_type=CAN_PASS description=end
+add edge p1.aladdin_prince_ali.a -> p1 CAN_QUEST action_id=a action_type=CAN_QUEST description=quest:p1.aladdin_prince_ali.a
+add edge p1.aladdin_prince_ali.a -> p2.dumptruck_karnage's_second_mate.b CAN_CHALLENGE action_id=0 action_type=CAN_CHALLENGE description=challenge:p1.aladdin_prince_ali.a->p2.dumptruck_karnage's_second_mate.b
+add edge p1.aladdin_prince_ali.a -> p2.robin_hood_beloved_outlaw.b CAN_CHALLENGE action_id=1 action_type=CAN_CHALLENGE description=challenge:p1.aladdin_prince_ali.a->p2.robin_hood_beloved_outlaw.b
+add edge p1.chip_the_teacup_gentle_soul.a -> p1 CAN_QUEST action_id=b action_type=CAN_QUEST description=quest:p1.chip_the_teacup_gentle_soul.a
+add edge p1.chip_the_teacup_gentle_soul.a -> p2.dumptruck_karnage's_second_mate.b CAN_CHALLENGE action_id=2 action_type=CAN_CHALLENGE description=challenge:p1.chip_the_teacup_gentle_soul.a->p2.dumptruck_karnage's_second_mate.b
+add edge p1.chip_the_teacup_gentle_soul.a -> p2.robin_hood_beloved_outlaw.b CAN_CHALLENGE action_id=3 action_type=CAN_CHALLENGE description=challenge:p1.chip_the_teacup_gentle_soul.a->p2.robin_hood_beloved_outlaw.b
+add edge p1.chip_the_teacup_gentle_soul.c -> p1 CAN_QUEST action_id=c action_type=CAN_QUEST description=quest:p1.chip_the_teacup_gentle_soul.c
+add edge p1.chip_the_teacup_gentle_soul.c -> p2.dumptruck_karnage's_second_mate.b CAN_CHALLENGE action_id=4 action_type=CAN_CHALLENGE description=challenge:p1.chip_the_teacup_gentle_soul.c->p2.dumptruck_karnage's_second_mate.b
+add edge p1.chip_the_teacup_gentle_soul.c -> p2.robin_hood_beloved_outlaw.b CAN_CHALLENGE action_id=5 action_type=CAN_CHALLENGE description=challenge:p1.chip_the_teacup_gentle_soul.c->p2.robin_hood_beloved_outlaw.b
+add edge p1.heathcliff_stoic_butler.d -> p1 CAN_INK action_id=6 action_type=CAN_INK description=ink:p1.heathcliff_stoic_butler.d
+add edge p1.the_white_rose_jewel_of_the_garden.a -> p1 CAN_INK action_id=7 action_type=CAN_INK description=ink:p1.the_white_rose_jewel_of_the_garden.a
+add edge p1.the_white_rose_jewel_of_the_garden.a -> p1 CAN_PLAY action_id=9 action_type=CAN_PLAY description=play:p1.the_white_rose_jewel_of_the_garden.a
+remove edge game -> p2 CURRENT_TURN
+remove edge game -> step.p2.main CURRENT_STEP
+remove edge p2 -> game CAN_PASS

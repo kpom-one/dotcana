@@ -1,0 +1,7 @@
+0: challenge:p1.the_white_rose_jewel_of_the_garden.a->p2.jafar_royal_vizier.c
+1: ink:p1.fred_mascot_by_day.a
+2: ink:p1.heathcliff_stoic_butler.d
+3: end
+4: play:p1.fred_mascot_by_day.a
+5: play:p1.heathcliff_stoic_butler.d
+6: quest:p1.the_white_rose_jewel_of_the_garden.a

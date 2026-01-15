@@ -1,0 +1,10 @@
+0: ink:p2.chien_po_imperial_soldier.b
+1: ink:p2.mickey_mouse_standard_bearer.a
+2: ink:p2.simba_protective_cub.a
+3: end
+4: play:p2.mickey_mouse_standard_bearer.a
+5: play:p2.simba_protective_cub.a
+6: quest:p2.mulan_free_spirit.a
+7: quest:p2.prince_naveen_penniless_royal.a
+8: quest:p2.robin_hood_beloved_outlaw.b
+9: quest:p2.robin_hood_beloved_outlaw.d

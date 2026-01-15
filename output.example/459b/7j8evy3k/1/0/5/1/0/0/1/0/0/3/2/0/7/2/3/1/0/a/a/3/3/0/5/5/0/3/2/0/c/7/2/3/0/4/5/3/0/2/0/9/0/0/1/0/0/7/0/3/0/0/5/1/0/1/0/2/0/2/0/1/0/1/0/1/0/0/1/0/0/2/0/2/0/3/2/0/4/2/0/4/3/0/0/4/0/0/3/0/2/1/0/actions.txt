@@ -1,0 +1,7 @@
+0: challenge:p2.chien_po_imperial_soldier.b->p1.aladdin_prince_ali.b
+1: challenge:p2.chien_po_imperial_soldier.b->p1.tor_florist.a
+2: challenge:p2.chien_po_imperial_soldier.b->p1.winnie_the_pooh_hunny_wizard.b
+3: ink:p2.stitch_carefree_surfer.b
+4: end
+5: play:p2.stitch_carefree_surfer.b
+6: quest:p2.chien_po_imperial_soldier.b

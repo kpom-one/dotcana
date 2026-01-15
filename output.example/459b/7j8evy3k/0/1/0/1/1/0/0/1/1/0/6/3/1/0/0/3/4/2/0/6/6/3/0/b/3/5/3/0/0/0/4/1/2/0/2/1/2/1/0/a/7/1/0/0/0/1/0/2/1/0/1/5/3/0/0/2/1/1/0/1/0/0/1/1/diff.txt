@@ -1,0 +1,8 @@
+# turn: 14
+# current_player: p1
+# lore: p1=19, p2=4
+# action: quest:p1.heathcliff_stoic_butler.d
+
+set node p1 lore=19
+set node p1.heathcliff_stoic_butler.d exerted=1
+remove edge p1.heathcliff_stoic_butler.d -> p1 CAN_QUEST

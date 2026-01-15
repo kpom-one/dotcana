@@ -1,0 +1,8 @@
+# turn: 12
+# current_player: p1
+# lore: p1=3, p2=6
+# action: quest:p1.cauldron_born_mindless_horde.c
+
+set node p1 lore=3
+set node p1.cauldron_born_mindless_horde.c exerted=1
+remove edge p1.cauldron_born_mindless_horde.c -> p1 CAN_QUEST

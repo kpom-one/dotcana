@@ -1,0 +1,7 @@
+0: challenge:p1.aladdin_prince_ali.b->p2.chien_po_imperial_soldier.b
+1: challenge:p1.tor_florist.a->p2.chien_po_imperial_soldier.b
+2: ink:p1.lena_sabrewing_rebellious_teenager.d
+3: end
+4: play:p1.lena_sabrewing_rebellious_teenager.d
+5: quest:p1.aladdin_prince_ali.b
+6: quest:p1.tor_florist.a

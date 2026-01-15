@@ -1,0 +1,16 @@
+0: challenge:p2.genie_satisfied_dragon.d->p1.pinocchio_star_attraction.d
+1: challenge:p2.genie_satisfied_dragon.d->p1.the_white_rose_jewel_of_the_garden.a
+2: challenge:p2.jafar_royal_vizier.c->p1.pinocchio_star_attraction.d
+3: challenge:p2.jafar_royal_vizier.c->p1.the_white_rose_jewel_of_the_garden.a
+4: ink:p2.genie_satisfied_dragon.b
+5: ink:p2.mickey_mouse_standard_bearer.a
+6: ink:p2.mickey_mouse_standard_bearer.d
+7: ink:p2.mulan_free_spirit.c
+8: ink:p2.stitch_carefree_surfer.c
+9: end
+a: play:p2.genie_satisfied_dragon.b
+b: play:p2.mickey_mouse_standard_bearer.a
+c: play:p2.mickey_mouse_standard_bearer.d
+d: play:p2.mulan_free_spirit.c
+e: quest:p2.genie_satisfied_dragon.d
+f: quest:p2.jafar_royal_vizier.c

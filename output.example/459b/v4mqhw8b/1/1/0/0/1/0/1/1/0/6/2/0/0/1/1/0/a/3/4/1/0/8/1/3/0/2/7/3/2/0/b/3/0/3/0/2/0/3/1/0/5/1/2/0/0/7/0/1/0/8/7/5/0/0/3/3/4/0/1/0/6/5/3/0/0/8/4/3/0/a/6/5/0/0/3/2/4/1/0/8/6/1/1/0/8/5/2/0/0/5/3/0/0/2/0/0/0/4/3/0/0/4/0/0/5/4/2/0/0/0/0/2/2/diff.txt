@@ -1,0 +1,11 @@
+# turn: 26
+# current_player: p1
+# lore: p1=21, p2=14
+# action: quest:p1.tinker_bell_fast_flier.c
+
+set node game game_over=1 winner=p1
+set node p1 lore=21
+set node p1.tinker_bell_fast_flier.c exerted=1
+remove edge p1 -> game CAN_PASS
+remove edge p1.cogsworth_illuminary_watchman.a -> p1 CAN_QUEST
+remove edge p1.tinker_bell_fast_flier.c -> p1 CAN_QUEST

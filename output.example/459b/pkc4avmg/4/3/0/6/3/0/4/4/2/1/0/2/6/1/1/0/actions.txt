@@ -1,0 +1,13 @@
+0: challenge:p1.chip_the_teacup_gentle_soul.c->p2.robin_hood_beloved_outlaw.d
+1: challenge:p1.cogsworth_illuminary_watchman.a->p2.robin_hood_beloved_outlaw.d
+2: challenge:p1.fred_mascot_by_day.c->p2.robin_hood_beloved_outlaw.d
+3: ink:p1.aladdin_prince_ali.a
+4: ink:p1.chip_the_teacup_gentle_soul.a
+5: ink:p1.the_white_rose_jewel_of_the_garden.a
+6: ink:p1.the_white_rose_jewel_of_the_garden.b
+7: end
+8: play:p1.aladdin_prince_ali.a
+9: play:p1.chip_the_teacup_gentle_soul.a
+a: quest:p1.chip_the_teacup_gentle_soul.c
+b: quest:p1.cogsworth_illuminary_watchman.a
+c: quest:p1.fred_mascot_by_day.c

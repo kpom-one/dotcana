@@ -1,0 +1,13 @@
+# turn: 13
+# current_player: p2
+# lore: p1=0, p2=13
+# action: play:p2.mulan_free_spirit.c
+
+set node p2 ink_available=3
+set node p2.mulan_free_spirit.c entered_play=13 zone=play
+remove edge p2.mulan_free_spirit.c -> p2 CAN_INK
+remove edge p2.mulan_free_spirit.c -> p2 CAN_PLAY
+set edge p2 -> game CAN_PASS action_id=3
+set edge p2.chien_po_imperial_soldier.b -> p2 CAN_QUEST action_id=4
+set edge p2.robin_hood_beloved_outlaw.d -> p2 CAN_QUEST action_id=5
+set edge p2.stitch_carefree_surfer.b -> p2 CAN_INK action_id=2

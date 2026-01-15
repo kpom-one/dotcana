@@ -1,0 +1,9 @@
+# turn: 24
+# current_player: p1
+# lore: p1=18, p2=13
+# action: quest:p1.tor_florist.a
+
+set node p1 lore=18
+set node p1.tor_florist.a exerted=1
+remove edge p1.tor_florist.a -> p1 CAN_QUEST
+set edge p1.winnie_the_pooh_hunny_wizard.a -> p1 CAN_QUEST action_id=2

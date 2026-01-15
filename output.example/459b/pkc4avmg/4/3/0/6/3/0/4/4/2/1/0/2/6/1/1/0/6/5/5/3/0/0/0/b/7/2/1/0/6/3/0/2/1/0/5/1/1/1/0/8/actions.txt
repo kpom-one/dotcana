@@ -1,0 +1,7 @@
+0: challenge:p1.aladdin_prince_ali.a->p2.mickey_mouse_standard_bearer.c
+1: challenge:p1.chip_the_teacup_gentle_soul.c->p2.mickey_mouse_standard_bearer.c
+2: ink:p1.fred_mascot_by_day.a
+3: end
+4: play:p1.fred_mascot_by_day.a
+5: quest:p1.aladdin_prince_ali.a
+6: quest:p1.chip_the_teacup_gentle_soul.c

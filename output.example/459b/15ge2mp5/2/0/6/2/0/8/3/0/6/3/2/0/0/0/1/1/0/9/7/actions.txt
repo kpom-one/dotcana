@@ -1,0 +1,6 @@
+0: ink:p2.chien_po_imperial_soldier.d
+1: ink:p2.jafar_royal_vizier.d
+2: ink:p2.mulan_free_spirit.b
+3: ink:p2.prince_naveen_penniless_royal.a
+4: ink:p2.prince_naveen_penniless_royal.c
+5: end

@@ -1,0 +1,5 @@
+0: challenge:p2.prince_naveen_penniless_royal.d->p1.tinker_bell_fast_flier.c
+1: ink:p2.simba_protective_cub.b
+2: end
+3: play:p2.simba_protective_cub.b
+4: quest:p2.prince_naveen_penniless_royal.d

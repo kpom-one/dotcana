@@ -1,0 +1,9 @@
+# turn: 10
+# current_player: p1
+# lore: p1=0, p2=10
+# action: play:p1.winnie_the_pooh_hunny_wizard.a
+
+set node p1 ink_available=1
+set node p1.winnie_the_pooh_hunny_wizard.a entered_play=10 zone=play
+remove edge p1.luisa_madrigal_magically_strong_one.d -> p1 CAN_PLAY
+remove edge p1.winnie_the_pooh_hunny_wizard.a -> p1 CAN_PLAY

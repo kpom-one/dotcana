@@ -1,0 +1,3 @@
+0: end
+1: quest:p1.luisa_madrigal_magically_strong_one.a
+2: quest:p1.tinker_bell_fast_flier.b

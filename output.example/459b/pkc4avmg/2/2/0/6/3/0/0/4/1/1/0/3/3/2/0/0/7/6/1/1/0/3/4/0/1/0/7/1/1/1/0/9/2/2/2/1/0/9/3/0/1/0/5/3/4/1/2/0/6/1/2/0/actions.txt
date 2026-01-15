@@ -1,0 +1,9 @@
+0: challenge:p2.mickey_mouse_standard_bearer.a->p1.fred_mascot_by_day.a
+1: challenge:p2.mickey_mouse_standard_bearer.a->p1.fred_mascot_by_day.c
+2: challenge:p2.stitch_new_dog.a->p1.fred_mascot_by_day.a
+3: challenge:p2.stitch_new_dog.a->p1.fred_mascot_by_day.c
+4: ink:p2.simba_protective_cub.b
+5: end
+6: play:p2.simba_protective_cub.b
+7: quest:p2.mickey_mouse_standard_bearer.a
+8: quest:p2.stitch_new_dog.a

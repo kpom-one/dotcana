@@ -1,0 +1,5 @@
+0: challenge:p2.aladdin_cornered_swordsman.c->p1.cauldron_born_mindless_horde.b
+1: challenge:p2.mulan_free_spirit.d->p1.cauldron_born_mindless_horde.b
+2: end
+3: quest:p2.aladdin_cornered_swordsman.c
+4: quest:p2.mulan_free_spirit.d

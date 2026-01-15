@@ -1,0 +1,29 @@
+# turn: 6
+# current_player: p1
+# lore: p1=1, p2=3
+# action: end
+
+add node p1.tinker_bell_fast_flier.b card_id=1242 damage=0 exerted=0 label=tinker_bell_fast_flier type=Card zone=hand
+set node game turn=6
+set node p1 ink_available=3 ink_drops=1
+set node p1.lena_sabrewing_rebellious_teenager.a exerted=0
+add edge game -> p1 CURRENT_TURN
+add edge game -> step.p1.main CURRENT_STEP
+add edge p1 -> game CAN_PASS action_id=9 action_type=CAN_PASS description=end
+add edge p1.chip_the_teacup_gentle_soul.d -> p1 CAN_QUEST action_id=c action_type=CAN_QUEST description=quest:p1.chip_the_teacup_gentle_soul.d
+add edge p1.chip_the_teacup_gentle_soul.d -> p2.dumptruck_karnage's_second_mate.a CAN_CHALLENGE action_id=0 action_type=CAN_CHALLENGE description=challenge:p1.chip_the_teacup_gentle_soul.d->p2.dumptruck_karnage's_second_mate.a
+add edge p1.chip_the_teacup_gentle_soul.d -> p2.mickey_mouse_standard_bearer.a CAN_CHALLENGE action_id=1 action_type=CAN_CHALLENGE description=challenge:p1.chip_the_teacup_gentle_soul.d->p2.mickey_mouse_standard_bearer.a
+add edge p1.lena_sabrewing_rebellious_teenager.a -> p1 CAN_QUEST action_id=d action_type=CAN_QUEST description=quest:p1.lena_sabrewing_rebellious_teenager.a
+add edge p1.lena_sabrewing_rebellious_teenager.a -> p2.dumptruck_karnage's_second_mate.a CAN_CHALLENGE action_id=2 action_type=CAN_CHALLENGE description=challenge:p1.lena_sabrewing_rebellious_teenager.a->p2.dumptruck_karnage's_second_mate.a
+add edge p1.lena_sabrewing_rebellious_teenager.a -> p2.mickey_mouse_standard_bearer.a CAN_CHALLENGE action_id=3 action_type=CAN_CHALLENGE description=challenge:p1.lena_sabrewing_rebellious_teenager.a->p2.mickey_mouse_standard_bearer.a
+add edge p1.pinocchio_star_attraction.d -> p1 CAN_QUEST action_id=e action_type=CAN_QUEST description=quest:p1.pinocchio_star_attraction.d
+add edge p1.pinocchio_star_attraction.d -> p2.dumptruck_karnage's_second_mate.a CAN_CHALLENGE action_id=4 action_type=CAN_CHALLENGE description=challenge:p1.pinocchio_star_attraction.d->p2.dumptruck_karnage's_second_mate.a
+add edge p1.pinocchio_star_attraction.d -> p2.mickey_mouse_standard_bearer.a CAN_CHALLENGE action_id=5 action_type=CAN_CHALLENGE description=challenge:p1.pinocchio_star_attraction.d->p2.mickey_mouse_standard_bearer.a
+add edge p1.tinker_bell_fast_flier.b -> p1 CAN_INK action_id=6 action_type=CAN_INK description=ink:p1.tinker_bell_fast_flier.b
+add edge p1.tinker_bell_fast_flier.b -> p1 CAN_PLAY action_id=a action_type=CAN_PLAY description=play:p1.tinker_bell_fast_flier.b
+add edge p1.tinker_bell_fast_flier.c -> p1 CAN_INK action_id=7 action_type=CAN_INK description=ink:p1.tinker_bell_fast_flier.c
+add edge p1.tinker_bell_fast_flier.c -> p1 CAN_PLAY action_id=b action_type=CAN_PLAY description=play:p1.tinker_bell_fast_flier.c
+add edge p1.winnie_the_pooh_hunny_wizard.d -> p1 CAN_INK action_id=8 action_type=CAN_INK description=ink:p1.winnie_the_pooh_hunny_wizard.d
+remove edge game -> p2 CURRENT_TURN
+remove edge game -> step.p2.main CURRENT_STEP
+remove edge p2 -> game CAN_PASS

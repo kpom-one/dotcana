@@ -1,0 +1,12 @@
+0: challenge:p1.lena_sabrewing_rebellious_teenager.b->p2.chien_po_imperial_soldier.b
+1: challenge:p1.lena_sabrewing_rebellious_teenager.b->p2.mulan_free_spirit.a
+2: challenge:p1.luisa_madrigal_magically_strong_one.a->p2.chien_po_imperial_soldier.b
+3: challenge:p1.luisa_madrigal_magically_strong_one.a->p2.mulan_free_spirit.a
+4: challenge:p1.luisa_madrigal_magically_strong_one.d->p2.chien_po_imperial_soldier.b
+5: challenge:p1.luisa_madrigal_magically_strong_one.d->p2.mulan_free_spirit.a
+6: ink:p1.heathcliff_stoic_butler.d
+7: end
+8: play:p1.heathcliff_stoic_butler.d
+9: quest:p1.lena_sabrewing_rebellious_teenager.b
+a: quest:p1.luisa_madrigal_magically_strong_one.a
+b: quest:p1.luisa_madrigal_magically_strong_one.d

@@ -1,0 +1,11 @@
+0: challenge:p1.chip_the_teacup_gentle_soul.d->p2.robin_hood_beloved_outlaw.d
+1: challenge:p1.chip_the_teacup_gentle_soul.d->p2.simba_protective_cub.d
+2: challenge:p1.chip_the_teacup_gentle_soul.d->p2.stitch_new_dog.a
+3: challenge:p1.maleficent_sorceress.c->p2.robin_hood_beloved_outlaw.d
+4: challenge:p1.maleficent_sorceress.c->p2.simba_protective_cub.d
+5: challenge:p1.maleficent_sorceress.c->p2.stitch_new_dog.a
+6: end
+7: play:p1.cauldron_born_mindless_horde.b
+8: play:p1.tor_florist.a
+9: quest:p1.chip_the_teacup_gentle_soul.d
+a: quest:p1.maleficent_sorceress.c

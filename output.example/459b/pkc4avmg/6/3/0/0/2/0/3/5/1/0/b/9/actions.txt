@@ -1,0 +1,6 @@
+0: ink:p2.mickey_mouse_standard_bearer.a
+1: ink:p2.mickey_mouse_standard_bearer.c
+2: ink:p2.robin_hood_beloved_outlaw.d
+3: ink:p2.stitch_carefree_surfer.a
+4: ink:p2.stitch_carefree_surfer.b
+5: end

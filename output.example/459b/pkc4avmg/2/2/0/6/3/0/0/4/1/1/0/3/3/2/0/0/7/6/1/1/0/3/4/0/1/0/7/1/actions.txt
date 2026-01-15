@@ -1,0 +1,4 @@
+0: ink:p1.heathcliff_stoic_butler.d
+1: ink:p1.the_white_rose_jewel_of_the_garden.a
+2: end
+3: quest:p1.fred_mascot_by_day.c

@@ -1,0 +1,10 @@
+# turn: 9
+# current_player: p2
+# lore: p1=6, p2=5
+# action: quest:p2.mr._arrow_legacy's_first_mate.d
+
+set node p2 lore=5
+set node p2.mr._arrow_legacy's_first_mate.d exerted=1
+remove edge p2.mr._arrow_legacy's_first_mate.d -> p1.aladdin_prince_ali.a CAN_CHALLENGE
+remove edge p2.mr._arrow_legacy's_first_mate.d -> p2 CAN_QUEST
+set edge p2 -> game CAN_PASS action_id=0

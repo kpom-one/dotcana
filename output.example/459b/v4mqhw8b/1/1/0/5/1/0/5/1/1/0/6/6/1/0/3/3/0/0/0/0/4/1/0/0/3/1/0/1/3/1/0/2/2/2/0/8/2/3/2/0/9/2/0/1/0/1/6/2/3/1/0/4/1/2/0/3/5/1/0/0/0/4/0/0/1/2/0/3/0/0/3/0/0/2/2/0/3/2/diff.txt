@@ -1,0 +1,10 @@
+# turn: 19
+# current_player: p2
+# lore: p1=7, p2=9
+# action: quest:p2.stitch_new_dog.c
+
+set node p2 lore=9
+set node p2.stitch_new_dog.c exerted=1
+remove edge p2.stitch_new_dog.c -> p1.chip_the_teacup_gentle_soul.d CAN_CHALLENGE
+remove edge p2.stitch_new_dog.c -> p2 CAN_QUEST
+set edge p2 -> game CAN_PASS action_id=0

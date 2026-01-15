@@ -1,0 +1,9 @@
+0: challenge:p2.genie_satisfied_dragon.d->p1.luisa_madrigal_magically_strong_one.a
+1: challenge:p2.jafar_royal_vizier.d->p1.luisa_madrigal_magically_strong_one.a
+2: challenge:p2.mulan_free_spirit.c->p1.luisa_madrigal_magically_strong_one.a
+3: ink:p2.stitch_carefree_surfer.c
+4: end
+5: play:p2.stitch_carefree_surfer.c
+6: quest:p2.genie_satisfied_dragon.d
+7: quest:p2.jafar_royal_vizier.d
+8: quest:p2.mulan_free_spirit.c

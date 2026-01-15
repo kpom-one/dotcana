@@ -1,0 +1,10 @@
+# turn: 26
+# current_player: p1
+# lore: p1=12, p2=7
+# action: play:p1.pinocchio_star_attraction.b
+
+set node p1 ink_available=6
+set node p1.pinocchio_star_attraction.b entered_play=26 zone=play
+remove edge p1.pinocchio_star_attraction.b -> p1 CAN_PLAY
+set edge p1.aladdin_prince_ali.b -> p1 CAN_QUEST action_id=1
+set edge p1.lena_sabrewing_rebellious_teenager.d -> p1 CAN_QUEST action_id=2

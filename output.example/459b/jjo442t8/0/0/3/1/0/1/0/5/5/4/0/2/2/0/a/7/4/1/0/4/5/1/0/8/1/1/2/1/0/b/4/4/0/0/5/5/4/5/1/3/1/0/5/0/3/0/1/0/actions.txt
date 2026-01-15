@@ -1,0 +1,10 @@
+0: challenge:p2.genie_satisfied_dragon.d->p1.fred_mascot_by_day.b
+1: challenge:p2.jafar_royal_vizier.d->p1.fred_mascot_by_day.b
+2: challenge:p2.mulan_free_spirit.a->p1.fred_mascot_by_day.b
+3: ink:p2.chien_po_imperial_soldier.a
+4: ink:p2.stitch_carefree_surfer.b
+5: end
+6: play:p2.chien_po_imperial_soldier.a
+7: quest:p2.genie_satisfied_dragon.d
+8: quest:p2.jafar_royal_vizier.d
+9: quest:p2.mulan_free_spirit.a

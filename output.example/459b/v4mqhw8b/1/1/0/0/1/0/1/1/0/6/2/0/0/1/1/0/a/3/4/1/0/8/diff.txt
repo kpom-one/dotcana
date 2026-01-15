@@ -1,0 +1,14 @@
+# turn: 6
+# current_player: p1
+# lore: p1=1, p2=2
+# action: play:p1.the_white_rose_jewel_of_the_garden.c
+
+set node p1 ink_available=0
+set node p1.the_white_rose_jewel_of_the_garden.c entered_play=6 zone=play
+remove edge p1.the_white_rose_jewel_of_the_garden.c -> p1 CAN_INK
+remove edge p1.the_white_rose_jewel_of_the_garden.c -> p1 CAN_PLAY
+remove edge p1.tinker_bell_fast_flier.a -> p1 CAN_PLAY
+set edge p1 -> game CAN_PASS action_id=6
+set edge p1.the_white_rose_jewel_of_the_garden.b -> p1 CAN_QUEST action_id=7
+set edge p1.tinker_bell_fast_flier.a -> p1 CAN_INK action_id=4
+set edge p1.tor_florist.c -> p1 CAN_INK action_id=5

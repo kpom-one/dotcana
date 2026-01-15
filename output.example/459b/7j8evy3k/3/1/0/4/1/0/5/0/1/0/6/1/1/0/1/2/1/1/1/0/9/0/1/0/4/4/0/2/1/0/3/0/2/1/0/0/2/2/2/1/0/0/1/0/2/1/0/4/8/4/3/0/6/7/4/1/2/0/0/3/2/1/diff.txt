@@ -1,0 +1,8 @@
+# turn: 12
+# current_player: p1
+# lore: p1=18, p2=1
+# action: quest:p1.tinker_bell_fast_flier.b
+
+set node p1 lore=18
+set node p1.tinker_bell_fast_flier.b exerted=1
+remove edge p1.tinker_bell_fast_flier.b -> p1 CAN_QUEST

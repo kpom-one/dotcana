@@ -1,0 +1,7 @@
+0: challenge:p1.luisa_madrigal_magically_strong_one.a->p2.dumptruck_karnage's_second_mate.a
+1: challenge:p1.tor_florist.c->p2.dumptruck_karnage's_second_mate.a
+2: ink:p1.tor_florist.d
+3: end
+4: play:p1.tor_florist.d
+5: quest:p1.luisa_madrigal_magically_strong_one.a
+6: quest:p1.tor_florist.c

@@ -1,0 +1,12 @@
+0: challenge:p1.pinocchio_star_attraction.b->p2.dumptruck_karnage's_second_mate.d
+1: challenge:p1.pinocchio_star_attraction.b->p2.jafar_royal_vizier.d
+2: challenge:p1.pinocchio_star_attraction.b->p2.prince_naveen_penniless_royal.a
+3: challenge:p1.tinker_bell_fast_flier.d->p2.dumptruck_karnage's_second_mate.d
+4: challenge:p1.tinker_bell_fast_flier.d->p2.jafar_royal_vizier.d
+5: challenge:p1.tinker_bell_fast_flier.d->p2.prince_naveen_penniless_royal.a
+6: ink:p1.lena_sabrewing_rebellious_teenager.b
+7: end
+8: play:p1.lena_sabrewing_rebellious_teenager.b
+9: play:p1.luisa_madrigal_magically_strong_one.d
+a: quest:p1.pinocchio_star_attraction.b
+b: quest:p1.tinker_bell_fast_flier.d

@@ -1,0 +1,12 @@
+0: challenge:p2.jafar_royal_vizier.c->p1.fred_mascot_by_day.b
+1: challenge:p2.jafar_royal_vizier.d->p1.fred_mascot_by_day.b
+2: ink:p2.chien_po_imperial_soldier.a
+3: ink:p2.chien_po_imperial_soldier.b
+4: ink:p2.genie_satisfied_dragon.d
+5: ink:p2.prince_naveen_penniless_royal.a
+6: end
+7: play:p2.genie_satisfied_dragon.d
+8: play:p2.prince_naveen_penniless_royal.a
+9: quest:p2.dumptruck_karnage's_second_mate.d
+a: quest:p2.jafar_royal_vizier.c
+b: quest:p2.jafar_royal_vizier.d

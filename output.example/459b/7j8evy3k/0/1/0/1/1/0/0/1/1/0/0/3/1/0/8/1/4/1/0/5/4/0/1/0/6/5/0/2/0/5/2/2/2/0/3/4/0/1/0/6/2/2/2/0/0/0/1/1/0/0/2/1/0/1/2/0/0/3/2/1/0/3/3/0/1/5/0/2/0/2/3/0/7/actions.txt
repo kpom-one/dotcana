@@ -1,0 +1,7 @@
+0: challenge:p2.mickey_mouse_standard_bearer.d->p1.luisa_madrigal_magically_strong_one.b
+1: challenge:p2.stitch_new_dog.d->p1.luisa_madrigal_magically_strong_one.b
+2: ink:p2.prince_eric_dashing_and_brave.d
+3: end
+4: play:p2.prince_eric_dashing_and_brave.d
+5: quest:p2.mickey_mouse_standard_bearer.d
+6: quest:p2.stitch_new_dog.d

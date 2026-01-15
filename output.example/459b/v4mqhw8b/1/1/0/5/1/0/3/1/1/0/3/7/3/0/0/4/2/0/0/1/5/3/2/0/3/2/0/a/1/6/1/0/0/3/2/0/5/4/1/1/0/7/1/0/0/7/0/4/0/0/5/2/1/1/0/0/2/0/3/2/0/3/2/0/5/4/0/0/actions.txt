@@ -1,0 +1,9 @@
+0: challenge:p2.prince_eric_dashing_and_brave.b->p1.lena_sabrewing_rebellious_teenager.a
+1: challenge:p2.prince_eric_dashing_and_brave.b->p1.tinker_bell_fast_flier.b
+2: challenge:p2.stitch_new_dog.c->p1.lena_sabrewing_rebellious_teenager.a
+3: challenge:p2.stitch_new_dog.c->p1.tinker_bell_fast_flier.b
+4: ink:p2.robin_hood_beloved_outlaw.b
+5: end
+6: play:p2.robin_hood_beloved_outlaw.b
+7: quest:p2.prince_eric_dashing_and_brave.b
+8: quest:p2.stitch_new_dog.c

@@ -1,0 +1,6 @@
+0: challenge:p1.lena_sabrewing_rebellious_teenager.d->p2.mulan_free_spirit.c
+1: challenge:p1.lena_sabrewing_rebellious_teenager.d->p2.stitch_carefree_surfer.c
+2: ink:p1.the_white_rose_jewel_of_the_garden.c
+3: end
+4: play:p1.the_white_rose_jewel_of_the_garden.c
+5: quest:p1.lena_sabrewing_rebellious_teenager.d

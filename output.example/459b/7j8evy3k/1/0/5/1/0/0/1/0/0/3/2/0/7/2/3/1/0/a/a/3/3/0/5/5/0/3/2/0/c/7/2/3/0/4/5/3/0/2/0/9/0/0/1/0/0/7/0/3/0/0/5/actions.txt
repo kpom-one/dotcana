@@ -1,0 +1,8 @@
+0: challenge:p2.genie_satisfied_dragon.b->p1.luisa_madrigal_magically_strong_one.c
+1: challenge:p2.genie_satisfied_dragon.b->p1.tinker_bell_fast_flier.b
+2: challenge:p2.mr._arrow_legacy's_first_mate.a->p1.luisa_madrigal_magically_strong_one.c
+3: challenge:p2.mr._arrow_legacy's_first_mate.a->p1.tinker_bell_fast_flier.b
+4: end
+5: play:p2.genie_satisfied_dragon.d
+6: quest:p2.genie_satisfied_dragon.b
+7: quest:p2.mr._arrow_legacy's_first_mate.a

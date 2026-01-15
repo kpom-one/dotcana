@@ -1,0 +1,10 @@
+# turn: 24
+# current_player: p1
+# lore: p1=21, p2=13
+# action: quest:p1.winnie_the_pooh_hunny_wizard.a
+
+set node game game_over=1 winner=p1
+set node p1 lore=21
+set node p1.winnie_the_pooh_hunny_wizard.a exerted=1
+remove edge p1 -> game CAN_PASS
+remove edge p1.winnie_the_pooh_hunny_wizard.a -> p1 CAN_QUEST

@@ -1,0 +1,12 @@
+0: challenge:p2.robin_hood_beloved_outlaw.b->p1.chip_the_teacup_gentle_soul.c
+1: ink:p2.jafar_royal_vizier.c
+2: ink:p2.mickey_mouse_standard_bearer.c
+3: ink:p2.mr._arrow_legacy's_first_mate.d
+4: ink:p2.stitch_carefree_surfer.a
+5: ink:p2.stitch_carefree_surfer.b
+6: end
+7: play:p2.jafar_royal_vizier.c
+8: play:p2.mickey_mouse_standard_bearer.c
+9: play:p2.mr._arrow_legacy's_first_mate.d
+a: quest:p2.dumptruck_karnage's_second_mate.b
+b: quest:p2.robin_hood_beloved_outlaw.b

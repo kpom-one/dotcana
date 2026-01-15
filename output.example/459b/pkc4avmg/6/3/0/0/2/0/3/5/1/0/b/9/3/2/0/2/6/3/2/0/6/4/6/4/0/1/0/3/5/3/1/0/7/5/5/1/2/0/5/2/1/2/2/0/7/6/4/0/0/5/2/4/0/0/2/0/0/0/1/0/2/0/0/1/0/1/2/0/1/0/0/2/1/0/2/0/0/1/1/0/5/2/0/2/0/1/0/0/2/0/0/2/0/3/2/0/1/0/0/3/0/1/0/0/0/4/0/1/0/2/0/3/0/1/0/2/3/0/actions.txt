@@ -1,0 +1,6 @@
+0: challenge:p1.aladdin_prince_ali.d->p2.prince_naveen_penniless_royal.d
+1: challenge:p1.winnie_the_pooh_hunny_wizard.b->p2.prince_naveen_penniless_royal.d
+2: end
+3: play:p1.luisa_madrigal_magically_strong_one.b
+4: quest:p1.aladdin_prince_ali.d
+5: quest:p1.winnie_the_pooh_hunny_wizard.b

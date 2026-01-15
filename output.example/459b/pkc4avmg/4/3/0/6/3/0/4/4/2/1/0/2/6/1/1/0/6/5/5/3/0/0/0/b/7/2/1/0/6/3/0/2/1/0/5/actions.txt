@@ -1,0 +1,7 @@
+0: challenge:p2.mickey_mouse_standard_bearer.c->p1.aladdin_prince_ali.a
+1: challenge:p2.mickey_mouse_standard_bearer.c->p1.chip_the_teacup_gentle_soul.c
+2: end
+3: play:p2.jafar_royal_vizier.c
+4: play:p2.mr._arrow_legacy's_first_mate.d
+5: play:p2.prince_naveen_penniless_royal.a
+6: quest:p2.mickey_mouse_standard_bearer.c

@@ -1,0 +1,5 @@
+0: challenge:p1.kuzco_wanted_llama.c->p2.robin_hood_beloved_outlaw.c
+1: challenge:p1.kuzco_wanted_llama.c->p2.robin_hood_beloved_outlaw.d
+2: end
+3: play:p1.chip_the_teacup_gentle_soul.d
+4: quest:p1.kuzco_wanted_llama.c

@@ -1,0 +1,7 @@
+0: challenge:p2.mickey_mouse_standard_bearer.a->p1.luisa_madrigal_magically_strong_one.c
+1: challenge:p2.mickey_mouse_standard_bearer.c->p1.luisa_madrigal_magically_strong_one.c
+2: ink:p2.mr._arrow_legacy's_first_mate.a
+3: ink:p2.stitch_carefree_surfer.c
+4: end
+5: quest:p2.mickey_mouse_standard_bearer.a
+6: quest:p2.mickey_mouse_standard_bearer.c

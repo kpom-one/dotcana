@@ -1,0 +1,10 @@
+0: challenge:p2.mulan_free_spirit.c->p1.heathcliff_stoic_butler.a
+1: challenge:p2.mulan_free_spirit.c->p1.the_white_rose_jewel_of_the_garden.b
+2: challenge:p2.simba_protective_cub.c->p1.heathcliff_stoic_butler.a
+3: challenge:p2.simba_protective_cub.c->p1.the_white_rose_jewel_of_the_garden.b
+4: ink:p2.genie_satisfied_dragon.d
+5: ink:p2.stitch_carefree_surfer.b
+6: end
+7: play:p2.genie_satisfied_dragon.d
+8: quest:p2.mulan_free_spirit.c
+9: quest:p2.simba_protective_cub.c

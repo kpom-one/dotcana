@@ -1,0 +1,25 @@
+# turn: 0
+# current_player: p1
+# lore: p1=0, p2=0
+# action: initial
+
+add node p1.aladdin_prince_ali.c card_id=69 damage=0 exerted=0 label=aladdin_prince_ali type=Card zone=hand
+add node p1.cogsworth_illuminary_watchman.a card_id=993 damage=0 exerted=0 label=cogsworth_illuminary_watchman type=Card zone=hand
+add node p1.lena_sabrewing_rebellious_teenager.a card_id=479 damage=0 exerted=0 label=lena_sabrewing_rebellious_teenager type=Card zone=hand
+add node p1.luisa_madrigal_magically_strong_one.c card_id=738 damage=0 exerted=0 label=luisa_madrigal_magically_strong_one type=Card zone=hand
+add node p1.pinocchio_star_attraction.d card_id=272 damage=0 exerted=0 label=pinocchio_star_attraction type=Card zone=hand
+add node p1.tinker_bell_fast_flier.c card_id=1242 damage=0 exerted=0 label=tinker_bell_fast_flier type=Card zone=hand
+add node p1.winnie_the_pooh_hunny_wizard.d card_id=275 damage=0 exerted=0 label=winnie_the_pooh_hunny_wizard type=Card zone=hand
+add node p2.aladdin_cornered_swordsman.b card_id=171 damage=0 exerted=0 label=aladdin_cornered_swordsman type=Card zone=hand
+add node p2.chien_po_imperial_soldier.a card_id=869 damage=0 exerted=0 label=chien_po_imperial_soldier type=Card zone=hand
+add node p2.dumptruck_karnage's_second_mate.a card_id=1849 damage=0 exerted=0 label=dumptruck_karnage's_second_mate type=Card zone=hand
+add node p2.genie_satisfied_dragon.d card_id=1853 damage=0 exerted=0 label=genie_satisfied_dragon type=Card zone=hand
+add node p2.jafar_royal_vizier.c card_id=400 damage=0 exerted=0 label=jafar_royal_vizier type=Card zone=hand
+add node p2.mulan_free_spirit.c card_id=231 damage=0 exerted=0 label=mulan_free_spirit type=Card zone=hand
+add node p2.stitch_carefree_surfer.c card_id=21 damage=0 exerted=0 label=stitch_carefree_surfer type=Card zone=hand
+add edge p1.aladdin_prince_ali.c -> p1 CAN_INK action_id=0 action_type=CAN_INK description=ink:p1.aladdin_prince_ali.c
+add edge p1.cogsworth_illuminary_watchman.a -> p1 CAN_INK action_id=1 action_type=CAN_INK description=ink:p1.cogsworth_illuminary_watchman.a
+add edge p1.lena_sabrewing_rebellious_teenager.a -> p1 CAN_INK action_id=2 action_type=CAN_INK description=ink:p1.lena_sabrewing_rebellious_teenager.a
+add edge p1.tinker_bell_fast_flier.c -> p1 CAN_INK action_id=3 action_type=CAN_INK description=ink:p1.tinker_bell_fast_flier.c
+add edge p1.winnie_the_pooh_hunny_wizard.d -> p1 CAN_INK action_id=4 action_type=CAN_INK description=ink:p1.winnie_the_pooh_hunny_wizard.d
+set edge p1 -> game CAN_PASS action_id=5

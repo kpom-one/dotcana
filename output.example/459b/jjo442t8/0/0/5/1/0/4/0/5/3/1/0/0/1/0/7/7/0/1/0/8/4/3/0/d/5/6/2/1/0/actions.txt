@@ -1,0 +1,17 @@
+0: challenge:p1.fred_mascot_by_day.b->p2.dumptruck_karnage's_second_mate.d
+1: challenge:p1.fred_mascot_by_day.b->p2.jafar_royal_vizier.c
+2: challenge:p1.fred_mascot_by_day.b->p2.simba_protective_cub.a
+3: challenge:p1.pinocchio_star_attraction.b->p2.dumptruck_karnage's_second_mate.d
+4: challenge:p1.pinocchio_star_attraction.b->p2.jafar_royal_vizier.c
+5: challenge:p1.pinocchio_star_attraction.b->p2.simba_protective_cub.a
+6: ink:p1.maleficent_sorceress.b
+7: ink:p1.maleficent_sorceress.c
+8: ink:p1.tinker_bell_fast_flier.d
+9: end
+a: play:p1.luisa_madrigal_magically_strong_one.a
+b: play:p1.luisa_madrigal_magically_strong_one.d
+c: play:p1.maleficent_sorceress.b
+d: play:p1.maleficent_sorceress.c
+e: play:p1.tinker_bell_fast_flier.d
+f: quest:p1.fred_mascot_by_day.b
+g: quest:p1.pinocchio_star_attraction.b

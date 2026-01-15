@@ -1,0 +1,12 @@
+0: ink:p2.arges_the_cyclops.b
+1: ink:p2.arges_the_cyclops.c
+2: ink:p2.prince_naveen_penniless_royal.a
+3: ink:p2.robin_hood_beloved_outlaw.d
+4: ink:p2.simba_protective_cub.d
+5: ink:p2.stitch_carefree_surfer.b
+6: end
+7: play:p2.arges_the_cyclops.b
+8: play:p2.arges_the_cyclops.c
+9: play:p2.robin_hood_beloved_outlaw.d
+a: play:p2.simba_protective_cub.d
+b: quest:p2.prince_eric_dashing_and_brave.a

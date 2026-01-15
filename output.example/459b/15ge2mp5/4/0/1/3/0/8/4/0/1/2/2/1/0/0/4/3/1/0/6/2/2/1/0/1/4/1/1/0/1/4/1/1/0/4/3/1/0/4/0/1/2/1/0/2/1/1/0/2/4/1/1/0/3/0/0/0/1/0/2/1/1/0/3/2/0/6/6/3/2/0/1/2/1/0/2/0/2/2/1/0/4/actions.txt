@@ -1,0 +1,6 @@
+0: challenge:p2.stitch_new_dog.b->p1.cogsworth_illuminary_watchman.a
+1: challenge:p2.stitch_new_dog.b->p1.cogsworth_illuminary_watchman.c
+2: challenge:p2.stitch_new_dog.b->p1.luisa_madrigal_magically_strong_one.c
+3: challenge:p2.stitch_new_dog.b->p1.tor_florist.a
+4: end
+5: quest:p2.stitch_new_dog.b

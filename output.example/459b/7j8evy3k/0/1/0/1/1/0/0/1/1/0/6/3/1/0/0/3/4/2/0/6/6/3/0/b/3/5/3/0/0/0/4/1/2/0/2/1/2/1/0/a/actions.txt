@@ -1,0 +1,10 @@
+0: challenge:p2.genie_satisfied_dragon.b->p1.chip_the_teacup_gentle_soul.d
+1: challenge:p2.genie_satisfied_dragon.b->p1.pinocchio_star_attraction.d
+2: challenge:p2.genie_satisfied_dragon.b->p1.tinker_bell_fast_flier.c
+3: ink:p2.aladdin_cornered_swordsman.b
+4: ink:p2.mickey_mouse_standard_bearer.d
+5: ink:p2.mulan_free_spirit.c
+6: end
+7: play:p2.aladdin_cornered_swordsman.b
+8: play:p2.mickey_mouse_standard_bearer.d
+9: quest:p2.genie_satisfied_dragon.b

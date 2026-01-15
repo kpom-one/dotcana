@@ -1,0 +1,12 @@
+0: challenge:p2.genie_satisfied_dragon.d->p1.tinker_bell_fast_flier.c
+1: ink:p2.mickey_mouse_standard_bearer.a
+2: ink:p2.mickey_mouse_standard_bearer.c
+3: ink:p2.mickey_mouse_standard_bearer.d
+4: ink:p2.mulan_free_spirit.c
+5: ink:p2.stitch_carefree_surfer.c
+6: end
+7: play:p2.mickey_mouse_standard_bearer.a
+8: play:p2.mickey_mouse_standard_bearer.c
+9: play:p2.mickey_mouse_standard_bearer.d
+a: play:p2.mulan_free_spirit.c
+b: quest:p2.genie_satisfied_dragon.d

@@ -1,0 +1,16 @@
+# turn: 8
+# current_player: p1
+# lore: p1=0, p2=5
+# action: ink:p1.tinker_bell_fast_flier.d
+
+set node p1 ink_available=5 ink_drops=0 ink_total=5
+set node p1.tinker_bell_fast_flier.d zone=ink
+add edge p1.winnie_the_pooh_hunny_wizard.a -> p1 CAN_PLAY action_id=9 action_type=CAN_PLAY description=play:p1.winnie_the_pooh_hunny_wizard.a
+remove edge p1.tinker_bell_fast_flier.d -> p1 CAN_INK
+remove edge p1.tinker_bell_fast_flier.d -> p1 CAN_PLAY
+remove edge p1.winnie_the_pooh_hunny_wizard.a -> p1 CAN_INK
+set edge p1 -> game CAN_PASS action_id=6
+set edge p1.fred_mascot_by_day.b -> p1 CAN_QUEST action_id=a
+set edge p1.luisa_madrigal_magically_strong_one.a -> p1 CAN_PLAY action_id=7
+set edge p1.luisa_madrigal_magically_strong_one.d -> p1 CAN_PLAY action_id=8
+set edge p1.pinocchio_star_attraction.b -> p1 CAN_QUEST action_id=b

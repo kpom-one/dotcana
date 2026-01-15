@@ -1,0 +1,5 @@
+0: challenge:p1.luisa_madrigal_magically_strong_one.c->p2.dumptruck_karnage's_second_mate.d
+1: ink:p1.cogsworth_illuminary_watchman.a
+2: end
+3: play:p1.cogsworth_illuminary_watchman.a
+4: quest:p1.luisa_madrigal_magically_strong_one.c

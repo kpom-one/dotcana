@@ -31,19 +31,11 @@ output/b013/b123456.0123456.ab/0/1/0/6
 - **`0/1/0/6`** - Sequence of moves taken
 
 Each directory contains:
-- **`game.dot`** - Complete game state at this point
-- **`path.txt`** - History: how you got here
-- **`actions.txt`** - Options: what you can do next
+- **`game.dot`** - Complete game state as a graph
+- **`actions.txt`** - Available moves from here
+- **`diff.txt`** - What changed from the parent state
 
 ### Reading the Files
-
-**path.txt** shows the game history:
-```
-0: ink:p1.jasmine_resourceful_infiltrator.a
-1: play:p1.mulan_disguised_soldier.a
-0: end
-6: ink:p2.elsa_spirit_of_winter.c
-```
 
 **actions.txt** shows your options:
 ```
@@ -76,7 +68,7 @@ just clear
 - ✅ Deterministic shuffle with reproducible seeds
 - ✅ Lazy state computation (only compute paths you explore)
 - ✅ Sequential action IDs (0, 1, 2...) - no collisions
-- ✅ Navigation files (path.txt, actions.txt)
+- ✅ Navigation files (actions.txt, diff.txt)
 - ✅ In-memory API for fast batch operations (GameSession)
 - ✅ Recursive path building (`just play long/path/to/state` works)
 
@@ -102,8 +94,8 @@ just shuffle b013 "b123456.0123456.ab"
 # Replay a sequence of moves
 just play output/b013/b123456.0123456.ab/0/1/0/1/1/0/6
 
-# See where you ended up
-cat output/b013/b123456.0123456.ab/0/1/0/1/1/0/6/path.txt
+# See what changed
+cat output/b013/b123456.0123456.ab/0/1/0/1/1/0/6/diff.txt
 ```
 
 The same seed + same moves = same game state. Perfect for playtesting, bug reports, or AI training data.
@@ -112,7 +104,7 @@ The same seed + same moves = same game state. Perfect for playtesting, bug repor
 
 ## [Advanced] How It Works
 
-**Game state as a graph**: Nodes are cards/players/zones. Edges are relationships (card IN hand, player's TURN).
+**Game state as a graph**: Nodes are cards, players, and game metadata. Edges are relationships (ownership, turn order, legal actions).
 
 **Filesystem as game tree**: Each state is a directory. Actions are subdirectories. The tree structure mirrors possible game paths.
 
@@ -120,6 +112,6 @@ The same seed + same moves = same game state. Perfect for playtesting, bug repor
 
 **Sequential action IDs**: Actions sorted deterministically, numbered 0, 1, 2... No hash collisions, easy indexing.
 
-**Navigation files**: Human-readable summaries (path.txt, actions.txt) alongside machine-readable graph (game.dot).
+**Navigation files**: Human-readable summaries (actions.txt, diff.txt) alongside machine-readable graph (game.dot).
 
 For deep technical details (graph schema, state representation, AI/ML use cases) → see [ARCHITECTURE.md](ARCHITECTURE.md)

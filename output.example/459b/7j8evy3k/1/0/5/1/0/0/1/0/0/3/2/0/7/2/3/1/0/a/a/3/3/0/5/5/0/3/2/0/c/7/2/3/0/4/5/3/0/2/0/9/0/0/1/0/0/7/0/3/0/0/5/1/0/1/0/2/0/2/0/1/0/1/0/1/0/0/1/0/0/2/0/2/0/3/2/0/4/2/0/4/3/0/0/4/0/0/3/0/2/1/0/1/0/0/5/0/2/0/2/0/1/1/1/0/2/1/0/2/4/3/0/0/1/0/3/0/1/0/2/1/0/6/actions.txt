@@ -1,0 +1,5 @@
+0: challenge:p1.aladdin_prince_ali.b->p2.dumptruck_karnage's_second_mate.d
+1: ink:p1.cauldron_born_mindless_horde.a
+2: end
+3: play:p1.cauldron_born_mindless_horde.a
+4: quest:p1.aladdin_prince_ali.b

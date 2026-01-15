@@ -1,0 +1,5 @@
+0: challenge:p1.tor_florist.c->p2.mickey_mouse_standard_bearer.c
+1: ink:p1.aladdin_prince_ali.b
+2: end
+3: play:p1.aladdin_prince_ali.b
+4: quest:p1.tor_florist.c

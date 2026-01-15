@@ -1,0 +1,4 @@
+0: challenge:p2.mickey_mouse_standard_bearer.a->p1.chip_the_teacup_gentle_soul.d
+1: challenge:p2.mickey_mouse_standard_bearer.a->p1.lena_sabrewing_rebellious_teenager.a
+2: end
+3: quest:p2.mickey_mouse_standard_bearer.a

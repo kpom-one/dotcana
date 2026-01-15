@@ -1,0 +1,10 @@
+0: challenge:p1.cogsworth_illuminary_watchman.b->p2.stitch_new_dog.d
+1: challenge:p1.kuzco_wanted_llama.c->p2.stitch_new_dog.d
+2: ink:p1.cauldron_born_mindless_horde.b
+3: ink:p1.the_white_rose_jewel_of_the_garden.a
+4: ink:p1.the_white_rose_jewel_of_the_garden.b
+5: ink:p1.the_white_rose_jewel_of_the_garden.c
+6: ink:p1.tinker_bell_fast_flier.a
+7: end
+8: quest:p1.cogsworth_illuminary_watchman.b
+9: quest:p1.kuzco_wanted_llama.c

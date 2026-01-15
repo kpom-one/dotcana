@@ -1,0 +1,8 @@
+0: challenge:p2.simba_protective_cub.d->p1.tinker_bell_fast_flier.a
+1: ink:p2.genie_satisfied_dragon.d
+2: ink:p2.prince_naveen_penniless_royal.a
+3: ink:p2.stitch_carefree_surfer.b
+4: end
+5: play:p2.genie_satisfied_dragon.d
+6: play:p2.prince_naveen_penniless_royal.a
+7: quest:p2.simba_protective_cub.d

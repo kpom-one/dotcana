@@ -1,0 +1,11 @@
+0: challenge:p1.cauldron_born_mindless_horde.c->p2.dumptruck_karnage's_second_mate.b
+1: challenge:p1.cauldron_born_mindless_horde.c->p2.jafar_royal_vizier.c
+2: challenge:p1.cauldron_born_mindless_horde.c->p2.stitch_carefree_surfer.a
+3: challenge:p1.maleficent_sorceress.c->p2.dumptruck_karnage's_second_mate.b
+4: challenge:p1.maleficent_sorceress.c->p2.jafar_royal_vizier.c
+5: challenge:p1.maleficent_sorceress.c->p2.stitch_carefree_surfer.a
+6: ink:p1.fred_mascot_by_day.d
+7: end
+8: play:p1.fred_mascot_by_day.d
+9: quest:p1.cauldron_born_mindless_horde.c
+a: quest:p1.maleficent_sorceress.c

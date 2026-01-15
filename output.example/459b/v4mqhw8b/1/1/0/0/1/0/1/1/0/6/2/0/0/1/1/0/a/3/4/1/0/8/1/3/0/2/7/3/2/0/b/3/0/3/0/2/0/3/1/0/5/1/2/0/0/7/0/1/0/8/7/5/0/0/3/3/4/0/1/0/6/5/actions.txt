@@ -1,0 +1,4 @@
+0: challenge:p1.tinker_bell_fast_flier.d->p2.mulan_free_spirit.c
+1: challenge:p1.tinker_bell_fast_flier.d->p2.prince_naveen_penniless_royal.a
+2: end
+3: quest:p1.tinker_bell_fast_flier.d

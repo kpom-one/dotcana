@@ -1,0 +1,10 @@
+0: challenge:p1.the_white_rose_jewel_of_the_garden.c->p2.arges_the_cyclops.c
+1: challenge:p1.the_white_rose_jewel_of_the_garden.c->p2.simba_protective_cub.d
+2: ink:p1.cauldron_born_mindless_horde.b
+3: ink:p1.cauldron_born_mindless_horde.c
+4: ink:p1.heathcliff_stoic_butler.a
+5: ink:p1.tinker_bell_fast_flier.a
+6: end
+7: play:p1.heathcliff_stoic_butler.a
+8: play:p1.tinker_bell_fast_flier.a
+9: quest:p1.the_white_rose_jewel_of_the_garden.c

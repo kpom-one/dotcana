@@ -1,0 +1,5 @@
+0: challenge:p2.prince_naveen_penniless_royal.a->p1.aladdin_prince_ali.a
+1: ink:p2.simba_protective_cub.b
+2: end
+3: play:p2.simba_protective_cub.b
+4: quest:p2.prince_naveen_penniless_royal.a

@@ -1,0 +1,8 @@
+0: challenge:p2.mr._arrow_legacy's_first_mate.a->p1.pinocchio_star_attraction.d
+1: challenge:p2.mr._arrow_legacy's_first_mate.a->p1.the_white_rose_jewel_of_the_garden.a
+2: challenge:p2.mulan_free_spirit.c->p1.pinocchio_star_attraction.d
+3: challenge:p2.mulan_free_spirit.c->p1.the_white_rose_jewel_of_the_garden.a
+4: ink:p2.stitch_carefree_surfer.a
+5: end
+6: quest:p2.mr._arrow_legacy's_first_mate.a
+7: quest:p2.mulan_free_spirit.c

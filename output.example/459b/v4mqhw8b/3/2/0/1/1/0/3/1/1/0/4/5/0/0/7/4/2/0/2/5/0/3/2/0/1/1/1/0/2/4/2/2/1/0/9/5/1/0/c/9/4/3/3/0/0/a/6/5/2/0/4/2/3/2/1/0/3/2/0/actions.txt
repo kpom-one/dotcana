@@ -1,0 +1,9 @@
+0: challenge:p2.chien_po_imperial_soldier.d->p1.tinker_bell_fast_flier.d
+1: challenge:p2.genie_satisfied_dragon.c->p1.tinker_bell_fast_flier.d
+2: challenge:p2.mulan_free_spirit.c->p1.tinker_bell_fast_flier.d
+3: ink:p2.prince_eric_dashing_and_brave.b
+4: end
+5: play:p2.prince_eric_dashing_and_brave.b
+6: quest:p2.chien_po_imperial_soldier.d
+7: quest:p2.genie_satisfied_dragon.c
+8: quest:p2.mulan_free_spirit.c

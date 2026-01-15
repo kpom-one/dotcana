@@ -1,0 +1,15 @@
+0: challenge:p2.prince_eric_dashing_and_brave.b->p1.cauldron_born_mindless_horde.b
+1: challenge:p2.prince_eric_dashing_and_brave.b->p1.lena_sabrewing_rebellious_teenager.a
+2: challenge:p2.prince_eric_dashing_and_brave.b->p1.tinker_bell_fast_flier.d
+3: challenge:p2.prince_naveen_penniless_royal.a->p1.cauldron_born_mindless_horde.b
+4: challenge:p2.prince_naveen_penniless_royal.a->p1.lena_sabrewing_rebellious_teenager.a
+5: challenge:p2.prince_naveen_penniless_royal.a->p1.tinker_bell_fast_flier.d
+6: challenge:p2.stitch_new_dog.c->p1.cauldron_born_mindless_horde.b
+7: challenge:p2.stitch_new_dog.c->p1.lena_sabrewing_rebellious_teenager.a
+8: challenge:p2.stitch_new_dog.c->p1.tinker_bell_fast_flier.d
+9: ink:p2.robin_hood_beloved_outlaw.b
+a: end
+b: play:p2.robin_hood_beloved_outlaw.b
+c: quest:p2.prince_eric_dashing_and_brave.b
+d: quest:p2.prince_naveen_penniless_royal.a
+e: quest:p2.stitch_new_dog.c

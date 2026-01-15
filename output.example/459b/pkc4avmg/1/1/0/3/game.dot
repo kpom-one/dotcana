@@ -1,0 +1,36 @@
+digraph "lorcana" {
+game [type="Game", turn=1];
+p1 [type="Player", lore="0", ink_drops=0, ink_total=1, ink_available=0];
+p2 [type="Player", lore="0", ink_drops=0, ink_total=1, ink_available=1];
+"step.p1.ready" [type="Step", player="p1", step="ready"];
+"step.p1.set" [type="Step", player="p1", step="set"];
+"step.p1.draw" [type="Step", player="p1", step="draw"];
+"step.p1.main" [type="Step", player="p1", step="main"];
+"step.p1.end" [type="Step", player="p1", step="end"];
+"step.p2.ready" [type="Step", player="p2", step="ready"];
+"step.p2.set" [type="Step", player="p2", step="set"];
+"step.p2.draw" [type="Step", player="p2", step="draw"];
+"step.p2.main" [type="Step", player="p2", step="main"];
+"step.p2.end" [type="Step", player="p2", step="end"];
+"p1.cogsworth_illuminary_watchman.a" [type=Card, card_id=993, exerted=0, damage=0, label="cogsworth_illuminary_watchman", zone=hand];
+"p1.aladdin_prince_ali.a" [type=Card, card_id=69, exerted=0, damage=0, label="aladdin_prince_ali", zone=hand];
+"p1.maleficent_sorceress.d" [type=Card, card_id=49, exerted=0, damage=0, label="maleficent_sorceress", zone=hand];
+"p1.chip_the_teacup_gentle_soul.c" [type=Card, card_id=253, exerted=0, damage=0, label="chip_the_teacup_gentle_soul", zone=play, entered_play=0];
+"p1.kuzco_wanted_llama.a" [type=Card, card_id=261, exerted=0, damage=0, label="kuzco_wanted_llama", zone=hand];
+"p1.the_white_rose_jewel_of_the_garden.a" [type=Card, card_id=1239, exerted=0, damage=0, label="the_white_rose_jewel_of_the_garden", zone=hand];
+"p1.chip_the_teacup_gentle_soul.a" [type=Card, card_id=253, exerted=0, damage=0, label="chip_the_teacup_gentle_soul", zone=ink];
+"p2.stitch_new_dog.b" [type=Card, card_id=22, exerted=0, damage=0, label="stitch_new_dog", zone=hand];
+"p2.mickey_mouse_standard_bearer.c" [type=Card, card_id=879, exerted=0, damage=0, label="mickey_mouse_standard_bearer", zone=hand];
+"p2.jafar_royal_vizier.c" [type=Card, card_id=400, exerted=0, damage=0, label="jafar_royal_vizier", zone=hand];
+"p2.robin_hood_beloved_outlaw.b" [type=Card, card_id=625, exerted=0, damage=0, label="robin_hood_beloved_outlaw", zone=ink];
+"p2.stitch_carefree_surfer.a" [type=Card, card_id=21, exerted=0, damage=0, label="stitch_carefree_surfer", zone=hand];
+"p2.dumptruck_karnage's_second_mate.b" [type=Card, card_id=1849, exerted=0, damage=0, label="dumptruck_karnage's_second_mate", zone=hand];
+"p2.robin_hood_beloved_outlaw.d" [type=Card, card_id=625, exerted=0, damage=0, label="robin_hood_beloved_outlaw", zone=hand];
+"p2.mickey_mouse_standard_bearer.a" [type=Card, card_id=879, exerted=0, damage=0, label="mickey_mouse_standard_bearer", zone=hand];
+game -> p2 [key=0, label="CURRENT_TURN"];
+game -> "step.p2.main" [key=0, label="CURRENT_STEP"];
+p2 -> game [key=0, action_type="CAN_PASS", action_id=0, description=end];
+"p2.stitch_new_dog.b" -> p2 [key=0, action_type="CAN_PLAY", action_id=3, description="play:p2.stitch_new_dog.b"];
+"p2.dumptruck_karnage's_second_mate.b" -> p2 [key=0, action_type="CAN_PLAY", action_id=1, description="play:p2.dumptruck_karnage's_second_mate.b"];
+"p2.robin_hood_beloved_outlaw.d" -> p2 [key=0, action_type="CAN_PLAY", action_id=2, description="play:p2.robin_hood_beloved_outlaw.d"];
+}

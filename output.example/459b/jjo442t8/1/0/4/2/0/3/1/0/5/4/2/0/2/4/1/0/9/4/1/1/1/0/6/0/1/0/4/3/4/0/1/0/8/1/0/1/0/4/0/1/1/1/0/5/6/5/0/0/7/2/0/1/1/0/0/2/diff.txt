@@ -1,0 +1,10 @@
+# turn: 12
+# current_player: p1
+# lore: p1=5, p2=10
+# action: play:p1.heathcliff_stoic_butler.d
+
+set node p1 ink_available=2
+set node p1.heathcliff_stoic_butler.d entered_play=12 zone=play
+remove edge p1.heathcliff_stoic_butler.d -> p1 CAN_INK
+remove edge p1.heathcliff_stoic_butler.d -> p1 CAN_PLAY
+set edge p1 -> game CAN_PASS action_id=0

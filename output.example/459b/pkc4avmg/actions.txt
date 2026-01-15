@@ -1,0 +1,8 @@
+0: ink:p1.aladdin_prince_ali.a
+1: ink:p1.chip_the_teacup_gentle_soul.a
+2: ink:p1.chip_the_teacup_gentle_soul.c
+3: ink:p1.cogsworth_illuminary_watchman.a
+4: ink:p1.kuzco_wanted_llama.a
+5: ink:p1.maleficent_sorceress.d
+6: ink:p1.the_white_rose_jewel_of_the_garden.a
+7: end

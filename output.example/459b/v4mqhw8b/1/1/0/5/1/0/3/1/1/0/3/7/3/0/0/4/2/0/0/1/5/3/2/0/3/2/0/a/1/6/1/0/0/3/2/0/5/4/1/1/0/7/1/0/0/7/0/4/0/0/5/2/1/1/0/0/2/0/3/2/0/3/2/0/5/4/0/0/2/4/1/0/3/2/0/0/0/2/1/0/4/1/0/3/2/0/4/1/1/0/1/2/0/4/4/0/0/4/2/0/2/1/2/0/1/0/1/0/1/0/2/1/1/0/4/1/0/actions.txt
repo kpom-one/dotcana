@@ -1,0 +1,9 @@
+0: challenge:p2.prince_naveen_penniless_royal.c->p1.pinocchio_star_attraction.c
+1: challenge:p2.prince_naveen_penniless_royal.d->p1.pinocchio_star_attraction.c
+2: challenge:p2.simba_protective_cub.b->p1.pinocchio_star_attraction.c
+3: ink:p2.aladdin_cornered_swordsman.b
+4: end
+5: play:p2.aladdin_cornered_swordsman.b
+6: quest:p2.prince_naveen_penniless_royal.c
+7: quest:p2.prince_naveen_penniless_royal.d
+8: quest:p2.simba_protective_cub.b

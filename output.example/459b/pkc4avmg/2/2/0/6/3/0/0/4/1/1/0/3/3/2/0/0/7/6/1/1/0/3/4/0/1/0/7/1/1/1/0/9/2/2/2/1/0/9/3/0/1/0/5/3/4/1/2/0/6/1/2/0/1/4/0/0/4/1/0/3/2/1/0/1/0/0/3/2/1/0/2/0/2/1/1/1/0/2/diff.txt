@@ -1,0 +1,14 @@
+# turn: 18
+# current_player: p1
+# lore: p1=7, p2=14
+# action: challenge:p1.maleficent_sorceress.c->p2.prince_naveen_penniless_royal.b
+
+set node p1.maleficent_sorceress.c damage=4 exerted=1 zone=discard
+set node p2.prince_naveen_penniless_royal.b damage=2
+remove edge p1.maleficent_sorceress.c -> p1 CAN_QUEST
+remove edge p1.maleficent_sorceress.c -> p2.mickey_mouse_standard_bearer.a CAN_CHALLENGE
+remove edge p1.maleficent_sorceress.c -> p2.mulan_free_spirit.b CAN_CHALLENGE
+remove edge p1.maleficent_sorceress.c -> p2.prince_naveen_penniless_royal.b CAN_CHALLENGE
+set edge p1 -> game CAN_PASS action_id=1
+set edge p1.fred_mascot_by_day.d -> p1 CAN_INK action_id=0
+set edge p1.fred_mascot_by_day.d -> p1 CAN_PLAY action_id=2

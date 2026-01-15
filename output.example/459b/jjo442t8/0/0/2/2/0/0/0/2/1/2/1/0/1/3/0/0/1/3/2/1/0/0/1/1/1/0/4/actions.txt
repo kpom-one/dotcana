@@ -1,0 +1,9 @@
+0: challenge:p2.mulan_free_spirit.a->p1.tinker_bell_fast_flier.b
+1: challenge:p2.robin_hood_beloved_outlaw.b->p1.tinker_bell_fast_flier.b
+2: challenge:p2.robin_hood_beloved_outlaw.d->p1.tinker_bell_fast_flier.b
+3: end
+4: play:p2.prince_naveen_penniless_royal.a
+5: play:p2.simba_protective_cub.a
+6: quest:p2.mulan_free_spirit.a
+7: quest:p2.robin_hood_beloved_outlaw.b
+8: quest:p2.robin_hood_beloved_outlaw.d

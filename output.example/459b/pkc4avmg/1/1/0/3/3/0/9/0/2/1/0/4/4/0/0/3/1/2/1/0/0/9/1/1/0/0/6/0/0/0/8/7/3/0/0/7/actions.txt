@@ -1,0 +1,5 @@
+0: ink:p1.fred_mascot_by_day.a
+1: ink:p1.maleficent_sorceress.d
+2: end
+3: play:p1.fred_mascot_by_day.a
+4: play:p1.maleficent_sorceress.d

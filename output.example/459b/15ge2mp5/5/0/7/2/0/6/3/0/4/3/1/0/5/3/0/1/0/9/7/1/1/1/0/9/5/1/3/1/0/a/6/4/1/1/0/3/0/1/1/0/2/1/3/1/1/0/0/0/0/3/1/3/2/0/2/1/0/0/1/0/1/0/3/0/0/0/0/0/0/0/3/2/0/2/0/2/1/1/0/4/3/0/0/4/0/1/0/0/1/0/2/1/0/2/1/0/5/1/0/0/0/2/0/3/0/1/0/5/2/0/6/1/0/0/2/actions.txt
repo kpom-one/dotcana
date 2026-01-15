@@ -1,0 +1,4 @@
+0: challenge:p2.simba_protective_cub.c->p1.tor_florist.c
+1: challenge:p2.simba_protective_cub.c->p1.winnie_the_pooh_hunny_wizard.a
+2: end
+3: quest:p2.simba_protective_cub.c

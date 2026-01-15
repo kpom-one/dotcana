@@ -1,0 +1,5 @@
+0: challenge:p2.chien_po_imperial_soldier.b->p1.luisa_madrigal_magically_strong_one.b
+1: ink:p2.simba_protective_cub.d
+2: end
+3: play:p2.simba_protective_cub.d
+4: quest:p2.chien_po_imperial_soldier.b

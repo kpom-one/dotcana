@@ -1,0 +1,5 @@
+0: challenge:p2.jafar_royal_vizier.c->p1.cogsworth_illuminary_watchman.a
+1: challenge:p2.jafar_royal_vizier.c->p1.pinocchio_star_attraction.d
+2: end
+3: quest:p2.dumptruck_karnage's_second_mate.a
+4: quest:p2.jafar_royal_vizier.c

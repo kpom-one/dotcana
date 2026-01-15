@@ -1,0 +1,7 @@
+0: challenge:p2.simba_protective_cub.c->p1.fred_mascot_by_day.c
+1: challenge:p2.stitch_carefree_surfer.c->p1.fred_mascot_by_day.c
+2: ink:p2.arges_the_cyclops.d
+3: end
+4: play:p2.arges_the_cyclops.d
+5: quest:p2.simba_protective_cub.c
+6: quest:p2.stitch_carefree_surfer.c

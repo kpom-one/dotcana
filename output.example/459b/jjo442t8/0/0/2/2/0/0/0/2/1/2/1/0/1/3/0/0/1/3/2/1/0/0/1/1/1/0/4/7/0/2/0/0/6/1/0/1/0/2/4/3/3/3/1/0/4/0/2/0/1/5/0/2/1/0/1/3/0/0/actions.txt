@@ -1,0 +1,8 @@
+0: challenge:p2.chien_po_imperial_soldier.b->p1.winnie_the_pooh_hunny_wizard.a
+1: challenge:p2.robin_hood_beloved_outlaw.d->p1.winnie_the_pooh_hunny_wizard.a
+2: ink:p2.mulan_free_spirit.c
+3: ink:p2.stitch_carefree_surfer.b
+4: end
+5: play:p2.mulan_free_spirit.c
+6: quest:p2.chien_po_imperial_soldier.b
+7: quest:p2.robin_hood_beloved_outlaw.d

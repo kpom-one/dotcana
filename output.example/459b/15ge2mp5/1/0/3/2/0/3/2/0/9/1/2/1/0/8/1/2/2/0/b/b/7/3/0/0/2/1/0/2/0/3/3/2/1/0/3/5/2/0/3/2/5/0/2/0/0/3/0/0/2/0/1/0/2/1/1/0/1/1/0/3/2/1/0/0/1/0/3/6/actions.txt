@@ -1,0 +1,5 @@
+0: challenge:p1.aladdin_prince_ali.a->p2.dumptruck_karnage's_second_mate.d
+1: challenge:p1.cogsworth_illuminary_watchman.c->p2.dumptruck_karnage's_second_mate.d
+2: end
+3: quest:p1.aladdin_prince_ali.a
+4: quest:p1.cogsworth_illuminary_watchman.c

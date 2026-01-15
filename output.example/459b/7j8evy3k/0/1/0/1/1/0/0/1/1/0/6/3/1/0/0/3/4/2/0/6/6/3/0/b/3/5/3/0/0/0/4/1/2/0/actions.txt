@@ -1,0 +1,7 @@
+0: ink:p1.heathcliff_stoic_butler.d
+1: end
+2: play:p1.heathcliff_stoic_butler.d
+3: play:p1.luisa_madrigal_magically_strong_one.c
+4: quest:p1.chip_the_teacup_gentle_soul.d
+5: quest:p1.pinocchio_star_attraction.d
+6: quest:p1.tinker_bell_fast_flier.c

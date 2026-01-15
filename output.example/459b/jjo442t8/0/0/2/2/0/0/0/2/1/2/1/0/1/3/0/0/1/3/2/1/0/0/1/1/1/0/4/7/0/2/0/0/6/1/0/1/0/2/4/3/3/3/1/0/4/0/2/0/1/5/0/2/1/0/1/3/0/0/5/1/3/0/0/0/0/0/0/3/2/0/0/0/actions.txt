@@ -1,0 +1,5 @@
+0: ink:p2.simba_protective_cub.b
+1: end
+2: play:p2.simba_protective_cub.b
+3: quest:p2.mulan_free_spirit.c
+4: quest:p2.stitch_carefree_surfer.c

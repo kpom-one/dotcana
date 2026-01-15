@@ -1,0 +1,12 @@
+# turn: 22
+# current_player: p1
+# lore: p1=7, p2=7
+# action: ink:p1.winnie_the_pooh_hunny_wizard.a
+
+set node p1 ink_available=8 ink_drops=0 ink_total=8
+set node p1.winnie_the_pooh_hunny_wizard.a zone=ink
+remove edge p1.winnie_the_pooh_hunny_wizard.a -> p1 CAN_INK
+remove edge p1.winnie_the_pooh_hunny_wizard.a -> p1 CAN_PLAY
+set edge p1 -> game CAN_PASS action_id=0
+set edge p1.luisa_madrigal_magically_strong_one.a -> p1 CAN_QUEST action_id=1
+set edge p1.tinker_bell_fast_flier.b -> p1 CAN_QUEST action_id=2

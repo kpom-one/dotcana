@@ -1,0 +1,8 @@
+0: challenge:p2.stitch_new_dog.d->p1.cogsworth_illuminary_watchman.b
+1: end
+2: play:p2.arges_the_cyclops.b
+3: play:p2.arges_the_cyclops.c
+4: play:p2.prince_eric_dashing_and_brave.a
+5: play:p2.robin_hood_beloved_outlaw.d
+6: play:p2.simba_protective_cub.d
+7: quest:p2.stitch_new_dog.d

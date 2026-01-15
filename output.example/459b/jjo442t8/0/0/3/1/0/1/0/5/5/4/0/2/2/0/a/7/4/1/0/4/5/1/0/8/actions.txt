@@ -1,0 +1,10 @@
+0: challenge:p2.jafar_royal_vizier.c->p1.tinker_bell_fast_flier.b
+1: challenge:p2.simba_protective_cub.a->p1.tinker_bell_fast_flier.b
+2: ink:p2.chien_po_imperial_soldier.a
+3: ink:p2.chien_po_imperial_soldier.b
+4: ink:p2.jafar_royal_vizier.d
+5: ink:p2.mulan_free_spirit.a
+6: end
+7: quest:p2.dumptruck_karnage's_second_mate.d
+8: quest:p2.jafar_royal_vizier.c
+9: quest:p2.simba_protective_cub.a

@@ -1,0 +1,7 @@
+0: challenge:p2.robin_hood_beloved_outlaw.d->p1.kuzco_wanted_llama.c
+1: ink:p2.chien_po_imperial_soldier.d
+2: ink:p2.mulan_free_spirit.b
+3: ink:p2.prince_naveen_penniless_royal.a
+4: ink:p2.simba_protective_cub.d
+5: end
+6: quest:p2.robin_hood_beloved_outlaw.d

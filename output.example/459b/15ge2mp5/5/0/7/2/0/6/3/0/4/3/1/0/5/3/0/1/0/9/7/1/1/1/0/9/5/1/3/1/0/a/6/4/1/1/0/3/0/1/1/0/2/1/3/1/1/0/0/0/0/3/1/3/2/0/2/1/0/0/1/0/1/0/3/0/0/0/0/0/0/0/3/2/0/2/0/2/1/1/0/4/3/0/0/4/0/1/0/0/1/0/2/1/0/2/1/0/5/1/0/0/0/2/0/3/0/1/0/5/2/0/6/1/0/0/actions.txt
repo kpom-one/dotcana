@@ -1,0 +1,6 @@
+0: challenge:p2.simba_protective_cub.c->p1.tor_florist.c
+1: challenge:p2.simba_protective_cub.c->p1.winnie_the_pooh_hunny_wizard.a
+2: ink:p2.stitch_new_dog.d
+3: end
+4: play:p2.stitch_new_dog.d
+5: quest:p2.simba_protective_cub.c

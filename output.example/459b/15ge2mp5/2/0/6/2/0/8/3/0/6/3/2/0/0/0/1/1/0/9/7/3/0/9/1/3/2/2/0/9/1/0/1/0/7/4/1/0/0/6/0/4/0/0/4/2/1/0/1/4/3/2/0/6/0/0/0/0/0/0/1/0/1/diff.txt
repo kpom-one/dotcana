@@ -1,0 +1,8 @@
+# turn: 14
+# current_player: p1
+# lore: p1=5, p2=5
+# action: play:p1.luisa_madrigal_magically_strong_one.c
+
+set node p1 ink_available=2
+set node p1.luisa_madrigal_magically_strong_one.c entered_play=14 zone=play
+remove edge p1.luisa_madrigal_magically_strong_one.c -> p1 CAN_PLAY

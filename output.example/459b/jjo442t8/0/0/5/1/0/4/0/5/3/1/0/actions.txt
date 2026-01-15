@@ -1,0 +1,7 @@
+0: ink:p1.cauldron_born_mindless_horde.c
+1: ink:p1.fred_mascot_by_day.b
+2: ink:p1.maleficent_sorceress.b
+3: ink:p1.maleficent_sorceress.c
+4: ink:p1.tinker_bell_fast_flier.b
+5: end
+6: play:p1.fred_mascot_by_day.b

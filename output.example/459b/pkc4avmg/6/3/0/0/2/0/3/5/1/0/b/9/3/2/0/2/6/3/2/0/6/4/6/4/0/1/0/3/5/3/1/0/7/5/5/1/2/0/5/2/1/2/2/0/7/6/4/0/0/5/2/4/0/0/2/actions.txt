@@ -1,0 +1,4 @@
+0: challenge:p2.stitch_new_dog.a->p1.chip_the_teacup_gentle_soul.c
+1: challenge:p2.stitch_new_dog.a->p1.kuzco_wanted_llama.a
+2: end
+3: quest:p2.stitch_new_dog.a

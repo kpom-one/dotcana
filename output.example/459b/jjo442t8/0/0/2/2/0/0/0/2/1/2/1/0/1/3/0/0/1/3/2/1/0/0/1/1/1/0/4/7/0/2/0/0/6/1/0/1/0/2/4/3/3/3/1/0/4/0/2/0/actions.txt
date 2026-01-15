@@ -1,0 +1,12 @@
+0: challenge:p2.chien_po_imperial_soldier.b->p1.luisa_madrigal_magically_strong_one.a
+1: challenge:p2.prince_naveen_penniless_royal.a->p1.luisa_madrigal_magically_strong_one.a
+2: challenge:p2.robin_hood_beloved_outlaw.b->p1.luisa_madrigal_magically_strong_one.a
+3: challenge:p2.robin_hood_beloved_outlaw.d->p1.luisa_madrigal_magically_strong_one.a
+4: ink:p2.mickey_mouse_standard_bearer.a
+5: ink:p2.stitch_carefree_surfer.b
+6: end
+7: play:p2.mickey_mouse_standard_bearer.a
+8: quest:p2.chien_po_imperial_soldier.b
+9: quest:p2.prince_naveen_penniless_royal.a
+a: quest:p2.robin_hood_beloved_outlaw.b
+b: quest:p2.robin_hood_beloved_outlaw.d

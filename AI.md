@@ -232,13 +232,13 @@ Directory/inode overhead dominates. Each action = new directory.
 
 ## Implementation Phases
 
-### Phase 1: Data Generation (Now)
+### Phase 1: Data Generation (Done)
 
 - Play random games
 - Write to filesystem
 - Validate game engine at scale
 
-### Phase 2: Trajectory Extraction
+### Phase 2: Trajectory Extraction (Done)
 
 ```python
 def extract_trajectory(game_path, card_id) -> list[dict]:
@@ -246,7 +246,7 @@ def extract_trajectory(game_path, card_id) -> list[dict]:
     ...
 ```
 
-### Phase 3: Vectorization
+### Phase 3: Vectorization (In Progress)
 
 ```python
 def vectorize_board(state) -> np.array:
@@ -263,6 +263,8 @@ def vectorize_trajectory(traj) -> np.array:
 Build k-NN indexes for fast similarity search (FAISS, Annoy, or sklearn).
 
 ### Phase 5: Decision Layer
+
+This is the final coat of paint, and the magic that brings everything together. 
 
 ```python
 def pick_action(game):

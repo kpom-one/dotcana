@@ -1,0 +1,6 @@
+0: challenge:p2.mickey_mouse_standard_bearer.a->p1.fred_mascot_by_day.c
+1: ink:p2.stitch_carefree_surfer.b
+2: ink:p2.stitch_new_dog.a
+3: end
+4: play:p2.stitch_new_dog.a
+5: quest:p2.mickey_mouse_standard_bearer.a

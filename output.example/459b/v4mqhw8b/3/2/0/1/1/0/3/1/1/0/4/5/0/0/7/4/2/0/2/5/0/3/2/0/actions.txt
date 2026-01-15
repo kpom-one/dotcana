@@ -1,0 +1,10 @@
+0: challenge:p1.kuzco_wanted_llama.c->p2.simba_protective_cub.c
+1: challenge:p1.kuzco_wanted_llama.c->p2.stitch_new_dog.d
+2: ink:p1.cauldron_born_mindless_horde.b
+3: ink:p1.cauldron_born_mindless_horde.c
+4: ink:p1.the_white_rose_jewel_of_the_garden.c
+5: ink:p1.tinker_bell_fast_flier.a
+6: end
+7: play:p1.the_white_rose_jewel_of_the_garden.c
+8: play:p1.tinker_bell_fast_flier.a
+9: quest:p1.kuzco_wanted_llama.c

@@ -1,0 +1,8 @@
+0: challenge:p1.lena_sabrewing_rebellious_teenager.a->p2.prince_eric_dashing_and_brave.b
+1: challenge:p1.lena_sabrewing_rebellious_teenager.a->p2.stitch_new_dog.c
+2: challenge:p1.tinker_bell_fast_flier.d->p2.prince_eric_dashing_and_brave.b
+3: challenge:p1.tinker_bell_fast_flier.d->p2.stitch_new_dog.c
+4: end
+5: play:p1.luisa_madrigal_magically_strong_one.d
+6: quest:p1.lena_sabrewing_rebellious_teenager.a
+7: quest:p1.tinker_bell_fast_flier.d

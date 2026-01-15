@@ -1,0 +1,7 @@
+0: ink:p2.prince_naveen_penniless_royal.c
+1: end
+2: play:p2.prince_naveen_penniless_royal.c
+3: quest:p2.mickey_mouse_standard_bearer.a
+4: quest:p2.mickey_mouse_standard_bearer.b
+5: quest:p2.mulan_free_spirit.b
+6: quest:p2.prince_naveen_penniless_royal.b

@@ -1,0 +1,10 @@
+0: challenge:p2.mickey_mouse_standard_bearer.a->p1.fred_mascot_by_day.c
+1: ink:p2.prince_naveen_penniless_royal.a
+2: ink:p2.robin_hood_beloved_outlaw.b
+3: ink:p2.stitch_carefree_surfer.a
+4: ink:p2.stitch_carefree_surfer.b
+5: end
+6: play:p2.prince_naveen_penniless_royal.a
+7: play:p2.robin_hood_beloved_outlaw.b
+8: quest:p2.dumptruck_karnage's_second_mate.b
+9: quest:p2.mickey_mouse_standard_bearer.a

@@ -1,0 +1,9 @@
+0: challenge:p2.mickey_mouse_standard_bearer.d->p1.winnie_the_pooh_hunny_wizard.c
+1: challenge:p2.mr._arrow_legacy's_first_mate.a->p1.winnie_the_pooh_hunny_wizard.c
+2: challenge:p2.stitch_carefree_surfer.c->p1.winnie_the_pooh_hunny_wizard.c
+3: ink:p2.stitch_new_dog.d
+4: end
+5: play:p2.stitch_new_dog.d
+6: quest:p2.mickey_mouse_standard_bearer.d
+7: quest:p2.mr._arrow_legacy's_first_mate.a
+8: quest:p2.stitch_carefree_surfer.c

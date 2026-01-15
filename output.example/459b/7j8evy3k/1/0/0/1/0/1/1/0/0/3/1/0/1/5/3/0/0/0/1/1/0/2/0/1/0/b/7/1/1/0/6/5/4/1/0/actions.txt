@@ -1,0 +1,15 @@
+0: challenge:p2.genie_satisfied_dragon.d->p1.luisa_madrigal_magically_strong_one.c
+1: challenge:p2.genie_satisfied_dragon.d->p1.tinker_bell_fast_flier.c
+2: challenge:p2.mickey_mouse_standard_bearer.a->p1.luisa_madrigal_magically_strong_one.c
+3: challenge:p2.mickey_mouse_standard_bearer.a->p1.tinker_bell_fast_flier.c
+4: challenge:p2.mickey_mouse_standard_bearer.c->p1.luisa_madrigal_magically_strong_one.c
+5: challenge:p2.mickey_mouse_standard_bearer.c->p1.tinker_bell_fast_flier.c
+6: ink:p2.mr._arrow_legacy's_first_mate.a
+7: ink:p2.mulan_free_spirit.c
+8: ink:p2.stitch_carefree_surfer.c
+9: end
+a: play:p2.mr._arrow_legacy's_first_mate.a
+b: play:p2.mulan_free_spirit.c
+c: quest:p2.genie_satisfied_dragon.d
+d: quest:p2.mickey_mouse_standard_bearer.a
+e: quest:p2.mickey_mouse_standard_bearer.c

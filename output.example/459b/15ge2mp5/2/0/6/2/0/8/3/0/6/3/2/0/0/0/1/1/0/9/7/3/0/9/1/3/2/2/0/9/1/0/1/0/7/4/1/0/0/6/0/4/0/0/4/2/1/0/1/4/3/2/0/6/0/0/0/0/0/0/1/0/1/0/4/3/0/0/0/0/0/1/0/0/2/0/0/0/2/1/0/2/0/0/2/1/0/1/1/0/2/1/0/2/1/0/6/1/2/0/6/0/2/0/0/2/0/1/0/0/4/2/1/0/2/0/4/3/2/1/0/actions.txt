@@ -1,0 +1,7 @@
+0: challenge:p2.stitch_new_dog.d->p1.aladdin_prince_ali.b
+1: challenge:p2.stitch_new_dog.d->p1.aladdin_prince_ali.c
+2: challenge:p2.stitch_new_dog.d->p1.tor_florist.c
+3: ink:p2.chien_po_imperial_soldier.b
+4: end
+5: play:p2.chien_po_imperial_soldier.b
+6: quest:p2.stitch_new_dog.d

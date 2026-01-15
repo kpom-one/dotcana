@@ -1,0 +1,4 @@
+0: challenge:p1.fred_mascot_by_day.b->p2.dumptruck_karnage's_second_mate.d
+1: challenge:p1.fred_mascot_by_day.b->p2.simba_protective_cub.a
+2: end
+3: quest:p1.fred_mascot_by_day.b

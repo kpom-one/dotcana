@@ -1,0 +1,13 @@
+0: challenge:p2.jafar_royal_vizier.c->p1.cogsworth_illuminary_watchman.a
+1: challenge:p2.jafar_royal_vizier.c->p1.fred_mascot_by_day.c
+2: ink:p2.mickey_mouse_standard_bearer.a
+3: ink:p2.mr._arrow_legacy's_first_mate.d
+4: ink:p2.robin_hood_beloved_outlaw.b
+5: ink:p2.stitch_carefree_surfer.a
+6: ink:p2.stitch_carefree_surfer.b
+7: end
+8: play:p2.dumptruck_karnage's_second_mate.b
+9: play:p2.mickey_mouse_standard_bearer.a
+a: play:p2.mr._arrow_legacy's_first_mate.d
+b: play:p2.robin_hood_beloved_outlaw.b
+c: quest:p2.jafar_royal_vizier.c

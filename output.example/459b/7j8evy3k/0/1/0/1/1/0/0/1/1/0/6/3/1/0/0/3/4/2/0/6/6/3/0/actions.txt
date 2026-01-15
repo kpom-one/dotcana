@@ -1,0 +1,13 @@
+0: challenge:p1.cogsworth_illuminary_watchman.a->p2.mickey_mouse_standard_bearer.a
+1: challenge:p1.pinocchio_star_attraction.d->p2.mickey_mouse_standard_bearer.a
+2: challenge:p1.the_white_rose_jewel_of_the_garden.a->p2.mickey_mouse_standard_bearer.a
+3: ink:p1.chip_the_teacup_gentle_soul.d
+4: ink:p1.tinker_bell_fast_flier.b
+5: ink:p1.tinker_bell_fast_flier.c
+6: end
+7: play:p1.chip_the_teacup_gentle_soul.d
+8: play:p1.tinker_bell_fast_flier.b
+9: play:p1.tinker_bell_fast_flier.c
+a: quest:p1.cogsworth_illuminary_watchman.a
+b: quest:p1.pinocchio_star_attraction.d
+c: quest:p1.the_white_rose_jewel_of_the_garden.a

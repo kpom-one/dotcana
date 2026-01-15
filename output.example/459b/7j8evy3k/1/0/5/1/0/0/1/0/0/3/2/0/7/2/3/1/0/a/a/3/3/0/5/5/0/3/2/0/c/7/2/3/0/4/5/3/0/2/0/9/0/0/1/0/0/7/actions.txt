@@ -1,0 +1,7 @@
+0: challenge:p1.tinker_bell_fast_flier.b->p2.mickey_mouse_standard_bearer.d
+1: ink:p1.fred_mascot_by_day.b
+2: ink:p1.heathcliff_stoic_butler.d
+3: end
+4: play:p1.fred_mascot_by_day.b
+5: play:p1.heathcliff_stoic_butler.d
+6: quest:p1.tinker_bell_fast_flier.b

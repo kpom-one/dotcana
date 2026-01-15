@@ -1,0 +1,5 @@
+0: challenge:p1.pinocchio_star_attraction.c->p2.prince_naveen_penniless_royal.d
+1: challenge:p1.pinocchio_star_attraction.c->p2.simba_protective_cub.b
+2: end
+3: play:p1.pinocchio_star_attraction.a
+4: quest:p1.pinocchio_star_attraction.c

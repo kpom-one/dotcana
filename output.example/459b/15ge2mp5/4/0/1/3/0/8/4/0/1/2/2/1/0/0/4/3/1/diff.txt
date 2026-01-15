@@ -1,0 +1,8 @@
+# turn: 4
+# current_player: p1
+# lore: p1=0, p2=1
+# action: play:p1.fred_mascot_by_day.d
+
+set node p1 ink_available=0
+set node p1.fred_mascot_by_day.d entered_play=4 zone=play
+remove edge p1.fred_mascot_by_day.d -> p1 CAN_PLAY

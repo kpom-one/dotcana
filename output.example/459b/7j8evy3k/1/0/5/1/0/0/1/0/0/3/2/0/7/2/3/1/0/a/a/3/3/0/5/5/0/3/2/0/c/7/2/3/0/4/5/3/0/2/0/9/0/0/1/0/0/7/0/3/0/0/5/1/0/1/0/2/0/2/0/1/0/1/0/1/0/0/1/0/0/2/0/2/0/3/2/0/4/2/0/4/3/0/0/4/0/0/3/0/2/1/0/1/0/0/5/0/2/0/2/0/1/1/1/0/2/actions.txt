@@ -1,0 +1,4 @@
+0: challenge:p2.robin_hood_beloved_outlaw.d->p1.aladdin_prince_ali.b
+1: challenge:p2.robin_hood_beloved_outlaw.d->p1.lena_sabrewing_rebellious_teenager.d
+2: end
+3: quest:p2.robin_hood_beloved_outlaw.d

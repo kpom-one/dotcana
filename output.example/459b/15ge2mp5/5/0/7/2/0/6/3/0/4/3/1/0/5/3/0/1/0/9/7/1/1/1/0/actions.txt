@@ -1,0 +1,14 @@
+0: challenge:p1.chip_the_teacup_gentle_soul.b->p2.robin_hood_beloved_outlaw.d
+1: challenge:p1.chip_the_teacup_gentle_soul.b->p2.simba_protective_cub.d
+2: challenge:p1.fred_mascot_by_day.d->p2.robin_hood_beloved_outlaw.d
+3: challenge:p1.fred_mascot_by_day.d->p2.simba_protective_cub.d
+4: ink:p1.cauldron_born_mindless_horde.b
+5: ink:p1.chip_the_teacup_gentle_soul.d
+6: ink:p1.kuzco_wanted_llama.a
+7: ink:p1.maleficent_sorceress.c
+8: end
+9: play:p1.chip_the_teacup_gentle_soul.d
+a: play:p1.kuzco_wanted_llama.a
+b: play:p1.maleficent_sorceress.c
+c: quest:p1.chip_the_teacup_gentle_soul.b
+d: quest:p1.fred_mascot_by_day.d

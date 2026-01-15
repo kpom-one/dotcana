@@ -1,0 +1,5 @@
+0: challenge:p2.mulan_free_spirit.c->p1.the_white_rose_jewel_of_the_garden.c
+1: challenge:p2.simba_protective_cub.c->p1.the_white_rose_jewel_of_the_garden.c
+2: end
+3: quest:p2.mulan_free_spirit.c
+4: quest:p2.simba_protective_cub.c

@@ -1,0 +1,6 @@
+0: ink:p1.cauldron_born_mindless_horde.b
+1: ink:p1.cauldron_born_mindless_horde.c
+2: ink:p1.heathcliff_stoic_butler.a
+3: ink:p1.tor_florist.c
+4: end
+5: play:p1.heathcliff_stoic_butler.a

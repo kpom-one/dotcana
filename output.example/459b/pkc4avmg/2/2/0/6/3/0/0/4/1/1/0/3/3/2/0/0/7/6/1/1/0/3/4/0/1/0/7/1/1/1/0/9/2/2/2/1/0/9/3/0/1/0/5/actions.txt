@@ -1,0 +1,10 @@
+0: challenge:p2.mickey_mouse_standard_bearer.a->p1.fred_mascot_by_day.c
+1: challenge:p2.mickey_mouse_standard_bearer.a->p1.the_white_rose_jewel_of_the_garden.b
+2: challenge:p2.prince_naveen_penniless_royal.a->p1.fred_mascot_by_day.c
+3: challenge:p2.prince_naveen_penniless_royal.a->p1.the_white_rose_jewel_of_the_garden.b
+4: ink:p2.stitch_carefree_surfer.b
+5: ink:p2.stitch_new_dog.a
+6: end
+7: play:p2.stitch_new_dog.a
+8: quest:p2.mickey_mouse_standard_bearer.a
+9: quest:p2.prince_naveen_penniless_royal.a

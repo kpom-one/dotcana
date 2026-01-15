@@ -1,0 +1,11 @@
+0: challenge:p1.luisa_madrigal_magically_strong_one.a->p2.mulan_free_spirit.a
+1: challenge:p1.luisa_madrigal_magically_strong_one.a->p2.prince_naveen_penniless_royal.a
+2: challenge:p1.luisa_madrigal_magically_strong_one.a->p2.robin_hood_beloved_outlaw.b
+3: challenge:p1.luisa_madrigal_magically_strong_one.a->p2.robin_hood_beloved_outlaw.d
+4: ink:p1.lena_sabrewing_rebellious_teenager.b
+5: ink:p1.winnie_the_pooh_hunny_wizard.a
+6: end
+7: play:p1.lena_sabrewing_rebellious_teenager.b
+8: play:p1.luisa_madrigal_magically_strong_one.d
+9: play:p1.winnie_the_pooh_hunny_wizard.a
+a: quest:p1.luisa_madrigal_magically_strong_one.a

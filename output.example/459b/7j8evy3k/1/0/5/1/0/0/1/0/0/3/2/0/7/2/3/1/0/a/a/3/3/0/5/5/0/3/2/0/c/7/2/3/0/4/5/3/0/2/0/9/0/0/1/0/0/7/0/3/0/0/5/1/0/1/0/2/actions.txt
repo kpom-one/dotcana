@@ -1,0 +1,5 @@
+0: challenge:p1.fred_mascot_by_day.b->p2.genie_satisfied_dragon.b
+1: challenge:p1.luisa_madrigal_magically_strong_one.c->p2.genie_satisfied_dragon.b
+2: end
+3: quest:p1.fred_mascot_by_day.b
+4: quest:p1.luisa_madrigal_magically_strong_one.c

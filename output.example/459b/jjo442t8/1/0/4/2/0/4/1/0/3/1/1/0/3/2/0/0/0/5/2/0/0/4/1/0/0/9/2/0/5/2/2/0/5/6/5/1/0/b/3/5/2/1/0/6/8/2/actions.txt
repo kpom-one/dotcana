@@ -1,0 +1,5 @@
+0: challenge:p2.mulan_free_spirit.a->p1.luisa_madrigal_magically_strong_one.d
+1: challenge:p2.mulan_free_spirit.a->p1.pinocchio_star_attraction.b
+2: end
+3: play:p2.mickey_mouse_standard_bearer.a
+4: quest:p2.mulan_free_spirit.a
