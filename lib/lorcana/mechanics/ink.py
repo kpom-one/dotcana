@@ -39,7 +39,7 @@ def compute_can_ink(G: nx.MultiDiGraph) -> list[ActionEdge]:
     return result
 
 
-def execute_ink(state, from_node: str, to_node: str) -> None:
+def execute_ink(state, from_node: str) -> None:
     """Execute ink action: move card to inkwell, update ink tracking."""
     # Move card from hand to inkwell
     state.move_card(from_node, ZONE_INK)

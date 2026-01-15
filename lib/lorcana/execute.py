@@ -6,7 +6,8 @@ Routes to specific mechanic implementations.
 """
 from pathlib import Path
 import sys
-from lib.core.graph import can_edges, get_node_attr
+from lib.core.graph import can_edges, get_node_attr, get_edge_attr
+from lib.core.navigation import format_actions
 from lib.core.file_store import FileStore
 from lib.core.outcome import backpropagate, find_seed_path
 from lib.lorcana.state import LorcanaState
@@ -24,7 +25,7 @@ def execute_action(state: LorcanaState, action_type: str, from_node: str, to_nod
     if action_type == "CAN_PASS":
         advance_turn(state, from_node, to_node)
     elif action_type == "CAN_INK":
-        execute_ink(state, from_node, to_node)
+        execute_ink(state, from_node)
     elif action_type == "CAN_PLAY":
         execute_play(state, from_node, to_node)
     elif action_type == "CAN_QUEST":
@@ -47,8 +48,6 @@ def apply_action_at_path(path: Path) -> None:
 
     Recursively ensures all parent states exist before applying this action.
     """
-    from lib.core.navigation import format_actions
-
     path = Path(path)
     store = FileStore()
 
@@ -73,7 +72,6 @@ def apply_action_at_path(path: Path) -> None:
     for u, v, key, action_type, edge_action_id in can_edges(parent.graph):
         if edge_action_id == action_id:
             # Get description before applying (edge will be removed)
-            from lib.core.graph import get_edge_attr
             action_desc = get_edge_attr(parent.graph, u, v, key, "description", f"{action_type}:{u}")
             # Apply the action (mutates parent.graph)
             execute_action(parent, action_type, u, v)

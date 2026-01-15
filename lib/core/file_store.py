@@ -9,6 +9,7 @@ import os
 from pathlib import Path
 from lib.core.store import StateStore
 from lib.core.graph import load_dot, save_dot, get_node_attr
+from lib.lorcana.helpers import get_game_context
 from lib.core.navigation import write_actions_file, read_actions_file
 from lib.core.diff import diff_graphs
 
@@ -238,15 +239,9 @@ class FileStore(StateStore):
         p1_lore = get_node_attr(graph, 'p1', 'lore', '0')
         p2_lore = get_node_attr(graph, 'p2', 'lore', '0')
 
-        # Find current player from CURRENT_TURN edge
-        current_player = '?'
-        for u, v, key, data in graph.edges(keys=True, data=True):
-            label = data.get('label', key)
-            if isinstance(label, str):
-                label = label.strip('"')
-            if u == 'game' and label == 'CURRENT_TURN':
-                current_player = v
-                break
+        # Find current player
+        ctx = get_game_context(graph)
+        current_player = ctx['player'] if ctx else '?'
 
         header = [
             f"# turn: {turn}",
